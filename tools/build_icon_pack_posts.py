@@ -26,6 +26,9 @@ os.chdir(SITE)
 D = "https://mortek.github.io"
 PRICE = "1.99"
 DATE = "2026-11-25"
+# False: the 14 newer posts say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
+# Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers, 16 languages), rerun.
+UPDATE_LIVE = False
 BASE = "blog/balloon-foil-icon-pack-story.html"  # head and footer template
 OLD_TITLE = "Crimped Seams and Rainbow Film: Drawing Foil Balloons for Your Phone"
 OLD_DESC = "Why we made Balloon, an Android icon pack of puffy mirror foil balloon icons with ten foil shades and almost 3,000 icons."
@@ -120,8 +123,40 @@ def build_post(pack, p, posts, name, play):
         rel_names.append((r, rn))
     more = " and ".join(f'<a href="../{r}-icon-pack.html">{esc(rn)}</a>' for r, rn in rel_names)
     short = name.split(":")[0]
-    live = has_live(pack) if p.get("modern") else False
-    if p.get("modern"):
+    live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
+    if p.get("modern") and not UPDATE_LIVE:
+        body = f"""<p>{esc(p["intro"])}</p>
+
+<h2>{esc(p["style_h"])}</h2>
+<p>{esc(p["style_p"])}</p>
+
+{fig(pack, "before-after", name, f"Before and after: a home screen with {short} applied.")}
+
+<h2>{esc(p["make_h"])}</h2>
+<p>{esc(p["make_p"])}</p>
+
+<h2>What is inside</h2>
+<ul>
+<li>2,900+ icons in one style, in {esc(p["colours"])}.</li>
+<li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
+<li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
+<li>Dark and light mode, search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
+<li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE} on Google Play.</li>
+</ul>
+
+{fig(pack, "preview", name, "The preview tab shows the icons before you apply them.")}
+
+<h2>{esc(p["wall_h"])}</h2>
+<p>{esc(p["wall_p"])}</p>
+
+{fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
+
+<h2>Live on Google Play</h2>
+<p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so install one of the launchers above first.</p>
+
+<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>
+<p><strong>More icon packs:</strong> {more}.</p>"""
+    elif p.get("modern"):
         wall_kinds = ("12 classic wallpapers, premium wallpapers and live wallpapers that move" if live
                       else "12 classic wallpapers and premium wallpapers, with a live wallpaper for this pack not available yet")
         body = f"""<p>{esc(p["intro"])}</p>
@@ -147,7 +182,7 @@ def build_post(pack, p, posts, name, play):
 {fig(pack, "preview", name, "The preview tab shows the icons before you apply them.")}
 
 <h2>{esc(p["wall_h"])}</h2>
-<p>{esc(p["wall_p"])}</p>
+<p>{esc(p["wall_p_update"])}</p>
 
 {fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
 
@@ -237,7 +272,7 @@ def build_post(pack, p, posts, name, play):
     <img src="../apps/icon-packs/{pack}/icon.webp" alt="{esc(name)} app icon" width="256" height="256" loading="lazy">
     <div class="blog-cta-text">
       <h3>{esc(name)}</h3>
-      <p>{"3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if p.get("modern") else "2,900+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription."}</p>
+      <p>{("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "2,900+ icons and 12 wallpapers. Live on Google Play.") if p.get("modern") else "2,900+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription."}</p>
       <a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>
     </div>
   </div>
@@ -310,6 +345,9 @@ def refresh_old_figures():
 
 def main():
     posts = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
+    for p in posts.values():
+        if p.get("modern") and UPDATE_LIVE:
+            p["description"] = p["description_update"]
     for pack, p in posts.items():
         name, play = pack_info(pack)
         build_post(pack, p, posts, name, play)

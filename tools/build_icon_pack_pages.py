@@ -47,6 +47,9 @@ WIDTHS = (360, 540)
 # Their pages are created by create_page() from the Sushi page and use the newer texts.
 MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "dinos", "dragons",
           "hologram", "mochi", "ocean", "pixel", "pups", "robots"]
+# False: the 14 pages say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
+# Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers per the update report), rerun.
+UPDATE_LIVE = False
 ICONS_TXT = "3,200+"
 
 
@@ -114,7 +117,7 @@ def read_listing(pack):
         if os.path.exists(os.path.join(d, "full.txt")):
             break
     short, full = rd(os.path.join(d, "short.txt")).strip(), rd(os.path.join(d, "full.txt")).strip()
-    if pack in MODERN:
+    if pack in MODERN and UPDATE_LIVE:
         short, full = [x.replace("2,900+", ICONS_TXT).replace("2,900", "3,200") for x in (short, full)]
     return short, full
 
@@ -211,7 +214,7 @@ def modern_wall_note(pack):
 
 
 def block(pack, title, shots, wps, full, short):
-    modern = pack in MODERN
+    modern = pack in MODERN and UPDATE_LIVE
     alts = {slot: alt for _, slot, alt in SHOTS}
     gal = "\n".join(
         "      " + img_tag(pack, s, f"{title}, {alts[s]}", lazy=(i > 1))

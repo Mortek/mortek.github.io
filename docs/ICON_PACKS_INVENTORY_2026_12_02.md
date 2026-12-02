@@ -18,4 +18,4 @@ Classic and premium: all 41 packs. Live wallpapers: all except boba, chalk, clay
 
 All 41 live packs have a page, a story post, hub cards, sitemap entries and feed items. The 14 incoming packs are listed in an "Incoming" section on icon-packs.html with a "Coming soon on Google Play" badge and no Play link.
 
-Open follow-up: the 27 older pack pages and posts still say "2,900+ icons" and "12 matching wallpapers". The 14 new pages and posts say "3,200+ icons" (3219 per `docs/handoff/big_update_plan.md` in the icon pack repo) and mention premium and live wallpapers. Align the older ones when the 1.1.2 updates are promoted.
+Open follow-up: the 27 older pack pages and posts still say "2,900+ icons" and "12 matching wallpapers". The 14 new pages and posts say what is live now (2,900+ icons, 12 wallpapers); flip `UPDATE_LIVE` in the generators after promotion for 3,200+ icons (3219 per big_update_plan.md in the icon pack repo) and premium and live wallpapers. Align the older ones when the 1.1.2 updates are promoted.

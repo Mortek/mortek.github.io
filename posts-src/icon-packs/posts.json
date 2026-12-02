@@ -224,7 +224,7 @@
     "slug": "axolotl-bubbles-icon-pack-story",
     "title": "A Pink Axolotl in a Soap Bubble: The Axolotl Bubbles Icon Pack Story",
     "subtitle": "Clear pond water, rising bubbles and a gill-frilled face behind every app.",
-    "description": "Axolotl Bubbles is live on Google Play: 3,200+ icons of pastel axolotls drifting in soap bubbles, with matching wallpapers and 16 languages.",
+    "description": "Axolotl Bubbles is live on Google Play: 2,900+ icons of pastel axolotls drifting in soap bubbles.",
     "intro": "Picture a clear pond, a shaft of light and a pink axolotl smiling inside a shimmering soap bubble. Axolotl Bubbles puts that scene behind every app on your Android phone, and it is now live on Google Play.",
     "style_h": "Who lives in the bubble",
     "style_p": "Every symbol becomes an axolotl with wide-set eyes, rosy cheeks, a small happy smile and three fluffy gill frills on each side. Its body takes the colour of the symbol, so a phone, a camera or a shopping cart stays recognisable: the symbol is the body itself. Each bubble is see-through glass with a bright rim, a curved highlight and a soft glow at the bottom.",
@@ -233,20 +233,22 @@
     "colours": "ten water colours: bluebell, pinkie, gold, algae, coral, lilac, lagoon, pearl, peach and minty",
     "tile": "water tile",
     "wall_h": "Wallpapers that feel like the pond",
-    "wall_p": "The Wallpapers tab sorts the matching wallpapers into Classic, Premium and Live, and you can set any of them for the home screen, the lock screen or both. A home screen with bubble pets looks calmest on a wallpaper made for them, and the app keeps the choice one tap away.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The 16 app languages mean the guide for your launcher reads in your own language, from the first Apply tap to the icon request screen.",
     "related": [
       "gummy",
       "kawaii"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Axolotl Bubbles is live on Google Play: 3,200+ icons of pastel axolotls drifting in soap bubbles, with matching wallpapers and 16 languages.",
+    "wall_p_update": "The Wallpapers tab sorts the matching wallpapers into Classic, Premium and Live, and you can set any of them for the home screen, the lock screen or both. A home screen with bubble pets looks calmest on a wallpaper made for them, and the app keeps the choice one tap away."
   },
   "boba": {
     "slug": "bubble-tea-buddies-icon-pack-story",
     "title": "Pearls, Straws and Tiny Faces: The Bubble Tea Buddies Icon Pack Story",
     "subtitle": "A tray of fresh boba drinks, one cup for every app.",
-    "description": "Bubble Tea Buddies is live on Google Play: 3,200+ boba cup icons with straws, tapioca pearls and smiling faces, plus matching wallpapers in 16 languages.",
+    "description": "Bubble Tea Buddies is live on Google Play: 2,900+ boba cup icons with straws, tapioca pearls and smiling faces.",
     "intro": "Some icon packs decorate your apps. Bubble Tea Buddies pours them into cups. Every symbol on your home screen, in the drawer and in folders is a glass of boba, and the pack is live on Google Play today.",
     "style_h": "The cup",
     "style_p": "Each symbol is a glass cup filled with a pastel milk tea or fruit tea, with a white gloss band down one side, a striped straw sticking out of the top and a pale dome lid. A row of dark tapioca pearls rests at the bottom, and above them sits a tiny face with glossy dot eyes, rosy cheeks and a little smile. Very thin symbols skip the pearls and keep a pair of shiny eyes.",
@@ -255,20 +257,22 @@
     "colours": "ten drink colours: blue pea, lychee, mango, matcha, melon, taro, lagoon, oat, peach and mojito",
     "tile": "polka wall tile",
     "wall_h": "Something sweet behind the cups",
-    "wall_p": "The pack ships classic and premium wallpapers made to go with the cups, and you set them from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for Bubble Tea Buddies is not available yet, so for now the pack is a still, sweet affair.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The app speaks 16 languages, which helps when the Apply guide has to walk someone through their launcher.",
     "related": [
       "gummy",
       "sushi"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Bubble Tea Buddies is live on Google Play: 3,200+ boba cup icons with straws, tapioca pearls and smiling faces, plus matching wallpapers in 16 languages.",
+    "wall_p_update": "The pack ships classic and premium wallpapers made to go with the cups, and you set them from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for Bubble Tea Buddies is not available yet, so for now the pack is a still, sweet affair."
   },
   "capybara": {
     "slug": "capybara-spa-day-icon-pack-story",
     "title": "A Hot Spring for Your Home Screen: The Capybara Spa Day Icon Pack Story",
     "subtitle": "Steam, wooden rims and a capybara with a towel on its head.",
-    "description": "Capybara Spa Day is live on Google Play: 3,200+ calm hot spring icons with a sleepy capybara behind every app, plus wallpapers and 16 languages.",
+    "description": "Capybara Spa Day is live on Google Play: 2,900+ calm hot spring icons with a sleepy capybara behind every app.",
     "intro": "Slow days deserve a slow home screen. Capybara Spa Day gives your launcher a soak: every icon sits on the wooden rim of a steaming hot spring while a calm capybara peeks over the edge. The pack is live on Google Play now.",
     "style_h": "A bath for every app",
     "style_p": "Each symbol is built as a wooden bath rim. A capybara wearing a small ornament on its head watches from behind it, warm water ripples along the bottom and soft curls of steam drift up. The little face stays sleepy and content, which makes even a crowded screen feel quieter, and the towel on its head differs from one icon to the next.",
@@ -277,20 +281,22 @@
     "colours": "ten spa colours: lagoon, peach, yuzu, bamboo, maple, lavender, jade, stone, mandarin and steam",
     "tile": "bath house wall tile",
     "wall_h": "Quiet wallpapers to match",
-    "wall_p": "Capybara Spa Day comes with 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the icons. Pick one in the Wallpapers tab and the lock screen can share the calm of the home screen.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "With 16 languages built in, the Apply guide and the icon request screen are readable wherever you are.",
     "related": [
       "japandi",
       "woolly"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Capybara Spa Day is live on Google Play: 3,200+ calm hot spring icons with a sleepy capybara behind every app, plus wallpapers and 16 languages.",
+    "wall_p_update": "Capybara Spa Day comes with 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the icons. Pick one in the Wallpapers tab and the lock screen can share the calm of the home screen."
   },
   "catcafe": {
     "slug": "cat-cafe-icon-pack-story",
     "title": "Regulars at the Window Table: The Cat Cafe Icon Pack Story",
     "subtitle": "Plump coffee house cats with cocoa outlines on a warm cafe wall.",
-    "description": "Cat Cafe is live on Google Play: 3,200+ cozy cafe cat icons in ten coat colours, with matching wallpapers and 16 languages in the app.",
+    "description": "Cat Cafe is live on Google Play: 2,900+ cozy cafe cat icons in ten coat colours.",
     "intro": "Every cafe has its regulars. In Cat Cafe the regulars are your apps, each one a plump little cat in a coffee house colour, and the pack is live on Google Play. Pointed ears, whiskers and a curled tail now live on your launcher.",
     "style_h": "The cat",
     "style_p": "Each symbol is outlined in cocoa brown with a thin cream rim. Pointed ears with pink insides, rosy cheeks and a tiny W mouth sit on the shape, paws and a tail peek out at the bottom, and a wisp of steam curls above. Some cats have tabby stripes or a patch over one eye, and thin symbols such as a signal or a bicycle get a pair of eyes and a nose instead of ears.",
@@ -299,20 +305,22 @@
     "colours": "ten coat colours: blueberry, strawberry, custard, matcha, cherry, taro, seafoam, oat, caramel and peppermint",
     "tile": "polka wall tile",
     "wall_h": "A wallpaper for the lounge",
-    "wall_p": "Alongside the 12 classic wallpapers, the Wallpapers tab has premium wallpapers and live ones that move. They are made to go with the cats, and any of them can be set for the home screen, the lock screen or both.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The app is available in 16 languages, so the dashboard and the launcher guide are not just for English readers.",
     "related": [
       "kawaii",
       "critters"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Cat Cafe is live on Google Play: 3,200+ cozy cafe cat icons in ten coat colours, with matching wallpapers and 16 languages in the app.",
+    "wall_p_update": "Alongside the 12 classic wallpapers, the Wallpapers tab has premium wallpapers and live ones that move. They are made to go with the cats, and any of them can be set for the home screen, the lock screen or both."
   },
   "cloudpets": {
     "slug": "cloud-pets-icon-pack-story",
     "title": "Fluffy Clouds with Faces: The Cloud Pets Icon Pack Story",
     "subtitle": "Scalloped edges, rosy cheeks and a pastel sky behind every app.",
-    "description": "Cloud Pets is live on Google Play: 3,200+ puffy pastel cloud icons with sleepy and happy faces, matching wallpapers and 16 languages.",
+    "description": "Cloud Pets is live on Google Play: 2,900+ puffy pastel cloud icons with sleepy and happy faces.",
     "intro": "Look up and some clouds are smiling. Cloud Pets lets fluffy pastel clouds carry your apps across the home screen, the drawer and every folder, and the pack is live on Google Play.",
     "style_h": "The cloud",
     "style_p": "Each symbol wears a scalloped, puffy edge lit by a soft white glow instead of a dark outline. Inside it sits a sleepy or happy face with rosy cheeks. Nearby you may find a tiny sun, a rainbow, a few raindrops or twinkling stars. Symbols too thin for a face are given two round eyes and a few stars.",
@@ -321,20 +329,22 @@
     "colours": "ten sky colours: drizzle, candy, sunbeam, meadow, sunset, dusk, breeze, mist, peachy and minty",
     "tile": "pastel sky tile",
     "wall_h": "Skies to set behind them",
-    "wall_p": "The Wallpapers tab holds 12 classic wallpapers, premium wallpapers and live wallpapers that move. All are made to go with the clouds, and you can set one for the home screen, the lock screen or both without leaving the app.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "Sixteen languages in the app mean taking off with the Apply guide is just as easy in your own language.",
     "related": [
       "watercolour",
       "gummy"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Cloud Pets is live on Google Play: 3,200+ puffy pastel cloud icons with sleepy and happy faces, matching wallpapers and 16 languages.",
+    "wall_p_update": "The Wallpapers tab holds 12 classic wallpapers, premium wallpapers and live wallpapers that move. All are made to go with the clouds, and you can set one for the home screen, the lock screen or both without leaving the app."
   },
   "cozyisland": {
     "slug": "cozy-island-icon-pack-story",
     "title": "Hand-Carved Signs on a Small Island: The Cozy Island Icon Pack Story",
     "subtitle": "Thick wooden boards, a cream rim and a bit of green in the corner.",
-    "description": "Cozy Island is live on Google Play: 3,200+ icons as hand-carved wooden village signs on pastel island scenes, with wallpapers and 16 languages.",
+    "description": "Cozy Island is live on Google Play: 2,900+ icons as hand-carved wooden village signs on pastel island scenes.",
     "intro": "On a small island village every shop and house hangs a hand-carved sign. Cozy Island gives your icons that treatment, and the pack is live on Google Play: thick wooden boards, a cream rim and a bit of green tucked into the corner.",
     "style_h": "The sign",
     "style_p": "Each symbol is a rounded wooden sign. Look closely and you will find planks that differ a little in tone, fine grain running along the boards, a groove carved just inside the edge and a dark outline that keeps the shape clear on a small screen. Some parts are painted cream or leaf green, so a symbol reads at a glance.",
@@ -343,20 +353,22 @@
     "colours": "ten scene colours: sky, rose, sunny, meadow, coral, dusk, lagoon, slate, apricot and mint",
     "tile": "island scene",
     "wall_h": "Island wallpapers, still ones",
-    "wall_p": "Cozy Island includes 12 classic wallpapers and premium wallpapers, set from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for this pack is not available yet, so the island stays gently still for now.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The app is translated into 16 languages, from the dashboard to the Apply guide.",
     "related": [
       "woodblock",
       "marquetry"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Cozy Island is live on Google Play: 3,200+ icons as hand-carved wooden village signs on pastel island scenes, with wallpapers and 16 languages.",
+    "wall_p_update": "Cozy Island includes 12 classic wallpapers and premium wallpapers, set from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for this pack is not available yet, so the island stays gently still for now."
   },
   "dinos": {
     "slug": "dino-tots-icon-pack-story",
     "title": "Fresh Out of the Shell: The Dino Tots Icon Pack Story",
     "subtitle": "A nursery of pastel baby dinos, each cradling an app.",
-    "description": "Dino Tots is live on Google Play: 3,200+ pastel baby dino icons hatching from eggshells, with matching wallpapers and 16 languages in the app.",
+    "description": "Dino Tots is live on Google Play: 2,900+ pastel baby dino icons hatching from eggshells.",
     "intro": "Somewhere between the egg and the first roar, a baby dino is holding your app. Dino Tots turns the icons on your phone into a nursery of pastel tots, and the pack is live on Google Play.",
     "style_h": "The nursery",
     "style_p": "Each symbol is cradled by a chubby baby dino drawn with soft shading and a thin dark green line. A cream eggshell with a zigzag edge wraps its lower half, a row of pointy plates runs over its head and a stubby tail pokes out at the side. Spots, rosy cheeks and two shiny dot eyes make it look sleepy and pleased.",
@@ -365,20 +377,22 @@
     "colours": "ten pastel colours: bluebird, bubblegum, banana, fern, salmon, grape, lagoon, pebble, apricot and mintchip",
     "tile": "pastel speckle tile",
     "wall_h": "Wallpapers for the hatchlings",
-    "wall_p": "Classic, premium and live wallpapers are in the app: 12 classic ones, premium ones and live ones that move, all made to go with the dinos. Set any of them for the home screen, the lock screen or both.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "Sixteen app languages cover the dashboard, the launcher guide and the request screen.",
     "related": [
       "critters",
       "kawaii"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Dino Tots is live on Google Play: 3,200+ pastel baby dino icons hatching from eggshells, with matching wallpapers and 16 languages in the app.",
+    "wall_p_update": "Classic, premium and live wallpapers are in the app: 12 classic ones, premium ones and live ones that move, all made to go with the dinos. Set any of them for the home screen, the lock screen or both."
   },
   "dragons": {
     "slug": "pocket-dragons-icon-pack-story",
     "title": "A Hoard Where Every Coin Has Hatched: The Pocket Dragons Icon Pack Story",
     "subtitle": "Glossy baby dragons on jewel tiles, each hugging its symbol like treasure.",
-    "description": "Pocket Dragons is live on Google Play: 3,200+ glossy baby dragon icons on jewel tiles in ten gem colours, with wallpapers and 16 languages.",
+    "description": "Pocket Dragons is live on Google Play: 2,900+ glossy baby dragon icons on jewel tiles in ten gem colours.",
     "intro": "Imagine a hoard where every coin has hatched. Pocket Dragons puts a glossy baby dragon behind the icons on your phone, each one hugging its symbol like a favourite treasure, and the pack is live on Google Play.",
     "style_h": "Meet the dragon",
     "style_p": "The dragon is round, gem-bright and a little shiny, with a thin dark outline so it stays clear on a small screen. Two cream horns curve up from its head, a few spiky plates run between them, bat wings stretch out from the sides and a curly tail ends in a little spade. Big glossy eyes and rosy cheeks complete the face, and the symbol sits in front like a belly full of treasure.",
@@ -387,20 +401,22 @@
     "colours": "ten jewel colours: sapphire, orchid, topaz, emerald, ruby, amethyst, aquamarine, moonstone, amber and jade",
     "tile": "glossy gem tile",
     "wall_h": "A treasure room for your wallpaper",
-    "wall_p": "Pocket Dragons includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the dragons. They live in the Wallpapers tab, ready for the home screen, the lock screen or both.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The 16 languages in the app make the Apply guide friendly for new dragon keepers everywhere.",
     "related": [
       "gems",
       "gilded"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Pocket Dragons is live on Google Play: 3,200+ glossy baby dragon icons on jewel tiles in ten gem colours, with wallpapers and 16 languages.",
+    "wall_p_update": "Pocket Dragons includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the dragons. They live in the Wallpapers tab, ready for the home screen, the lock screen or both."
   },
   "hologram": {
     "slug": "hologram-icon-pack-story",
     "title": "Your Apps, Projected: The Hologram Icon Pack Story",
     "subtitle": "Translucent symbols above an emitter pad, flickering on a dark metal console.",
-    "description": "Hologram is live on Google Play: 3,200+ sci-fi icons as flickering projections on dark consoles in ten beam colours, with wallpapers and 16 languages.",
+    "description": "Hologram is live on Google Play: 2,900+ sci-fi icons as flickering projections on dark consoles in ten beam colours.",
     "intro": "Your apps, projected. Hologram turns the icons on your phone into light: a translucent symbol hovering above an emitter pad, caught in a cone of beam on a dark metal console panel. The pack is live on Google Play.",
     "style_h": "The projection",
     "style_p": "Each symbol is a see-through body with fine scanlines running through it, a bright glowing edge and a faint ghost copy just behind it. Now and then a band of lines slips sideways, the way a weak signal flickers. Small details such as lenses, notes and keys are brightened on purpose so they stay readable.",
@@ -409,20 +425,22 @@
     "colours": "ten beam colours: azure, fuchsia, amber, lime, crimson, violet, cyan, steel, ember and mint",
     "tile": "console panel",
     "wall_h": "Light on a dark screen",
-    "wall_p": "The Wallpapers tab offers 12 classic wallpapers, premium wallpapers and live wallpapers that move. All are made to go with the projections. A live wallpaper on a hologram home screen is the obvious pairing, and the app sets any of them in a tap.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "With 16 languages in the app, powering up the pack reads the same in your own tongue.",
     "related": [
       "circuit",
       "chrome"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Hologram is live on Google Play: 3,200+ sci-fi icons as flickering projections on dark consoles in ten beam colours, with wallpapers and 16 languages.",
+    "wall_p_update": "The Wallpapers tab offers 12 classic wallpapers, premium wallpapers and live wallpapers that move. All are made to go with the projections. A live wallpaper on a hologram home screen is the obvious pairing, and the app sets any of them in a tap."
   },
   "mochi": {
     "slug": "mochi-friends-icon-pack-story",
     "title": "Soft Rice Cakes with Sleepy Faces: The Mochi Friends Icon Pack Story",
     "subtitle": "Squishy pastel shapes dusted with rice flour, on a tray from a tea shop.",
-    "description": "Mochi Friends is live on Google Play: 3,200+ squishy mochi icons with sleepy faces in ten pastels, plus matching wallpapers and 16 languages.",
+    "description": "Mochi Friends is live on Google Play: 2,900+ squishy mochi icons with sleepy faces in ten pastels.",
     "intro": "Mochi Friends squashes your apps into soft rice cakes. Sleepy faces, big pink cheeks and a gentle, squishy mood now sit on the main screen, the app list and every folder, and the pack is live on Google Play.",
     "style_h": "The mochi",
     "style_p": "Each symbol is rounded and flattened like a freshly pressed mochi, in a soft pastel colour with a pink outline and a light dusting of rice flour along the bottom. The face is always sleepy: closed eyes, big rosy cheeks and a tiny mouth. Some mochi wear a strawberry or a little leaf on top. There are no arms and no sparkles, only calm, round shapes.",
@@ -431,20 +449,22 @@
     "colours": "ten pastels: soda, sakura, custard, matcha, anko, taro, ramune, rice, yuzu and melon",
     "tile": "dotted tile",
     "wall_h": "Wallpapers as soft as the icons",
-    "wall_p": "Mochi Friends ships 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the rice cakes. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The app has 16 languages, so the guide for your launcher comes in your own.",
     "related": [
       "kawaii",
       "gummy"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Mochi Friends is live on Google Play: 3,200+ squishy mochi icons with sleepy faces in ten pastels, plus matching wallpapers and 16 languages.",
+    "wall_p_update": "Mochi Friends ships 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the rice cakes. Set one from the Wallpapers tab for the home screen, the lock screen or both."
   },
   "ocean": {
     "slug": "ocean-buddies-icon-pack-story",
     "title": "Jellyfish, Octopuses and a Whale: The Ocean Buddies Icon Pack Story",
     "subtitle": "Smiling sea creatures drifting through bright and deep water.",
-    "description": "Ocean Buddies is live on Google Play: 3,200+ sea creature icons from jellyfish to whales in ten sea shades, with wallpapers and 16 languages.",
+    "description": "Ocean Buddies is live on Google Play: 2,900+ sea creature icons from jellyfish to whales in ten sea shades.",
     "intro": "Dive in: your apps have just made friends with the ocean. Ocean Buddies turns the icons into smiling jellyfish, octopuses, fish and whales that drift through the water with a trail of bubbles, and the pack is live on Google Play.",
     "style_h": "The crew",
     "style_p": "Each symbol is the body of a sea creature. Depending on the icon it grows a jellyfish bell with wavy tentacles, an octopus with curled legs, a fish with a forked tail and fins, or a whale with a fluke and a water spout. Every one has big shiny eyes, rosy cheeks and a happy smile.",
@@ -453,20 +473,22 @@
     "colours": "ten sea shades: whale, jelly, sunfish, seagrass, crab, octopus, reef, shark, clownfish and lagoon",
     "tile": "deep water tile",
     "wall_h": "A sea view for the wallpaper slot",
-    "wall_p": "The Wallpapers tab has 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the creatures. Choose one for the home screen, the lock screen or both and the whole phone goes under water.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "Sixteen app languages mean setting sail with the Apply guide works for sailors everywhere.",
     "related": [
       "watercolour",
       "critters"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Ocean Buddies is live on Google Play: 3,200+ sea creature icons from jellyfish to whales in ten sea shades, with wallpapers and 16 languages.",
+    "wall_p_update": "The Wallpapers tab has 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the creatures. Choose one for the home screen, the lock screen or both and the whole phone goes under water."
   },
   "pixel": {
     "slug": "pixel-pets-icon-pack-story",
     "title": "Press Start on Your Home Screen: The Pixel Pets Icon Pack Story",
     "subtitle": "Arcade critters drawn square by square on a strict 24 by 24 grid.",
-    "description": "Pixel Pets is live on Google Play: 3,200+ retro pixel critter icons with a limited arcade palette, plus matching wallpapers and 16 languages.",
+    "description": "Pixel Pets is live on Google Play: 2,900+ retro pixel critter icons with a limited arcade palette.",
     "intro": "Press start: your apps have been turned into little arcade critters. Pixel Pets shows chunky cats, bunnies, foxes, birds, slimes and pups drawn square by square, with hard edges and a limited game palette, and the pack is live on Google Play.",
     "style_h": "The pixel party",
     "style_p": "Every symbol sits on a strict 24 by 24 grid and is the body of a tiny pet. Depending on the icon it wears pointed cat ears, tall bunny ears, round bear ears, floppy dog ears or no ears at all, plus a face with glinting pixel eyes, pink cheeks, a tail and two stubby paws. A one pixel outline and a hard shadow keep it readable.",
@@ -475,20 +497,22 @@
     "colours": "ten arcade colours: cyan, bubblegum, sunny, slime, ruby, grape, aqua, silver, tangerine and minty",
     "tile": "retro pixel tile",
     "wall_h": "Backgrounds for player one",
-    "wall_p": "Pixel Pets includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the critters. They are one tap away in the Wallpapers tab, for the home screen, the lock screen or both.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The 16 languages in the app mean the Apply guide is a level every player can clear.",
     "related": [
       "voxel",
       "stickers"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Pixel Pets is live on Google Play: 3,200+ retro pixel critter icons with a limited arcade palette, plus matching wallpapers and 16 languages.",
+    "wall_p_update": "Pixel Pets includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the critters. They are one tap away in the Wallpapers tab, for the home screen, the lock screen or both."
   },
   "pups": {
     "slug": "pups-and-treats-icon-pack-story",
     "title": "A Game of Fetch Across Your Phone: The Pups and Treats Icon Pack Story",
     "subtitle": "Floppy ears, cream snouts and biscuit tiles on every page.",
-    "description": "Pups and Treats is live on Google Play: 3,200+ happy puppy icons with biscuit tiles in ten colours, plus matching wallpapers and 16 languages.",
+    "description": "Pups and Treats is live on Google Play: 2,900+ happy puppy icons with biscuit tiles in ten colours.",
     "intro": "Pups and Treats fills your phone with happy puppies. Each icon grows floppy ears, a cream snout and a wagging tail, so every page of the home screen feels like a game of fetch. The pack is live on Google Play.",
     "style_h": "The pup",
     "style_p": "Each symbol is a chubby little dog in a bright puppy colour, outlined in warm brown with a thin cream rim. Floppy ears hang from the top corners in a golden, brown, cream, grey or dark tone, and a cream muzzle carries a big nose and a smile. Some pups stick out a pink tongue or wear a patch over one eye, a short tail wags at the side and little paws peek out below.",
@@ -497,20 +521,22 @@
     "colours": "ten puppy colours: bluey, bubblegum, butter, clover, ketchup, plum, teal, pebble, pumpkin and minty",
     "tile": "biscuit tile",
     "wall_h": "Wallpapers for the dog park",
-    "wall_p": "The pack comes with 12 classic wallpapers and premium wallpapers made to go with the pups, set from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for Pups and Treats is not available yet.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "The app speaks 16 languages, so the guide for your launcher is easy to follow wherever you live.",
     "related": [
       "critters",
       "kawaii"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Pups and Treats is live on Google Play: 3,200+ happy puppy icons with biscuit tiles in ten colours, plus matching wallpapers and 16 languages.",
+    "wall_p_update": "The pack comes with 12 classic wallpapers and premium wallpapers made to go with the pups, set from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for Pups and Treats is not available yet."
   },
   "robots": {
     "slug": "tiny-robots-icon-pack-story",
     "title": "Switch On the Workshop Lights: The Tiny Robots Icon Pack Story",
     "subtitle": "Chibi machines with glowing neon eyes on pastel blueprint tiles.",
-    "description": "Tiny Robots is live on Google Play: 3,200+ chibi robot icons with glowing faces in ten metals, plus matching wallpapers and 16 languages.",
+    "description": "Tiny Robots is live on Google Play: 2,900+ chibi robot icons with glowing faces in ten metals.",
     "intro": "Switch on the workshop lights: your apps just got tiny robot bodies. Tiny Robots gives every icon a chibi machine to live in, with a glowing face for a friendly hello, and the pack is live on Google Play.",
     "style_h": "The build",
     "style_p": "The symbol is the robot's chest panel. Above it sits a rounded head of brushed metal with a thin slate outline and a dark screen that shows two neon eyes, round, curved or tall, and often a smile. A glowing ball on a short antenna crowns the head, round bolts stick out at the ears and corners, and little arms and boxy feet complete the body.",
@@ -519,13 +545,15 @@
     "colours": "ten metal colours: cobalt, magenta, solar, lime, crimson, violet, cyan, steel, copper and jade",
     "tile": "blueprint tile",
     "wall_h": "Wallpapers from the same workshop",
-    "wall_p": "Tiny Robots includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the machines. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
     "launch_p": "With 16 languages built in, turning the robots on is a short, readable guide for everyone.",
     "related": [
       "circuit",
       "chrome"
     ],
     "modern": true,
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "description_update": "Tiny Robots is live on Google Play: 3,200+ chibi robot icons with glowing faces in ten metals, plus matching wallpapers and 16 languages.",
+    "wall_p_update": "Tiny Robots includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the machines. Set any of them from the Wallpapers tab for the home screen, the lock screen or both."
   }
 }
