@@ -304,6 +304,8 @@ def create_page(pack):
     page = re.sub(r'(<p class="tagline">\s*)[^<]*?(\s*<a href="https://mortek.github.io/privacy)',
                   lambda m: m.group(1) + html.escape(tagline[0].upper() + tagline[1:]) + "." + m.group(2), page, count=1)
     page = page.replace("Sushi: Nigiri and Maki Icons", html.escape(name))
+    if not os.path.isdir(os.path.join(SITE, "terms", f"{pack}-icon-pack")):  # e.g. capybara has no terms page yet
+        page = re.sub(r'\n\s*<a href="https://mortek.github.io/terms/[^"]*"[^>]*>Terms</a>', "", page)
     wr(os.path.join(SITE, f"{pack}-icon-pack.html"), page)
     return name
 
