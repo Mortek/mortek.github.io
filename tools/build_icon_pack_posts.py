@@ -47,6 +47,18 @@ def wr(p, t):
     open(p, "w", encoding="utf-8").write(t)
 
 
+REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-icon-packs"))
+
+
+def has_live(pack):
+    """Live wallpapers per the big update report (every pack in it has classic and premium wallpapers)."""
+    for line in rd(os.path.join(REPO, "docs", "handoff", "packs_update_report.md")).splitlines():
+        cells = [c.strip() for c in line.split("|")]
+        if len(cells) > 3 and cells[1] == pack:
+            return "+live" in cells[2]
+    raise KeyError(pack)
+
+
 def pack_info(pack):
     page = rd(f"{pack}-icon-pack.html")
     name = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
@@ -88,7 +100,8 @@ def build_post(pack, p, posts, name, play):
     head = head.replace(OLD_TITLE, esc(t)).replace(OLD_DESC, esc(desc, quote=True))
     head = head.replace("blog/balloon-foil-icon-pack-story.html", f"blog/{slug}.html")
     head = head.replace("apps/icon-packs/balloon/banner.webp", f"apps/icon-packs/{pack}/banner.webp")
-    head = head.replace("2026-11-16", DATE)
+    date = p.get("date", DATE)
+    head = head.replace("2026-11-16", date)
     footer = base[base.index("<footer>"):]
     rel = [pack_slug(r, posts) for r in p["related"]]
     ttl = titles()
@@ -107,7 +120,44 @@ def build_post(pack, p, posts, name, play):
         rel_names.append((r, rn))
     more = " and ".join(f'<a href="../{r}-icon-pack.html">{esc(rn)}</a>' for r, rn in rel_names)
     short = name.split(":")[0]
-    body = f"""<p>{esc(p["intro"])}</p>
+    live = has_live(pack) if p.get("modern") else False
+    if p.get("modern"):
+        wall_kinds = ("12 classic wallpapers, premium wallpapers and live wallpapers that move" if live
+                      else "12 classic wallpapers and premium wallpapers, with a live wallpaper for this pack not available yet")
+        body = f"""<p>{esc(p["intro"])}</p>
+
+<h2>{esc(p["style_h"])}</h2>
+<p>{esc(p["style_p"])}</p>
+
+{fig(pack, "before-after", name, f"Before and after: a home screen with {short} applied.")}
+
+<h2>{esc(p["make_h"])}</h2>
+<p>{esc(p["make_p"])}</p>
+
+<h2>What is inside</h2>
+<ul>
+<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
+<li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
+<li>Matching wallpapers: {wall_kinds}.</li>
+<li>16 languages in the app, so the dashboard, the Apply guide and the Wallpapers tab speak your language.</li>
+<li>Dark and light mode, search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
+<li>No ads, no analytics and no subscription: a one-time purchase on Google Play.</li>
+</ul>
+
+{fig(pack, "preview", name, "The preview tab shows the icons before you apply them.")}
+
+<h2>{esc(p["wall_h"])}</h2>
+<p>{esc(p["wall_p"])}</p>
+
+{fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
+
+<h2>Live on Google Play</h2>
+<p>{esc(name)} is live on Google Play now. {esc(p["launch_p"])} Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so install one of the launchers above first.</p>
+
+<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>
+<p><strong>More icon packs:</strong> {more}.</p>"""
+    else:
+      body = f"""<p>{esc(p["intro"])}</p>
 
 <h2>{esc(p["style_h"])}</h2>
 <p>{esc(p["style_p"])}</p>
@@ -152,7 +202,7 @@ def build_post(pack, p, posts, name, play):
         "@context": "https://schema.org", "@type": "BlogPosting", "headline": t, "description": desc,
         "author": {"@type": "Person", "name": "Maurice Moret"},
         "publisher": {"@type": "Organization", "name": "Mortek", "logo": {"@type": "ImageObject", "url": f"{D}/icon-512.png"}},
-        "datePublished": DATE, "dateModified": DATE, "url": url,
+        "datePublished": date, "dateModified": date, "url": url,
         "image": f"{D}/apps/icon-packs/{pack}/banner.webp",
         "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "wordCount": wc,
         "about": {"@type": "SoftwareApplication", "name": name, "operatingSystem": "Android", "url": play},
@@ -175,7 +225,7 @@ def build_post(pack, p, posts, name, play):
     <nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="../blog.html">Blog</a><span>/</span>{esc(name)}</nav>
     <h1>{esc(t)}</h1>
     <p class="post-subtitle">{esc(p["subtitle"])}</p>
-    <p class="post-meta">By Maurice Moret &middot; {datetime.strptime(DATE, "%Y-%m-%d").strftime("%B %Y")} &middot; <span class="reading-time">{rt} min read</span></p>
+    <p class="post-meta">By Maurice Moret &middot; {datetime.strptime(date, "%Y-%m-%d").strftime("%B %Y")} &middot; <span class="reading-time">{rt} min read</span></p>
     <div class="article-banner"><img src="../apps/icon-packs/{pack}/banner.webp" alt="{esc(name)} icon pack key art" width="1024" height="500" loading="lazy"></div>
   </div>
 
@@ -187,7 +237,7 @@ def build_post(pack, p, posts, name, play):
     <img src="../apps/icon-packs/{pack}/icon.webp" alt="{esc(name)} app icon" width="256" height="256" loading="lazy">
     <div class="blog-cta-text">
       <h3>{esc(name)}</h3>
-      <p>2,900+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription.</p>
+      <p>{"3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if p.get("modern") else "2,900+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription."}</p>
       <a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>
     </div>
   </div>
@@ -212,7 +262,7 @@ def header_from(base):
     return base[a:b]
 
 
-def card(slug, t, desc):
+def card(slug, t, desc, date=DATE):
     return f'''    <a href="blog/{slug}.html" class="article-card fade-in" data-type="icon-packs">
       <span class="article-badge">Making of</span><span class="article-type article-type--pack">Icon Pack</span>
       <h3>{esc(t)}</h3>
@@ -221,8 +271,8 @@ def card(slug, t, desc):
 '''
 
 
-def item(slug, t, desc):
-    d = datetime.strptime(DATE, "%Y-%m-%d").strftime("%a, %d %b %Y")
+def item(slug, t, desc, date=DATE):
+    d = datetime.strptime(date, "%Y-%m-%d").strftime("%a, %d %b %Y")
     return f'''  <item>
     <title>{esc(t)}</title>
     <link>{D}/blog/{slug}.html</link>
@@ -273,7 +323,8 @@ def main():
     old_cards = [c for c in old_cards if not any(f"blog/{s}.html" in c for s in new_slugs)]
     b = re.sub(r'    <a href="blog/[^"]*icon-pack-story\.html".*?</a>\n', "", b, flags=re.S)
     b = re.sub(r"    <!-- ICON-PACK-POSTS -->\n.*?    <!-- /ICON-PACK-POSTS -->\n", "", b, flags=re.S)
-    new_cards = "".join(card(p["slug"], p["title"], p["description"]) for p in sorted(posts.values(), key=lambda x: x["slug"]))
+    order = sorted(posts.values(), key=lambda x: (x.get("date", DATE) == DATE, x["slug"]))  # newest dates first
+    new_cards = "".join(card(p["slug"], p["title"], p["description"]) for p in order)
     b = b.replace("    <!-- GAME-POSTS -->\n", "    <!-- ICON-PACK-POSTS -->\n" + new_cards + "".join(old_cards) + "    <!-- /ICON-PACK-POSTS -->\n    <!-- GAME-POSTS -->\n", 1)
     wr("blog.html", b)
 
@@ -281,7 +332,7 @@ def main():
     old_items = [i for i in old_items if not any(f"blog/{s}.html" in i for s in new_slugs)]
     f = re.sub(r"  <item>\n(?:(?!</item>).)*?icon-pack-story\.html.*?</item>\n\n", "", f, flags=re.S)
     f = re.sub(r"  <!-- ICON-PACK-POSTS -->\n.*?  <!-- /ICON-PACK-POSTS -->\n", "", f, flags=re.S)
-    new_items = "".join(item(p["slug"], p["title"], p["description"]) for p in sorted(posts.values(), key=lambda x: x["slug"]))
+    new_items = "".join(item(p["slug"], p["title"], p["description"], p.get("date", DATE)) for p in order)
     f = f.replace("  <!-- /GAME-POSTS -->\n", "  <!-- /GAME-POSTS -->\n  <!-- ICON-PACK-POSTS -->\n" + "".join(old_items) + new_items + "  <!-- /ICON-PACK-POSTS -->\n", 1)
     wr("feed.xml", f)
 
@@ -290,7 +341,7 @@ def main():
     for p in posts.values():
         loc = f"{D}/blog/{p['slug']}.html"
         if loc not in s:
-            add += f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{DATE}</lastmod>\n    <priority>0.6</priority>\n  </url>\n"
+            add += f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{p.get("date", DATE)}</lastmod>\n    <priority>0.6</priority>\n  </url>\n"
     s = s.replace("</urlset>", add + "</urlset>")
     wr("sitemap.xml", s)
     print(f"{len(posts)} posts generated, {nold} older posts got the new screenshots, {len(old_cards)} older cards kept")

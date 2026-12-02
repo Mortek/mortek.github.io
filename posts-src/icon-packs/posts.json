@@ -11,7 +11,10 @@
     "make_p": "Real chrome reflects its surroundings, and a flat icon has no surroundings. So the renderer invents a tiny world around every shape: a sky, a sharp horizon line and a warm floor, then bends it over the inflated surface. The horizon was the hard part. Too soft and the metal looks like plastic, too hard and it turns into a stripe. Behind the metal sits a deep glowing tile, smooth, with sunburst rays or with a faint perspective grid, and small sparkles drift in the corners.",
     "colours": "ten tile colours: cobalt, bubblegum, gold, lime, ruby, violet, ocean, slate, amber and mint, plus a near-black onyx for the darkest apps",
     "tile": "a plain metal tile",
-    "related": ["gems", "balloon"]
+    "related": [
+      "gems",
+      "balloon"
+    ]
   },
   "circuit": {
     "slug": "circuit-board-icon-pack-story",
@@ -25,7 +28,10 @@
     "make_p": "A circuit board looks messy until you notice its rules, so the renderer follows them. Traces only turn at 45 degrees, parts keep their clearance, and faint copper lines run under the coloured coating behind each symbol in one of three routing patterns: free traces, parallel bus lines or a lattice of vias. Four mounting holes sit in the corners of every tile. The trick was restraint. A few traces make an icon look like hardware, and too many make it look like noise.",
     "colours": "ten board colours: blue, magenta, yellow, green, red, purple, teal, grey, orange and mint, with black kept for the darkest icons",
     "tile": "a plain board tile",
-    "related": ["chrome", "voxel"]
+    "related": [
+      "chrome",
+      "voxel"
+    ]
   },
   "critters": {
     "slug": "critter-pals-monster-icon-pack-story",
@@ -39,7 +45,10 @@
     "make_p": "Colour in this pack is a creature type. Tide, petal, sunny, sprout, ember, dusk, frosty, pebble, dune and puff each have their own palette, and an app gets the critter whose element sits nearest to the app's own colour. One dark coal critter looks after the black and charcoal apps. Every icon sits on a soft plate in the tint of its element, with a ring of dots, an element pattern or little sparkles, and a dark outline keeps every creature readable at launcher size.",
     "colours": "ten element colours: tide, petal, sunny, sprout, ember, dusk, frosty, pebble, dune and puff, plus a dark coal critter",
     "tile": "a plain element tile",
-    "related": ["kawaii", "stickers"]
+    "related": [
+      "kawaii",
+      "stickers"
+    ]
   },
   "gems": {
     "slug": "gemstones-faceted-icon-pack-story",
@@ -53,7 +62,10 @@
     "make_p": "Our renderer takes a generic symbol and divides it into facets, then lights each facet from its own angle, like a lapidary turning a stone under a lamp. The settings behind the stones are deliberately deep and quiet, so the colour of the stone does the talking. The stones are an art style, not real gemstones, and they carry no value beyond your home screen. The hardest thing to get right was opal, which has to look milky without looking dirty.",
     "colours": "ten stones and one black glass: sapphire, rose quartz, citrine, emerald, ruby, amethyst, aquamarine, onyx, topaz, opal and obsidian",
     "tile": "a plain velvet tile",
-    "related": ["stained", "gilded"]
+    "related": [
+      "stained",
+      "gilded"
+    ]
   },
   "japandi": {
     "slug": "japandi-calm-minimal-icon-pack-story",
@@ -67,7 +79,10 @@
     "make_p": "Most of the work on Japandi was subtraction. Light falls gently from the top left, shadows are soft, and there is no gloss at all, because gloss is the first thing that makes a screen feel busy. We also tuned the palette down until nothing could shout. The ten tones are muted, and the persimmon is as loud as it gets. Whatever we have not drawn yet sits on a plain linen plate, so even the leftovers look intentional.",
     "colours": "ten muted tones: indigo, plum, sand, moss, clay, wisteria, tide, ash, persimmon and sage",
     "tile": "a plain linen plate",
-    "related": ["woodblock", "ceramic"]
+    "related": [
+      "woodblock",
+      "ceramic"
+    ]
   },
   "kawaii": {
     "slug": "kawaii-friends-icon-pack-story",
@@ -81,7 +96,10 @@
     "make_p": "The difference between a charming face and a creepy one is a few pixels. Eyes set a little too close together look worried, too far apart and they look vacant. We spent most of the time on proportions: the size of the cheeks, the distance between eyes and smile, how much outline a blob can take before it stops looking soft. Matching an app to a friend is done by job and by hue, so the messenger you know wears a friend that suits chatting, in a shade near its usual colour.",
     "colours": "ten candy colours: peach, mint, lavender, sky, lemon, rose, aqua, lilac, apricot and cloud",
     "tile": "a plain pastel plate",
-    "related": ["critters", "gummy"]
+    "related": [
+      "critters",
+      "gummy"
+    ]
   },
   "origami": {
     "slug": "origami-folded-paper-icon-pack-story",
@@ -95,7 +113,10 @@
     "make_p": "The rule we set ourselves was that every fold must be one a person could actually make. That is why the shapes are shallow and clean, like a card you could hold: a camera with a paper lens, an envelope with a folded flap, a pin standing up from its shadow. Behind every symbol lies a square sheet with its own folds: both diagonals, a cross fold or a single valley fold. The symbol for a busy app is picked by its job, and the paper by its usual colour.",
     "colours": "ten paper colours from indigo and sakura to matcha, persimmon and saffron",
     "tile": "a plain folded tile",
-    "related": ["papercut", "japandi"]
+    "related": [
+      "papercut",
+      "japandi"
+    ]
   },
   "spellbook": {
     "slug": "spellbook-magic-tome-icon-pack-story",
@@ -109,7 +130,10 @@
     "make_p": "Leather, woven cloth and dragon scale are the three cover materials, and every icon is bound in one of them. That variety matters, because a grid of identical books would look like a bookshelf in a catalogue. The wax seal colour is picked per cover so that it always stands out against it. The glow behind the foil was the final touch, and the one we changed most often. Too bright and the page looks lit by a phone, just right and it looks lit by a candle.",
     "colours": "ten cover colours: navy, orchid, honey, forest, oxblood, plum, teal, ash, rust and jade",
     "tile": "a bare book cover",
-    "related": ["leather", "gilded"]
+    "related": [
+      "leather",
+      "gilded"
+    ]
   },
   "stained": {
     "slug": "stained-glass-cathedral-icon-pack-story",
@@ -123,7 +147,10 @@
     "make_p": "A window of one repeated pattern looks like wallpaper, so the plates alternate between three: a quarry lattice of small diamond panes, bullseye roundels, or plain lead with a heavy border. The lead lines had to be thin enough to keep small symbols readable and thick enough to read as lead, and that balance took many rounds. The bloom comes last: a faint glow that spreads from the glass over the lead, which is what sells the idea that the light comes from behind.",
     "colours": "ten jewel tones: ruby, sapphire, emerald, amber, amethyst, teal, rose, citrine, smoke and ivory",
     "tile": "a plain lead plate",
-    "related": ["gems", "frosted"]
+    "related": [
+      "gems",
+      "frosted"
+    ]
   },
   "stickers": {
     "slug": "die-cut-stickers-vinyl-icon-pack-story",
@@ -137,7 +164,10 @@
     "make_p": "A page full of identical vinyl gets dull, so about one icon in six gets a holographic foil finish that shifts from pink to blue to gold. The effect is sparse on purpose. Just a few sparkles scattered through a full home screen feels like a treasure hunt, while too many turns it into a disco. The white border does a surprising amount of work: it separates each sticker from the sheet and from the wallpaper, so the grid stays readable.",
     "colours": "ten juicy sheet colours: blueberry, bubblegum, lemon, lime, cherry, grape, lagoon, slate, tangerine and mint",
     "tile": "a bare sheet",
-    "related": ["kawaii", "gummy"]
+    "related": [
+      "kawaii",
+      "gummy"
+    ]
   },
   "sushi": {
     "slug": "sushi-nigiri-maki-icon-pack-story",
@@ -151,7 +181,10 @@
     "make_p": "The plates come in three materials: black lacquer with a deep gloss, celadon ceramic with a fine crackle in the glaze, and woven bamboo with slats you can feel. The toppings double as the colour scheme, so the same symbol can be tuna-red, avocado-green or tamago-yellow. The glossy toppings were the challenge, because wet fish and boiled egg need different kinds of shine. We ended up with one sheen for fish, a harder one for egg, and a matte one for rice.",
     "colours": "ten toppings that make ten colour schemes: mackerel, shrimp, tamago, avocado, tuna, eel, roe, ginger, salmon and cucumber",
     "tile": "a plain plate",
-    "related": ["ceramic", "woodblock"]
+    "related": [
+      "ceramic",
+      "woodblock"
+    ]
   },
   "voxel": {
     "slug": "voxel-world-block-icon-pack-story",
@@ -165,7 +198,10 @@
     "make_p": "The plate behind each symbol is a small scene in three flavours: a bright sky with square clouds and a square sun, a dark cave of stone blocks with ore specks, or a dusk with stars and a moon. The three alternate across your apps, so the screen reads like a map and not a grid. The renderer works in real voxels, so symbols that have curves, such as a clock or a compass, are rebuilt to look good as stairs of cubes rather than blurred.",
     "colours": "ten block palettes: water, cherry, sand, grass, brick, amethyst, ice, stone, lava and snow",
     "tile": "a bare plate",
-    "related": ["circuit", "stickers"]
+    "related": [
+      "circuit",
+      "stickers"
+    ]
   },
   "woodblock": {
     "slug": "woodblock-print-ink-icon-pack-story",
@@ -179,6 +215,317 @@
     "make_p": "The off-register layer is the detail we are proudest of. A perfect print looks like a computer made it, so we shift one ink layer by a hair and let the grain show through. The tiles come on three papers: cream washi, grey-green celadon and warm tan, each with soft fibres and slightly worn edges. Together they make a home screen that feels pulled from a portfolio rather than rendered by a machine.",
     "colours": "eleven traditional inks: indigo, vermilion, ochre, moss, plum, slate, rust, teal, rose, celadon and sumi black",
     "tile": "a plain washi tile",
-    "related": ["japandi", "papercut"]
+    "related": [
+      "japandi",
+      "papercut"
+    ]
+  },
+  "axolotl": {
+    "slug": "axolotl-bubbles-icon-pack-story",
+    "title": "A Pink Axolotl in a Soap Bubble: The Axolotl Bubbles Icon Pack Story",
+    "subtitle": "Clear pond water, rising bubbles and a gill-frilled face behind every app.",
+    "description": "Axolotl Bubbles is live on Google Play: 3,200+ icons of pastel axolotls drifting in soap bubbles, with matching wallpapers and 16 languages.",
+    "intro": "Picture a clear pond, a shaft of light and a pink axolotl smiling inside a shimmering soap bubble. Axolotl Bubbles puts that scene behind every app on your Android phone, and it is now live on Google Play.",
+    "style_h": "Who lives in the bubble",
+    "style_p": "Every symbol becomes an axolotl with wide-set eyes, rosy cheeks, a small happy smile and three fluffy gill frills on each side. Its body takes the colour of the symbol, so a phone, a camera or a shopping cart stays recognisable: the symbol is the body itself. Each bubble is see-through glass with a bright rim, a curved highlight and a soft glow at the bottom.",
+    "make_h": "The water around it",
+    "make_p": "Tiny bubbles rise through the water around every axolotl, and the tile behind changes from icon to icon: shafts of light, floating bubbles or rippling caustics. The pack comes in ten water colours, so a well-known app wears the shade nearest to its usual colour and the grid still looks like one pond.",
+    "colours": "ten water colours: bluebell, pinkie, gold, algae, coral, lilac, lagoon, pearl, peach and minty",
+    "tile": "water tile",
+    "wall_h": "Wallpapers that feel like the pond",
+    "wall_p": "The Wallpapers tab sorts the matching wallpapers into Classic, Premium and Live, and you can set any of them for the home screen, the lock screen or both. A home screen with bubble pets looks calmest on a wallpaper made for them, and the app keeps the choice one tap away.",
+    "launch_p": "The 16 app languages mean the guide for your launcher reads in your own language, from the first Apply tap to the icon request screen.",
+    "related": [
+      "gummy",
+      "kawaii"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "boba": {
+    "slug": "bubble-tea-buddies-icon-pack-story",
+    "title": "Pearls, Straws and Tiny Faces: The Bubble Tea Buddies Icon Pack Story",
+    "subtitle": "A tray of fresh boba drinks, one cup for every app.",
+    "description": "Bubble Tea Buddies is live on Google Play: 3,200+ boba cup icons with straws, tapioca pearls and smiling faces, plus matching wallpapers in 16 languages.",
+    "intro": "Some icon packs decorate your apps. Bubble Tea Buddies pours them into cups. Every symbol on your home screen, in the drawer and in folders is a glass of boba, and the pack is live on Google Play today.",
+    "style_h": "The cup",
+    "style_p": "Each symbol is a glass cup filled with a pastel milk tea or fruit tea, with a white gloss band down one side, a striped straw sticking out of the top and a pale dome lid. A row of dark tapioca pearls rests at the bottom, and above them sits a tiny face with glossy dot eyes, rosy cheeks and a little smile. Very thin symbols skip the pearls and keep a pair of shiny eyes.",
+    "make_h": "A tray of flavours",
+    "make_p": "Bubbles and hearts float around the cup, on a pastel tile with pink polka dots, scattered pearls or candy straw stripes. Flavour, face and tile differ on each icon, so a packed screen reads like a whole tray of fresh drinks. The ten drink colours are blue pea, lychee, mango, matcha, melon, taro, lagoon, oat, peach and mojito.",
+    "colours": "ten drink colours: blue pea, lychee, mango, matcha, melon, taro, lagoon, oat, peach and mojito",
+    "tile": "polka wall tile",
+    "wall_h": "Something sweet behind the cups",
+    "wall_p": "The pack ships classic and premium wallpapers made to go with the cups, and you set them from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for Bubble Tea Buddies is not available yet, so for now the pack is a still, sweet affair.",
+    "launch_p": "The app speaks 16 languages, which helps when the Apply guide has to walk someone through their launcher.",
+    "related": [
+      "gummy",
+      "sushi"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "capybara": {
+    "slug": "capybara-spa-day-icon-pack-story",
+    "title": "A Hot Spring for Your Home Screen: The Capybara Spa Day Icon Pack Story",
+    "subtitle": "Steam, wooden rims and a capybara with a towel on its head.",
+    "description": "Capybara Spa Day is live on Google Play: 3,200+ calm hot spring icons with a sleepy capybara behind every app, plus wallpapers and 16 languages.",
+    "intro": "Slow days deserve a slow home screen. Capybara Spa Day gives your launcher a soak: every icon sits on the wooden rim of a steaming hot spring while a calm capybara peeks over the edge. The pack is live on Google Play now.",
+    "style_h": "A bath for every app",
+    "style_p": "Each symbol is built as a wooden bath rim. A capybara wearing a small ornament on its head watches from behind it, warm water ripples along the bottom and soft curls of steam drift up. The little face stays sleepy and content, which makes even a crowded screen feel quieter, and the towel on its head differs from one icon to the next.",
+    "make_h": "Three bath house walls",
+    "make_p": "Behind the bath you see warm wooden boards, small glazed bathroom tiles or a pattern of gentle waves. Ten spa colours tint the water: lagoon, peach, yuzu, bamboo, maple, lavender, jade, stone, mandarin and steam. Busy apps get the spring that looks closest to their own colour.",
+    "colours": "ten spa colours: lagoon, peach, yuzu, bamboo, maple, lavender, jade, stone, mandarin and steam",
+    "tile": "bath house wall tile",
+    "wall_h": "Quiet wallpapers to match",
+    "wall_p": "Capybara Spa Day comes with 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the icons. Pick one in the Wallpapers tab and the lock screen can share the calm of the home screen.",
+    "launch_p": "With 16 languages built in, the Apply guide and the icon request screen are readable wherever you are.",
+    "related": [
+      "japandi",
+      "woolly"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "catcafe": {
+    "slug": "cat-cafe-icon-pack-story",
+    "title": "Regulars at the Window Table: The Cat Cafe Icon Pack Story",
+    "subtitle": "Plump coffee house cats with cocoa outlines on a warm cafe wall.",
+    "description": "Cat Cafe is live on Google Play: 3,200+ cozy cafe cat icons in ten coat colours, with matching wallpapers and 16 languages in the app.",
+    "intro": "Every cafe has its regulars. In Cat Cafe the regulars are your apps, each one a plump little cat in a coffee house colour, and the pack is live on Google Play. Pointed ears, whiskers and a curled tail now live on your launcher.",
+    "style_h": "The cat",
+    "style_p": "Each symbol is outlined in cocoa brown with a thin cream rim. Pointed ears with pink insides, rosy cheeks and a tiny W mouth sit on the shape, paws and a tail peek out at the bottom, and a wisp of steam curls above. Some cats have tabby stripes or a patch over one eye, and thin symbols such as a signal or a bicycle get a pair of eyes and a nose instead of ears.",
+    "make_h": "The cafe wall",
+    "make_p": "Behind every cat is a warm wall tile of polka dots, wallpaper stripes or paw prints, with a darker counter strip along the bottom. No two cats match: coat, face and wall shift with every icon, and a full screen fills up like a room of regulars. The ten coats are blueberry, strawberry, custard, matcha, cherry, taro, seafoam, oat, caramel and peppermint.",
+    "colours": "ten coat colours: blueberry, strawberry, custard, matcha, cherry, taro, seafoam, oat, caramel and peppermint",
+    "tile": "polka wall tile",
+    "wall_h": "A wallpaper for the lounge",
+    "wall_p": "Alongside the 12 classic wallpapers, the Wallpapers tab has premium wallpapers and live ones that move. They are made to go with the cats, and any of them can be set for the home screen, the lock screen or both.",
+    "launch_p": "The app is available in 16 languages, so the dashboard and the launcher guide are not just for English readers.",
+    "related": [
+      "kawaii",
+      "critters"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "cloudpets": {
+    "slug": "cloud-pets-icon-pack-story",
+    "title": "Fluffy Clouds with Faces: The Cloud Pets Icon Pack Story",
+    "subtitle": "Scalloped edges, rosy cheeks and a pastel sky behind every app.",
+    "description": "Cloud Pets is live on Google Play: 3,200+ puffy pastel cloud icons with sleepy and happy faces, matching wallpapers and 16 languages.",
+    "intro": "Look up and some clouds are smiling. Cloud Pets lets fluffy pastel clouds carry your apps across the home screen, the drawer and every folder, and the pack is live on Google Play.",
+    "style_h": "The cloud",
+    "style_p": "Each symbol wears a scalloped, puffy edge lit by a soft white glow instead of a dark outline. Inside it sits a sleepy or happy face with rosy cheeks. Nearby you may find a tiny sun, a rainbow, a few raindrops or twinkling stars. Symbols too thin for a face are given two round eyes and a few stars.",
+    "make_h": "The sky",
+    "make_p": "Everything rests on a pastel sky tile with cloudlets, stars or a faint rainbow. Cloud colour, face and weather vary from one icon to the next, so a busy screen becomes a sky full of friendly clouds. The ten sky colours are drizzle, candy, sunbeam, meadow, sunset, dusk, breeze, mist, peachy and minty.",
+    "colours": "ten sky colours: drizzle, candy, sunbeam, meadow, sunset, dusk, breeze, mist, peachy and minty",
+    "tile": "pastel sky tile",
+    "wall_h": "Skies to set behind them",
+    "wall_p": "The Wallpapers tab holds 12 classic wallpapers, premium wallpapers and live wallpapers that move. All are made to go with the clouds, and you can set one for the home screen, the lock screen or both without leaving the app.",
+    "launch_p": "Sixteen languages in the app mean taking off with the Apply guide is just as easy in your own language.",
+    "related": [
+      "watercolour",
+      "gummy"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "cozyisland": {
+    "slug": "cozy-island-icon-pack-story",
+    "title": "Hand-Carved Signs on a Small Island: The Cozy Island Icon Pack Story",
+    "subtitle": "Thick wooden boards, a cream rim and a bit of green in the corner.",
+    "description": "Cozy Island is live on Google Play: 3,200+ icons as hand-carved wooden village signs on pastel island scenes, with wallpapers and 16 languages.",
+    "intro": "On a small island village every shop and house hangs a hand-carved sign. Cozy Island gives your icons that treatment, and the pack is live on Google Play: thick wooden boards, a cream rim and a bit of green tucked into the corner.",
+    "style_h": "The sign",
+    "style_p": "Each symbol is a rounded wooden sign. Look closely and you will find planks that differ a little in tone, fine grain running along the boards, a groove carved just inside the edge and a dark outline that keeps the shape clear on a small screen. Some parts are painted cream or leaf green, so a symbol reads at a glance.",
+    "make_h": "Sky and sea behind the board",
+    "make_p": "Behind every sign sits a pastel scene in a wooden frame: a sandy shore with soft waves, a green meadow with a winding path, or a quiet cove under a pale sun. Leaf sprigs and one small flower fill the corners, and the flower changes colour from icon to icon. The ten colours are sky, rose, sunny, meadow, coral, dusk, lagoon, slate, apricot and mint.",
+    "colours": "ten scene colours: sky, rose, sunny, meadow, coral, dusk, lagoon, slate, apricot and mint",
+    "tile": "island scene",
+    "wall_h": "Island wallpapers, still ones",
+    "wall_p": "Cozy Island includes 12 classic wallpapers and premium wallpapers, set from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for this pack is not available yet, so the island stays gently still for now.",
+    "launch_p": "The app is translated into 16 languages, from the dashboard to the Apply guide.",
+    "related": [
+      "woodblock",
+      "marquetry"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "dinos": {
+    "slug": "dino-tots-icon-pack-story",
+    "title": "Fresh Out of the Shell: The Dino Tots Icon Pack Story",
+    "subtitle": "A nursery of pastel baby dinos, each cradling an app.",
+    "description": "Dino Tots is live on Google Play: 3,200+ pastel baby dino icons hatching from eggshells, with matching wallpapers and 16 languages in the app.",
+    "intro": "Somewhere between the egg and the first roar, a baby dino is holding your app. Dino Tots turns the icons on your phone into a nursery of pastel tots, and the pack is live on Google Play.",
+    "style_h": "The nursery",
+    "style_p": "Each symbol is cradled by a chubby baby dino drawn with soft shading and a thin dark green line. A cream eggshell with a zigzag edge wraps its lower half, a row of pointy plates runs over its head and a stubby tail pokes out at the side. Spots, rosy cheeks and two shiny dot eyes make it look sleepy and pleased.",
+    "make_h": "Speckled tiles and a pastel palette",
+    "make_p": "Behind the tot sits a pastel square with a sprinkle of confetti, big soft spots or a field of tiny eggs, always a lighter relative of the dino colour. The ten colours are bluebird, bubblegum, banana, fern, salmon, grape, lagoon, pebble, apricot and mintchip.",
+    "colours": "ten pastel colours: bluebird, bubblegum, banana, fern, salmon, grape, lagoon, pebble, apricot and mintchip",
+    "tile": "pastel speckle tile",
+    "wall_h": "Wallpapers for the hatchlings",
+    "wall_p": "Classic, premium and live wallpapers are in the app: 12 classic ones, premium ones and live ones that move, all made to go with the dinos. Set any of them for the home screen, the lock screen or both.",
+    "launch_p": "Sixteen app languages cover the dashboard, the launcher guide and the request screen.",
+    "related": [
+      "critters",
+      "kawaii"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "dragons": {
+    "slug": "pocket-dragons-icon-pack-story",
+    "title": "A Hoard Where Every Coin Has Hatched: The Pocket Dragons Icon Pack Story",
+    "subtitle": "Glossy baby dragons on jewel tiles, each hugging its symbol like treasure.",
+    "description": "Pocket Dragons is live on Google Play: 3,200+ glossy baby dragon icons on jewel tiles in ten gem colours, with wallpapers and 16 languages.",
+    "intro": "Imagine a hoard where every coin has hatched. Pocket Dragons puts a glossy baby dragon behind the icons on your phone, each one hugging its symbol like a favourite treasure, and the pack is live on Google Play.",
+    "style_h": "Meet the dragon",
+    "style_p": "The dragon is round, gem-bright and a little shiny, with a thin dark outline so it stays clear on a small screen. Two cream horns curve up from its head, a few spiky plates run between them, bat wings stretch out from the sides and a curly tail ends in a little spade. Big glossy eyes and rosy cheeks complete the face, and the symbol sits in front like a belly full of treasure.",
+    "make_h": "Jewel tiles and ten gems",
+    "make_p": "Every dragon rests on a glossy tile that catches the light: a clean gem with a bright gloss band, a bed of soft scales or a night sky of tiny sparkles. The tile colour follows the dragon, so the whole icon feels cut from one stone. The dragons come in sapphire, orchid, topaz, emerald, ruby, amethyst, aquamarine, moonstone, amber and jade.",
+    "colours": "ten jewel colours: sapphire, orchid, topaz, emerald, ruby, amethyst, aquamarine, moonstone, amber and jade",
+    "tile": "glossy gem tile",
+    "wall_h": "A treasure room for your wallpaper",
+    "wall_p": "Pocket Dragons includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the dragons. They live in the Wallpapers tab, ready for the home screen, the lock screen or both.",
+    "launch_p": "The 16 languages in the app make the Apply guide friendly for new dragon keepers everywhere.",
+    "related": [
+      "gems",
+      "gilded"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "hologram": {
+    "slug": "hologram-icon-pack-story",
+    "title": "Your Apps, Projected: The Hologram Icon Pack Story",
+    "subtitle": "Translucent symbols above an emitter pad, flickering on a dark metal console.",
+    "description": "Hologram is live on Google Play: 3,200+ sci-fi icons as flickering projections on dark consoles in ten beam colours, with wallpapers and 16 languages.",
+    "intro": "Your apps, projected. Hologram turns the icons on your phone into light: a translucent symbol hovering above an emitter pad, caught in a cone of beam on a dark metal console panel. The pack is live on Google Play.",
+    "style_h": "The projection",
+    "style_p": "Each symbol is a see-through body with fine scanlines running through it, a bright glowing edge and a faint ghost copy just behind it. Now and then a band of lines slips sideways, the way a weak signal flickers. Small details such as lenses, notes and keys are brightened on purpose so they stay readable.",
+    "make_h": "The console and ten beams",
+    "make_p": "Under every projection sits a round emitter pad with a soft beam rising from it. The panel is dark metal with seams, rivets and a faint screen grain, in three layouts: plain seams, split plates and vent grilles. The beams come in azure, fuchsia, amber, lime, crimson, violet, cyan, steel, ember and mint.",
+    "colours": "ten beam colours: azure, fuchsia, amber, lime, crimson, violet, cyan, steel, ember and mint",
+    "tile": "console panel",
+    "wall_h": "Light on a dark screen",
+    "wall_p": "The Wallpapers tab offers 12 classic wallpapers, premium wallpapers and live wallpapers that move. All are made to go with the projections. A live wallpaper on a hologram home screen is the obvious pairing, and the app sets any of them in a tap.",
+    "launch_p": "With 16 languages in the app, powering up the pack reads the same in your own tongue.",
+    "related": [
+      "circuit",
+      "chrome"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "mochi": {
+    "slug": "mochi-friends-icon-pack-story",
+    "title": "Soft Rice Cakes with Sleepy Faces: The Mochi Friends Icon Pack Story",
+    "subtitle": "Squishy pastel shapes dusted with rice flour, on a tray from a tea shop.",
+    "description": "Mochi Friends is live on Google Play: 3,200+ squishy mochi icons with sleepy faces in ten pastels, plus matching wallpapers and 16 languages.",
+    "intro": "Mochi Friends squashes your apps into soft rice cakes. Sleepy faces, big pink cheeks and a gentle, squishy mood now sit on the main screen, the app list and every folder, and the pack is live on Google Play.",
+    "style_h": "The mochi",
+    "style_p": "Each symbol is rounded and flattened like a freshly pressed mochi, in a soft pastel colour with a pink outline and a light dusting of rice flour along the bottom. The face is always sleepy: closed eyes, big rosy cheeks and a tiny mouth. Some mochi wear a strawberry or a little leaf on top. There are no arms and no sparkles, only calm, round shapes.",
+    "make_h": "The cloth underneath",
+    "make_p": "Under each mochi lies a pastel tile with dots, sakura petals or a soft gingham cloth. Colour, face and topper differ on every icon, giving a packed screen the look of a tray of sweets from a Japanese tea shop. The ten pastels are soda, sakura, custard, matcha, anko, taro, ramune, rice, yuzu and melon.",
+    "colours": "ten pastels: soda, sakura, custard, matcha, anko, taro, ramune, rice, yuzu and melon",
+    "tile": "dotted tile",
+    "wall_h": "Wallpapers as soft as the icons",
+    "wall_p": "Mochi Friends ships 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the rice cakes. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "launch_p": "The app has 16 languages, so the guide for your launcher comes in your own.",
+    "related": [
+      "kawaii",
+      "gummy"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "ocean": {
+    "slug": "ocean-buddies-icon-pack-story",
+    "title": "Jellyfish, Octopuses and a Whale: The Ocean Buddies Icon Pack Story",
+    "subtitle": "Smiling sea creatures drifting through bright and deep water.",
+    "description": "Ocean Buddies is live on Google Play: 3,200+ sea creature icons from jellyfish to whales in ten sea shades, with wallpapers and 16 languages.",
+    "intro": "Dive in: your apps have just made friends with the ocean. Ocean Buddies turns the icons into smiling jellyfish, octopuses, fish and whales that drift through the water with a trail of bubbles, and the pack is live on Google Play.",
+    "style_h": "The crew",
+    "style_p": "Each symbol is the body of a sea creature. Depending on the icon it grows a jellyfish bell with wavy tentacles, an octopus with curled legs, a fish with a forked tail and fins, or a whale with a fluke and a water spout. Every one has big shiny eyes, rosy cheeks and a happy smile.",
+    "make_h": "Bright and deep water",
+    "make_p": "Behind the creature the sea changes from icon to icon: sunny turquoise with light rays, dark blue with drifting specks, or a kelp bed along the sea floor. Small bubbles rise around it, and some icons have a starfish resting in the corner. The ten sea shades are whale, jelly, sunfish, seagrass, crab, octopus, reef, shark, clownfish and lagoon.",
+    "colours": "ten sea shades: whale, jelly, sunfish, seagrass, crab, octopus, reef, shark, clownfish and lagoon",
+    "tile": "deep water tile",
+    "wall_h": "A sea view for the wallpaper slot",
+    "wall_p": "The Wallpapers tab has 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the creatures. Choose one for the home screen, the lock screen or both and the whole phone goes under water.",
+    "launch_p": "Sixteen app languages mean setting sail with the Apply guide works for sailors everywhere.",
+    "related": [
+      "watercolour",
+      "critters"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "pixel": {
+    "slug": "pixel-pets-icon-pack-story",
+    "title": "Press Start on Your Home Screen: The Pixel Pets Icon Pack Story",
+    "subtitle": "Arcade critters drawn square by square on a strict 24 by 24 grid.",
+    "description": "Pixel Pets is live on Google Play: 3,200+ retro pixel critter icons with a limited arcade palette, plus matching wallpapers and 16 languages.",
+    "intro": "Press start: your apps have been turned into little arcade critters. Pixel Pets shows chunky cats, bunnies, foxes, birds, slimes and pups drawn square by square, with hard edges and a limited game palette, and the pack is live on Google Play.",
+    "style_h": "The pixel party",
+    "style_p": "Every symbol sits on a strict 24 by 24 grid and is the body of a tiny pet. Depending on the icon it wears pointed cat ears, tall bunny ears, round bear ears, floppy dog ears or no ears at all, plus a face with glinting pixel eyes, pink cheeks, a tail and two stubby paws. A one pixel outline and a hard shadow keep it readable.",
+    "make_h": "Retro screens and dithered shading",
+    "make_p": "Behind the critter you get a checkerboard, a scanline monitor or a night sky with twinkling pixel stars, all inside a bevelled pixel frame. Shading uses the old trick of dithered dots instead of smooth gradients, and because every icon is made of whole pixels it stays sharp at any size. The ten arcade colours are cyan, bubblegum, sunny, slime, ruby, grape, aqua, silver, tangerine and minty.",
+    "colours": "ten arcade colours: cyan, bubblegum, sunny, slime, ruby, grape, aqua, silver, tangerine and minty",
+    "tile": "retro pixel tile",
+    "wall_h": "Backgrounds for player one",
+    "wall_p": "Pixel Pets includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the critters. They are one tap away in the Wallpapers tab, for the home screen, the lock screen or both.",
+    "launch_p": "The 16 languages in the app mean the Apply guide is a level every player can clear.",
+    "related": [
+      "voxel",
+      "stickers"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "pups": {
+    "slug": "pups-and-treats-icon-pack-story",
+    "title": "A Game of Fetch Across Your Phone: The Pups and Treats Icon Pack Story",
+    "subtitle": "Floppy ears, cream snouts and biscuit tiles on every page.",
+    "description": "Pups and Treats is live on Google Play: 3,200+ happy puppy icons with biscuit tiles in ten colours, plus matching wallpapers and 16 languages.",
+    "intro": "Pups and Treats fills your phone with happy puppies. Each icon grows floppy ears, a cream snout and a wagging tail, so every page of the home screen feels like a game of fetch. The pack is live on Google Play.",
+    "style_h": "The pup",
+    "style_p": "Each symbol is a chubby little dog in a bright puppy colour, outlined in warm brown with a thin cream rim. Floppy ears hang from the top corners in a golden, brown, cream, grey or dark tone, and a cream muzzle carries a big nose and a smile. Some pups stick out a pink tongue or wear a patch over one eye, a short tail wags at the side and little paws peek out below.",
+    "make_h": "The treat tile",
+    "make_p": "Bones, hearts and tiny donuts float around each pup, on a biscuit tile with cookie rounds, bones or paw prints. Fur tone, face and biscuit vary icon by icon, which makes a crowded screen feel like a sunny afternoon at the dog park. The ten colours are bluey, bubblegum, butter, clover, ketchup, plum, teal, pebble, pumpkin and minty.",
+    "colours": "ten puppy colours: bluey, bubblegum, butter, clover, ketchup, plum, teal, pebble, pumpkin and minty",
+    "tile": "biscuit tile",
+    "wall_h": "Wallpapers for the dog park",
+    "wall_p": "The pack comes with 12 classic wallpapers and premium wallpapers made to go with the pups, set from the Wallpapers tab for the home screen, the lock screen or both. A live wallpaper for Pups and Treats is not available yet.",
+    "launch_p": "The app speaks 16 languages, so the guide for your launcher is easy to follow wherever you live.",
+    "related": [
+      "critters",
+      "kawaii"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
+  },
+  "robots": {
+    "slug": "tiny-robots-icon-pack-story",
+    "title": "Switch On the Workshop Lights: The Tiny Robots Icon Pack Story",
+    "subtitle": "Chibi machines with glowing neon eyes on pastel blueprint tiles.",
+    "description": "Tiny Robots is live on Google Play: 3,200+ chibi robot icons with glowing faces in ten metals, plus matching wallpapers and 16 languages.",
+    "intro": "Switch on the workshop lights: your apps just got tiny robot bodies. Tiny Robots gives every icon a chibi machine to live in, with a glowing face for a friendly hello, and the pack is live on Google Play.",
+    "style_h": "The build",
+    "style_p": "The symbol is the robot's chest panel. Above it sits a rounded head of brushed metal with a thin slate outline and a dark screen that shows two neon eyes, round, curved or tall, and often a smile. A glowing ball on a short antenna crowns the head, round bolts stick out at the ears and corners, and little arms and boxy feet complete the body.",
+    "make_h": "Blueprint tiles and metal colours",
+    "make_p": "Behind each robot lies a pale tile marked like a design sheet: a fine grid, a field of dots or rows of plus signs. It keeps the screen tidy and makes the metal stand out. The metals are cobalt, magenta, solar, lime, crimson, violet, cyan, steel, copper and jade.",
+    "colours": "ten metal colours: cobalt, magenta, solar, lime, crimson, violet, cyan, steel, copper and jade",
+    "tile": "blueprint tile",
+    "wall_h": "Wallpapers from the same workshop",
+    "wall_p": "Tiny Robots includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the machines. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "launch_p": "With 16 languages built in, turning the robots on is a short, readable guide for everyone.",
+    "related": [
+      "circuit",
+      "chrome"
+    ],
+    "modern": true,
+    "date": "2026-12-02"
   }
 }
