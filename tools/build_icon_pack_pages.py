@@ -43,6 +43,12 @@ SHOTS = [
 ]
 WIDTHS = (360, 540)
 
+# Packs added in the December 2026 big update (3,219 icons, classic + premium + live wallpapers, 16 languages).
+# Their pages are created by create_page() from the Sushi page and use the newer texts.
+MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "dinos", "dragons",
+          "hologram", "mochi", "ocean", "pixel", "pups", "robots"]
+ICONS_TXT = "3,200+"
+
 
 def rd(path):
     with open(path, encoding="utf-8") as f:
@@ -63,6 +69,8 @@ def build_images(pack, force):
     out = os.path.join(SITE, "apps", "icon-packs", pack)
     shots, wps = [], []
     sd = os.path.join(REPO, "out", "screenshots", pack, "en")
+    if pack in MODERN:
+        sd = os.path.join(REPO, "out", "store12", pack, "screenshots", "en")
     os.makedirs(os.path.join(out, "shots"), exist_ok=True)
     for prefix, slot, _ in SHOTS:
         src = os.path.join(sd, prefix + ".png")
@@ -76,6 +84,12 @@ def build_images(pack, force):
                 h = round(im.height * w / im.width)
                 im.resize((w, h), Image.LANCZOS).save(dst, "WEBP", quality=76, method=6)
     feat = os.path.join(REPO, "out", "feature", pack, "en.png")  # current English feature graphic
+    if pack in MODERN:
+        feat = os.path.join(REPO, "out", "store12", pack, "feature", "en.png")
+        ic = os.path.join(REPO, "out", "store12", pack, "icon_512.png")
+        dst = os.path.join(out, "icon.webp")
+        if os.path.exists(ic) and stale(ic, dst, force):
+            Image.open(ic).convert("RGBA").resize((256, 256), Image.LANCZOS).save(dst, "WEBP", quality=85, method=6)
     if os.path.exists(feat):
         dst = os.path.join(out, "banner.webp")
         if stale(feat, dst, force):
@@ -95,8 +109,14 @@ def build_images(pack, force):
 
 
 def read_listing(pack):
-    d = os.path.join(REPO, "packs", pack, "store", "listing_seo", "en")
-    return rd(os.path.join(d, "short.txt")).strip(), rd(os.path.join(d, "full.txt")).strip()
+    for folder in ("listing_seo", "listing_seo2", "listing"):
+        d = os.path.join(REPO, "packs", pack, "store", folder, "en")
+        if os.path.exists(os.path.join(d, "full.txt")):
+            break
+    short, full = rd(os.path.join(d, "short.txt")).strip(), rd(os.path.join(d, "full.txt")).strip()
+    if pack in MODERN:
+        short, full = [x.replace("2,900+", ICONS_TXT).replace("2,900", "3,200") for x in (short, full)]
+    return short, full
 
 
 HEAD_RE = re.compile(r"^[A-Z][A-Z0-9 ,'&/-]{2,}$")
@@ -173,7 +193,25 @@ def img_tag(pack, slot, alt, lazy=True, sizes="(min-width:760px) 22vw, 62vw"):
             f'alt="{html.escape(alt, quote=True)}" width="{w2}" height="960" {attrs}>')
 
 
+def wallpaper_kinds(pack):
+    """(has_live) from the big update report; every pack in it has classic and premium wallpapers."""
+    for line in rd(os.path.join(REPO, "docs", "handoff", "packs_update_report.md")).splitlines():
+        cells = [c.strip() for c in line.split("|")]
+        if len(cells) > 3 and cells[1] == pack:
+            return "+live" in cells[2]
+    return False
+
+
+def modern_wall_note(pack):
+    if wallpaper_kinds(pack):
+        return ("Besides the 12 classic wallpapers, the Wallpapers tab has premium wallpapers and live wallpapers "
+                "that move, all made to go with the icons.")
+    return ("Besides the 12 classic wallpapers, the Wallpapers tab has premium wallpapers made to go with the icons. "
+            "A live wallpaper for this pack is not available yet.")
+
+
 def block(pack, title, shots, wps, full, short):
+    modern = pack in MODERN
     alts = {slot: alt for _, slot, alt in SHOTS}
     gal = "\n".join(
         "      " + img_tag(pack, s, f"{title}, {alts[s]}", lazy=(i > 1))
@@ -185,16 +223,16 @@ def block(pack, title, shots, wps, full, short):
     )
     wall_sec = f"""
   <section class="ip-wallpapers fade-in">
-    <h2>12 matching wallpapers</h2>
-    <p>Every wallpaper is made to go with the icons. Set one for the home screen, the lock screen or both, straight from the app.</p>
+    <h2>{"12 classic wallpapers" if modern else "12 matching wallpapers"}</h2>
+    <p>Every wallpaper is made to go with the icons. Set one for the home screen, the lock screen or both, straight from the app.{(" " + modern_wall_note(pack)) if modern else ""}</p>
     <div class="ip-wall-strip">
 {wall}
     </div>
   </section>
 """ if wps else ""
     feats = [
-        ("&#127912;", "2,900+ icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
-        ("&#127748;", "12 matching wallpapers", "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
+        ("&#127912;", f"{ICONS_TXT if modern else '2,900+'} icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
+        ("&#127748;", "Matching wallpapers" if modern else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),
         ("&#128179;", f"One-time EUR {PRICE}", "Pay once on Google Play, no subscription and no in-app purchases to unlock icons"),
@@ -249,8 +287,31 @@ def jsonld(pack, title, short, shots, page):
     return '<script type="application/ld+json">\n' + json.dumps(data, indent=2, ensure_ascii=False) + "\n</script>"
 
 
+def create_page(pack):
+    """New pack page: the Sushi page is the template; the generated block, metas and JSON-LD are filled by patch()."""
+    cfg = json.load(open(os.path.join(REPO, "packs", pack, "config.json"), encoding="utf-8"))
+    d = os.path.join(REPO, "packs", pack, "store", "listing_seo2", "en")
+    if not os.path.exists(d):
+        d = os.path.join(REPO, "packs", pack, "store", "listing", "en")
+    name = rd(os.path.join(d, "title.txt")).strip()  # e.g. "Axolotl Bubbles Icon Pack"
+    assert name.endswith(" Icon Pack"), name
+    head = name[: -len(" Icon Pack")]
+    tagline = cfg["tagline"]
+    page = rd(os.path.join(SITE, "sushi-icon-pack.html"))
+    page = page.replace("sushi", pack).replace("Sushi: Nigiri and Maki Icons", html.escape(name))
+    page = page.replace(f"<h1>{html.escape(name)}: <span>{html.escape(name)}</span></h1>", "")
+    page = re.sub(r"<h1>.*?</h1>", f"<h1>{html.escape(head)} <span>Icon Pack</span></h1>", page, count=1)
+    page = re.sub(r'(<p class="tagline">\s*)[^<]*?(\s*<a href="https://mortek.github.io/privacy)',
+                  lambda m: m.group(1) + html.escape(tagline[0].upper() + tagline[1:]) + "." + m.group(2), page, count=1)
+    page = page.replace("Sushi: Nigiri and Maki Icons", html.escape(name))
+    wr(os.path.join(SITE, f"{pack}-icon-pack.html"), page)
+    return name
+
+
 def patch(pack, force, images):
     path = os.path.join(SITE, f"{pack}-icon-pack.html")
+    if pack in MODERN and not os.path.exists(path):
+        create_page(pack)
     page = rd(path)
     title = split_title(page)
     if images:
