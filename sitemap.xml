@@ -354,6 +354,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/terms/arsenal-rush/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/terms/prism-bastion/</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.3</priority>
