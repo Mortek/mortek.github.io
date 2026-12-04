@@ -189,6 +189,16 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/prism-bastion.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/stardust-quarry.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/shadowrealm.html</loc>
     <lastmod>2026-11-23</lastmod>
     <priority>0.5</priority>
@@ -587,6 +597,16 @@
     <loc>https://mortek.github.io/terms/woolly-icon-pack/</loc>
     <lastmod>2026-11-23</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/prism-bastion-idle-defense-launch.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/stardust-quarry-idle-miner-launch.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog/balloon-foil-icon-pack-story.html</loc>

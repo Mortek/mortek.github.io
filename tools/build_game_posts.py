@@ -18,6 +18,8 @@ GAMES = {
 }
 D = "https://mortek.github.io"
 GAMES["crystal-garden"] = dict(name="Crystal Garden: Idle Merge", short="Crystal Garden", url=CG_PLAY if CG_LIVE else D + "/crystal-garden.html", btn="Get it on Google Play" if CG_LIVE else "See the game page", icon="apps/crystal garden/app_icon.png", page="crystal-garden.html", blurb="Merge gems into crystals on 18 floating islands. A calm idle garden that pays offline." + ("" if CG_LIVE else " Coming soon to Google Play."))
+GAMES["prism-bastion"] = dict(name="Prism Bastion: Idle Defense", short="Prism Bastion", url="https://play.google.com/store/apps/details?id=com.mortek.prismbastion", btn="Get it on Google Play", icon="apps/prism bastion/app_icon.png", page="prism-bastion.html", blurb="Slide your crystal core, pick glass weapons and hold the line. Earn while idle.")
+GAMES["stardust-quarry"] = dict(name="Stardust Quarry: Idle Miner", short="Stardust Quarry", url="https://play.google.com/store/apps/details?id=com.mortek.stardustquarry", btn="Get it on Google Play", icon="apps/stardust quarry/app_icon.png", page="stardust-quarry.html", blurb="Idle space miner: 100 planets, crew, comets, forge alloys, earn offline.")
 tpl = open("blog/whole.html", encoding="utf-8").read()
 head_tpl = tpl[:tpl.index('<script type="application/ld+json">')]
 footer = tpl[tpl.index("<footer>"):]
