@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mortek.github.io/about.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://mortek.github.io/books/profielfoto.jpeg</image:loc>
@@ -12,22 +12,32 @@
   </url>
   <url>
     <loc>https://mortek.github.io/ads-privacy.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/axolotl-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/balloon-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/boba-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/books.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://mortek.github.io/books/book_covers/Dopamine_Detox.jpg</image:loc>
@@ -59,298 +69,288 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mortek.github.io/capybara-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/capy-kingdom.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/catcafe-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/ceramic-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/chalk-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/chrome-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/circuit-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/clay-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/cloudpets-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/cozyisland-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/critters-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/crypto-mining-tycoon.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/crystal-garden.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/dinos-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/dragons-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/frosted-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/games-and-apps.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/gems-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/gilded-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/gummy-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/hologram-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/icon-packs.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/japandi-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/kawaii-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/leather-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/marquetry-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/mochi-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/music.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/music_visualizer.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/neon-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/ocean-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/origami-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/papercut-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/pixel-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/prism-bastion.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/privacy_policy.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://mortek.github.io/prism-bastion.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://mortek.github.io/pups-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://mortek.github.io/stardust-quarry.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://mortek.github.io/robots-icon-pack.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/shadowrealm.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/shadowrealm-payment-policy.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/shadowrealm-privacy.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/shadowrealm-tos.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/spellbook-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/stained-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/stardust-quarry.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/stickers-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/sushi-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terrazzo-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/tiny-legion.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/tower-defense-kingdom.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/void-swarm.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/voxel-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/watercolour-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/woodblock-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/woolly-icon-pack.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/diamondcut-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/sakura-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/chibimecha-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/deepsea-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/nebula-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/planetatlas-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/wintervillage-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/frutiger-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/goldbullion-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/sterling-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/terrarium-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/lofidesk-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/darkacademia-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/platinum-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -359,1017 +359,47 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://mortek.github.io/terms/prism-bastion/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/capybara-icon-pack/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
     <loc>https://mortek.github.io/terms/axolotl-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/balloon-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/boba-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/cactuspals-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/capybara-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/capy-kingdom/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/catcafe-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/ceramic-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/terms/chalk-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/chrome-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/circuit-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/clay-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/cloudpets-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/cozyisland-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/critters-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/crypto-mining-tycoon/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/crystal-garden/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/stardust-quarry/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/dinos-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/dragons-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/frosted-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/gems-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/gilded-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/gummy-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/hologram-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/japandi-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/kawaii-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/leather-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/marquetry-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/mochi-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/neon-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/ocean-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/origami-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/papercut-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/pixel-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/pups-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/robots-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/spellbook-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/stained-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/stickers-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/sushi-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/terrazzo-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/tiny-legion/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/tower-defense-kingdom/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/void-swarm/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/voxel-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/watercolour-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/woodblock-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/woolly-icon-pack/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/prism-bastion-idle-defense-launch.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/stardust-quarry-idle-miner-launch.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/balloon-foil-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/capy-kingdom-beginner-tips.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/capy-kingdom-rebirth-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/capy-kingdom-what-to-upgrade-first.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/ceramic-glazed-mosaic-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/chalk-on-slate-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/clay-plasticine-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-beginner-tips.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-idle-clicker-games-explained.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-is-it-worth-playing.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-prestige-and-ascension-explained.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-progress-faster.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/dopamine-detox.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/elemental-combos-explained.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/frosted-crystal-glass-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/gilded-enamel-gold-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/gummy-candy-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/idle-base-offline-earnings-explained.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/idle-shooter-games-android-explained.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/idle-survivor-games-android-explained.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/is-capy-kingdom-worth-playing.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/marquetry-wood-inlay-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/neon-glass-tube-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/papercut-shadowbox-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/progress-faster-tower-defense-kingdom.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/read-people-like-a-book.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/shadowrealm-beginner-tips.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/shadowrealm-casino-lottery-gambling-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/shadowrealm-crime-jail-stables-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/shadowrealm-ranks-and-progression-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/stitched-leather-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/stop-overthinking.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/terrazzo-marble-chip-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/the-discipline-blueprint.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/the-stoic-mind.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/tower-defense-kingdom-beginner-tips.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/tower-fusion-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/void-swarm-beginner-tips.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/watercolour-washes-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/wealth-without-permission.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/weapon-evolutions-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/what-is-crystal-garden-idle-merge.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/what-is-shadowrealm-age-of-darkness-browser-rpg.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/what-is-tower-defense-kingdom.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/what-is-void-swarm-idle-survivor.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/whole.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/woolly-knitted-icon-pack-story.html</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/liquid-metal-y2k-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/circuit-board-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/critter-pals-monster-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/gemstones-faceted-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/japandi-calm-minimal-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/kawaii-friends-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/origami-folded-paper-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/spellbook-magic-tome-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/stained-glass-cathedral-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/die-cut-stickers-vinyl-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/sushi-nigiri-maki-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/voxel-world-block-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/woodblock-print-ink-icon-pack-story.html</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/axolotl-bubbles-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/bubble-tea-buddies-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/capybara-spa-day-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/cat-cafe-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/cloud-pets-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/cozy-island-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/dino-tots-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/pocket-dragons-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/hologram-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/mochi-friends-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/ocean-buddies-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/pixel-pets-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/pups-and-treats-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/tiny-robots-icon-pack-story.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/axolotl-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/boba-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/capybara-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/catcafe-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/cloudpets-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/cozyisland-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/dinos-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/dragons-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/hologram-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/mochi-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/ocean-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/pixel-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/pups-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/robots-icon-pack.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/diamondcut-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/sakura-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/chibimecha-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/deepsea-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/nebula-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/planetatlas-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/wintervillage-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/frutiger-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/goldbullion-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/sterling-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terrarium-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/lofidesk-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/darkacademia-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/platinum-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/diamond-cut-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/sakura-anime-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/chibi-mecha-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/deep-sea-glow-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/nebula-galaxy-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/planet-atlas-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/winter-holiday-village-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/skygloss-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/gold-bullion-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/sterling-silver-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/terrarium-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/lofi-study-desk-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/dark-academia-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/platinum-noir-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/liquidglass-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/opalpearl-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/neumorphic-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/vaporwave-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/memphis80s-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/inkwash-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/chibiwitches-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/chibiknights-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/chibiastronauts-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/chibiidolband-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/skyisland-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/fruitfaces-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/kitchenfriends-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/cactuspals-icon-pack.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/liquid-glass-frosted-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/opal-pearl-iridescent-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/soft-ui-neumorphic-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/vaporwave-retro-sunset-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/memphis-pop-confetti-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/sumi-ink-brush-painted-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/chibi-witches-magic-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/chibi-knights-hero-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/chibi-astronauts-space-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/chibi-idol-band-pop-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/sky-island-floating-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/fruit-faces-kawaii-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/kitchen-friends-cute-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/blog/cactus-pals-plant-icon-pack-story.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/liquidglass-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/opalpearl-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/neumorphic-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/vaporwave-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/memphis80s-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/inkwash-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/chibiwitches-icon-pack/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://mortek.github.io/terms/chibiknights-icon-pack/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
@@ -1384,7 +414,87 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://mortek.github.io/terms/skyisland-icon-pack/</loc>
+    <loc>https://mortek.github.io/terms/chibiknights-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/chibimecha-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/chibiwitches-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/chrome-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/circuit-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/clay-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/cloudpets-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/cozyisland-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/critters-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/crypto-mining-tycoon/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/crystal-garden/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/darkacademia-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/deepsea-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/diamondcut-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/dinos-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/dragons-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/frosted-icon-pack/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
@@ -1394,13 +504,768 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/terms/frutiger-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/gems-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/gilded-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/goldbullion-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/gummy-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/hologram-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/inkwash-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/japandi-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/kawaii-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/terms/kitchenfriends-icon-pack/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://mortek.github.io/terms/cactuspals-icon-pack/</loc>
+    <loc>https://mortek.github.io/terms/leather-icon-pack/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/liquidglass-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/lofidesk-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/marquetry-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/memphis80s-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/mochi-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/nebula-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/neon-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/neumorphic-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/ocean-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/opalpearl-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/origami-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/papercut-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/pixel-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/planetatlas-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/platinum-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/prism-bastion/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/pups-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/robots-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/sakura-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/skyisland-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/spellbook-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/stained-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/stardust-quarry/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/sterling-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/stickers-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/studio-poster/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/sushi-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/terrarium-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/terrazzo-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/tiny-legion/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/tower-defense-kingdom/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/vaporwave-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/void-swarm/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/voxel-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/watercolour-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/wintervillage-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/woodblock-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/terms/woolly-icon-pack/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/axolotl-bubbles-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/balloon-foil-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/bubble-tea-buddies-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cactus-pals-plant-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/capybara-spa-day-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/capy-kingdom-beginner-tips.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/capy-kingdom-rebirth-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/capy-kingdom-what-to-upgrade-first.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cat-cafe-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/ceramic-glazed-mosaic-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/chalk-on-slate-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/chibi-astronauts-space-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/chibi-idol-band-pop-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/chibi-knights-hero-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/chibi-mecha-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/chibi-witches-magic-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/circuit-board-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/clay-plasticine-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cloud-pets-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cozy-island-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/critter-pals-monster-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-beginner-tips.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-idle-clicker-games-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-is-it-worth-playing.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-prestige-and-ascension-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/crypto-mining-tycoon-progress-faster.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/dark-academia-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/deep-sea-glow-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/diamond-cut-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/die-cut-stickers-vinyl-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/dino-tots-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/dopamine-detox.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/elemental-combos-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/frosted-crystal-glass-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/fruit-faces-kawaii-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/gemstones-faceted-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/gilded-enamel-gold-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/gold-bullion-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/gummy-candy-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/hologram-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/idle-base-offline-earnings-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/idle-shooter-games-android-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/idle-survivor-games-android-explained.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/is-capy-kingdom-worth-playing.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/japandi-calm-minimal-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/kawaii-friends-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/kitchen-friends-cute-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/liquid-glass-frosted-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/liquid-metal-y2k-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/lofi-study-desk-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/marquetry-wood-inlay-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/memphis-pop-confetti-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/mochi-friends-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/nebula-galaxy-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/neon-glass-tube-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/ocean-buddies-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/opal-pearl-iridescent-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/origami-folded-paper-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/papercut-shadowbox-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/pixel-pets-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/planet-atlas-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/platinum-noir-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/pocket-dragons-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/prism-bastion-idle-defense-launch.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/progress-faster-tower-defense-kingdom.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/pups-and-treats-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/read-people-like-a-book.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/sakura-anime-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/shadowrealm-beginner-tips.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/shadowrealm-casino-lottery-gambling-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/shadowrealm-crime-jail-stables-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/shadowrealm-ranks-and-progression-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/skygloss-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/sky-island-floating-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/soft-ui-neumorphic-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/spellbook-magic-tome-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/stained-glass-cathedral-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/stardust-quarry-idle-miner-launch.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/sterling-silver-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/stitched-leather-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/stop-overthinking.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/sumi-ink-brush-painted-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/sushi-nigiri-maki-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/terrarium-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/terrazzo-marble-chip-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/the-discipline-blueprint.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/the-stoic-mind.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tiny-robots-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tower-defense-kingdom-beginner-tips.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tower-fusion-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/vaporwave-retro-sunset-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/void-swarm-beginner-tips.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/voxel-world-block-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/watercolour-washes-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/wealth-without-permission.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/weapon-evolutions-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/what-is-crystal-garden-idle-merge.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/what-is-shadowrealm-age-of-darkness-browser-rpg.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/what-is-tower-defense-kingdom.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/what-is-void-swarm-idle-survivor.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/whole.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/winter-holiday-village-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/woodblock-print-ink-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/woolly-knitted-icon-pack-story.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

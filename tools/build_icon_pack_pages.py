@@ -322,6 +322,17 @@ def status_block(pack, title):
 STATUS_RE = re.compile(r'<p>Android icon pack, [^\n]*</p>\n  (?:<a class="store-badge".*?</a>|<span class="coming-soon-badge">.*?</span>)', re.S)
 
 
+ROBOTS_TAG = '<meta name="robots" content="noindex,follow">'
+
+
+def set_robots(page, live):
+    """Coming soon pages are thin near-duplicates: noindex until the pack is live, then the tag is removed."""
+    page = page.replace(ROBOTS_TAG + "\n", "")
+    if not live:
+        page = page.replace('<meta name="theme-color"', ROBOTS_TAG + '\n<meta name="theme-color"', 1)
+    return page
+
+
 def add_to_sitemap(pack):
     p = os.path.join(SITE, "sitemap.xml")
     s, loc = rd(p), f"{DOMAIN}/{pack}-icon-pack.html"
@@ -386,7 +397,9 @@ def patch(pack, force, images):
     page = page[:a] + new + page[b:]
     if pack in NEW_WAVES:
         page = STATUS_RE.sub(lambda m: status_block(pack, title), page, count=1)
-        add_to_sitemap(pack)
+        page = set_robots(page, live=is_live(pack))
+        if is_live(pack):  # coming soon pages are noindex and stay out of the sitemap
+            add_to_sitemap(pack)
     wr(path, page)
     return len(shots), len(wps)
 
