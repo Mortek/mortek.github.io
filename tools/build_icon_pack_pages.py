@@ -25,6 +25,10 @@ import sys
 
 from PIL import Image
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402  (pack lists and the LIVE_PACKS flag)
+from ip_common import NEW_WAVES, WAVE4_DATE, is_live  # noqa: E402
+
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-icon-packs"))
 DOMAIN = "https://mortek.github.io"
@@ -90,6 +94,11 @@ def build_images(pack, force):
     if pack in MODERN:
         feat = os.path.join(REPO, "out", "store12", pack, "feature", "en.png")
         ic = os.path.join(REPO, "out", "store12", pack, "icon_512.png")
+        dst = os.path.join(out, "icon.webp")
+        if os.path.exists(ic) and stale(ic, dst, force):
+            Image.open(ic).convert("RGBA").resize((256, 256), Image.LANCZOS).save(dst, "WEBP", quality=85, method=6)
+    if pack in NEW_WAVES:  # new waves: icon from the pack's store folder, screenshots and feature graphic from out/
+        ic = os.path.join(REPO, "packs", pack, "store", "icon_512.png")
         dst = os.path.join(out, "icon.webp")
         if os.path.exists(ic) and stale(ic, dst, force):
             Image.open(ic).convert("RGBA").resize((256, 256), Image.LANCZOS).save(dst, "WEBP", quality=85, method=6)
@@ -273,7 +282,7 @@ def block(pack, title, shots, wps, full, short):
 
 
 def jsonld(pack, title, short, shots, page):
-    m = re.search(r'"url": "(https://play\.google\.com/[^"]+)"', page)
+    live = is_live(pack)
     data = {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
@@ -285,9 +294,34 @@ def jsonld(pack, title, short, shots, page):
         "screenshot": [f"{DOMAIN}/apps/icon-packs/{pack}/shots/{s}-540.webp" for s in shots],
         "offers": {"@type": "Offer", "price": PRICE, "priceCurrency": "EUR"},
         "author": {"@type": "Organization", "name": "Mortek"},
-        "url": m.group(1),
+        # a pack that is not on Google Play yet points at its own page, never at a store listing that does not exist
+        "url": ip_common.PLAY_URL + pack if live else f"{DOMAIN}/{pack}-icon-pack.html",
     }
+    if not live:
+        data["offers"]["availability"] = "https://schema.org/PreOrder"
     return '<script type="application/ld+json">\n' + json.dumps(data, indent=2, ensure_ascii=False) + "\n</script>"
+
+
+def status_block(pack, title):
+    """Price line and store badge of a new-wave page: Play badge when live, 'Coming soon' text otherwise."""
+    t = html.escape(title, quote=True)
+    if is_live(pack):
+        return (f'<p>Android icon pack, one-time purchase of &euro;{PRICE} on Google Play, no ads, no subscription.</p>\n'
+                f'  <a class="store-badge" href="{ip_common.PLAY_URL}{pack}" target="_blank" rel="noopener" aria-label="Get {t} on Google Play">\n'
+                f'    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250" loading="lazy">\n'
+                f'  </a>')
+    return (f'<p>Android icon pack, coming to Google Play as a one-time purchase of &euro;{PRICE}, no ads, no subscription.</p>\n'
+            f'  <span class="coming-soon-badge">Coming soon on Google Play</span>')
+
+
+STATUS_RE = re.compile(r'<p>Android icon pack, [^\n]*</p>\n  (?:<a class="store-badge".*?</a>|<span class="coming-soon-badge">.*?</span>)', re.S)
+
+
+def add_to_sitemap(pack):
+    p = os.path.join(SITE, "sitemap.xml")
+    s, loc = rd(p), f"{DOMAIN}/{pack}-icon-pack.html"
+    if loc not in s:
+        wr(p, s.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{WAVE4_DATE}</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>"))
 
 
 def create_page(pack):
@@ -315,7 +349,7 @@ def create_page(pack):
 
 def patch(pack, force, images):
     path = os.path.join(SITE, f"{pack}-icon-pack.html")
-    if pack in MODERN and not os.path.exists(path):
+    if (pack in MODERN or pack in NEW_WAVES) and not os.path.exists(path):
         create_page(pack)
     page = rd(path)
     title = split_title(page)
@@ -341,6 +375,9 @@ def patch(pack, force, images):
         mark = page.index("<h2>About this icon pack</h2>")
         b = page.index("</section>", mark) + len("</section>")
     page = page[:a] + new + page[b:]
+    if pack in NEW_WAVES:
+        page = STATUS_RE.sub(lambda m: status_block(pack, title), page, count=1)
+        add_to_sitemap(pack)
     wr(path, page)
     return len(shots), len(wps)
 
@@ -348,10 +385,10 @@ def patch(pack, force, images):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     force, images = "--force" in sys.argv, "--no-images" not in sys.argv
-    packs = args or sorted(
+    packs = args or sorted(set(NEW_WAVES) | {
         f[: -len("-icon-pack.html")] for f in os.listdir(SITE)
         if f.endswith("-icon-pack.html") and os.path.isdir(os.path.join(REPO, "packs", f[: -len("-icon-pack.html")]))
-    )
+    })
     for p in packs:
         s, w = patch(p, force, images)
         print(f"{p}: {s} screenshots, {w} wallpapers")

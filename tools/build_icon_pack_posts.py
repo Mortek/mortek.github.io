@@ -19,7 +19,12 @@ import html
 import json
 import os
 import re
+import sys
 from datetime import datetime
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402  (pack lists and the LIVE_PACKS flag)
+from ip_common import is_live  # noqa: E402
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(SITE)
@@ -65,7 +70,8 @@ def has_live(pack):
 def pack_info(pack):
     page = rd(f"{pack}-icon-pack.html")
     name = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
-    play = re.search(r'"url": "(https://play\.google\.com/[^"]+)"', page).group(1)
+    # the Play URL is only used for live packs; a pack that is not on Google Play yet has no store listing to link to
+    play = ip_common.PLAY_URL + pack if is_live(pack) else None
     return name, play
 
 
@@ -124,7 +130,19 @@ def build_post(pack, p, posts, name, play):
     more = " and ".join(f'<a href="../{r}-icon-pack.html">{esc(rn)}</a>' for r, rn in rel_names)
     short = name.split(":")[0]
     live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
-    if p.get("modern") and not UPDATE_LIVE:
+    wave = bool(p.get("wave"))
+    live_now = is_live(pack)
+    if live_now or not wave:
+        status = f"""<h2>Live on Google Play</h2>
+<p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so install one of the launchers above first.</p>
+
+<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
+    else:
+        status = f"""<h2>Coming soon on Google Play</h2>
+<p>{esc(name)} is not on Google Play yet, so there is no store link to give you today. When it arrives, any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so a launcher from the list above comes first there.</p>
+
+<p>You can already see the screenshots and the wallpapers on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
+    if p.get("modern") and not UPDATE_LIVE or wave:
         body = f"""<p>{esc(p["intro"])}</p>
 
 <h2>{esc(p["style_h"])}</h2>
@@ -151,10 +169,7 @@ def build_post(pack, p, posts, name, play):
 
 {fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
 
-<h2>Live on Google Play</h2>
-<p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so install one of the launchers above first.</p>
-
-<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>
+{status}
 <p><strong>More icon packs:</strong> {more}.</p>"""
     elif p.get("modern"):
         wall_kinds = ("12 classic wallpapers, premium wallpapers and live wallpapers that move" if live
@@ -231,6 +246,15 @@ def build_post(pack, p, posts, name, play):
 <h2>Take a look</h2>
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. If an icon you need is missing, send us a request from the app and we will see what we can do.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
+    if wave and not live_now:
+        cta_text = f"2,900+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription."
+        cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
+    else:
+        cta_text = (("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "2,900+ icons and 12 wallpapers. Live on Google Play.")
+                    if p.get("modern") else "2,900+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
+        if wave:
+            cta_text = f"2,900+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
+        cta_button = f'<a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>'
     wc = len(re.sub(r"<[^>]+>", " ", body).split())
     rt = max(3, round(wc / 220))
     ld = {
@@ -240,7 +264,8 @@ def build_post(pack, p, posts, name, play):
         "datePublished": date, "dateModified": date, "url": url,
         "image": f"{D}/apps/icon-packs/{pack}/banner.webp",
         "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "wordCount": wc,
-        "about": {"@type": "SoftwareApplication", "name": name, "operatingSystem": "Android", "url": play},
+        "about": {"@type": "SoftwareApplication", "name": name, "operatingSystem": "Android",
+                  "url": play or f"{D}/{pack}-icon-pack.html"},
     }
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{D}/"},
@@ -272,8 +297,8 @@ def build_post(pack, p, posts, name, play):
     <img src="../apps/icon-packs/{pack}/icon.webp" alt="{esc(name)} app icon" width="256" height="256" loading="lazy">
     <div class="blog-cta-text">
       <h3>{esc(name)}</h3>
-      <p>{("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "2,900+ icons and 12 wallpapers. Live on Google Play.") if p.get("modern") else "2,900+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription."}</p>
-      <a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>
+      <p>{cta_text}</p>
+      {cta_button}
     </div>
   </div>
   <p style="text-align:center;margin-top:20px"><a href="../{pack}-icon-pack.html" style="color:var(--accent);font-size:0.9em">About {esc(name)} &rarr;</a></p>
@@ -361,7 +386,8 @@ def main():
     old_cards = [c for c in old_cards if not any(f"blog/{s}.html" in c for s in new_slugs)]
     b = re.sub(r'    <a href="blog/[^"]*icon-pack-story\.html".*?</a>\n', "", b, flags=re.S)
     b = re.sub(r"    <!-- ICON-PACK-POSTS -->\n.*?    <!-- /ICON-PACK-POSTS -->\n", "", b, flags=re.S)
-    order = sorted(posts.values(), key=lambda x: (x.get("date", DATE) == DATE, x["slug"]))  # newest dates first
+    # newest dates first; posts of the 2026-12-02 and 2026-11-25 groups keep their old relative order (by slug)
+    order = sorted(posts.values(), key=lambda x: (-int(x.get("date", DATE).replace("-", "")), x["slug"]))
     new_cards = "".join(card(p["slug"], p["title"], p["description"]) for p in order)
     b = b.replace("    <!-- GAME-POSTS -->\n", "    <!-- ICON-PACK-POSTS -->\n" + new_cards + "".join(old_cards) + "    <!-- /ICON-PACK-POSTS -->\n    <!-- GAME-POSTS -->\n", 1)
     wr("blog.html", b)

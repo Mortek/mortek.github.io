@@ -1,0 +1,40 @@
+"""Shared pack lists and the live flag for the icon pack generators (pages, posts, hub).
+
+Import it from a generator run with `python3 -I` like this:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ip_common
+
+Packs of a new wave are created from the Sushi page and read their images and store texts from
+the icon pack repo (out/screenshots/<p>/en, out/feature/<p>/en.png, packs/<p>/store/icon_512.png,
+out/wallpapers/<p>), not from out/store12. To add a wave: add a WAVEn list, append it to NEW_WAVES,
+write its entries in posts-src/icon-packs/posts.json (with "wave": n and a "date"), run the pages,
+posts and hub scripts.
+
+Going live: add the pack to LIVE_PACKS and rerun the three scripts (pages, posts, hub). The page and post
+then show the Google Play badge and link, the JSON-LD url becomes the Play URL, and the hub card moves
+from the Incoming section to the live cards. Nothing else needs editing.
+No em dashes.
+"""
+
+# Wave 4 (December 2026): created in Play Console, not on Google Play yet.
+WAVE4 = ["diamondcut", "sakura", "chibimecha", "deepsea", "nebula", "planetatlas", "wintervillage", "frutiger",
+         "goldbullion", "sterling", "terrarium", "lofidesk", "darkacademia", "platinum"]
+WAVE4_DATE = "2026-12-07"
+# Wave 5: filled in by the next run.
+WAVE5 = []
+
+NEW_WAVES = WAVE4 + WAVE5
+
+# Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
+LIVE_PACKS = set()
+
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
+
+
+def is_live(pack):
+    """True for every older pack (all live) and for new-wave packs listed in LIVE_PACKS."""
+    return pack not in NEW_WAVES or pack in LIVE_PACKS
+
+
+def incoming():
+    return [p for p in NEW_WAVES if not is_live(p)]

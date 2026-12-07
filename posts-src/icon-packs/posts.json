@@ -555,5 +555,299 @@
     "date": "2026-12-02",
     "description_update": "Tiny Robots is live on Google Play: 3,200+ chibi robot icons with glowing faces in ten metals, plus matching wallpapers and 16 languages.",
     "wall_p_update": "Tiny Robots includes 12 classic wallpapers, premium wallpapers and live wallpapers that move, all made to go with the machines. Set any of them from the Wallpapers tab for the home screen, the lock screen or both."
+  },
+  "diamondcut": {
+    "slug": "diamond-cut-icon-pack-story",
+    "title": "Cut Like a Brilliant: The Diamond Cut Icon Pack Story",
+    "subtitle": "Kite facets, a star in the middle and a flash of rainbow fire behind every app.",
+    "description": "Diamond Cut: 2,900+ faceted brilliant cut icons on deep velvet, with 12 matching wallpapers.",
+    "intro": "What if every app on your phone were a stone cut by a jeweller? Diamond Cut gives each of its 2,900+ icons real facets, a prismatic flash and one sharp flare of light, so the home screen sparkles like a velvet tray.",
+    "style_h": "How a symbol gets cut",
+    "style_p": "Each symbol is faceted from its own outline. Kite facets run along the edge like the crown of a brilliant, a star pattern fills the middle and a flat table on top catches the light. Every facet returns its own amount of light, so bright and dark panels sit side by side and a few flash with rainbow fire.",
+    "make_h": "Velvet, flare and ten stones",
+    "make_p": "The brightest facet of each icon throws a four point flare, and a thin white girdle keeps the outline crisp even on a small dock. The tile behind is deep velvet, starry, with a ray of light or as a faceted cushion, finished with a prismatic edge. Popular apps are cut from the stone nearest to their own colour.",
+    "colours": "ten gemstone colours: sapphire, rose, canary, emerald, ruby, amethyst, aquamarine, moonstone, cognac and seafoam, plus a black stone for dark apps",
+    "tile": "velvet tile",
+    "wall_h": "Wallpapers that catch the light",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "gems",
+      "chrome"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "sakura": {
+    "slug": "sakura-anime-icon-pack-story",
+    "title": "Petals in the Light: The Sakura Anime Icon Pack Story",
+    "subtitle": "Glossy little faces with sparkly eyes, rosy cheeks and a few blossoms caught in the glow.",
+    "description": "Sakura Anime: 2,900+ sparkly pink anime style icons with big eyes and falling petals, plus 12 wallpapers.",
+    "intro": "Imagine a spring afternoon where the blossoms never stop falling. Sakura Anime gives each of its 2,900+ icons a glossy little character with big sparkly eyes, rosy cheeks and a few petals caught in the light.",
+    "style_h": "Faces full of sparkle",
+    "style_p": "Every symbol is drawn in an original anime inspired style: smooth cel shading, a bold glossy outline, blush on the cheeks and tiny star glints in the eyes. The face sits wherever the symbol has room, so a camera, a clock and a mail icon each get a different expression. No character from any show or game is used.",
+    "make_h": "Three pink tiles, ten pastel shades",
+    "make_p": "The tile behind the symbol is a soft cherry blossom pink with drifting petals, a scatter of small stars or loose ribbons. Petals land on another side every time, which keeps a full drawer from looking stamped out of one mould. Well loved apps pick up a blossom face tinted like their own logo.",
+    "colours": "ten pastel shades: sky, sakura, honey, matcha, ruby, wisteria, aqua, silver, peach and mint",
+    "tile": "cherry blossom tile",
+    "wall_h": "Wallpapers for blossom season",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "kawaii",
+      "boba"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "chibimecha": {
+    "slug": "chibi-mecha-icon-pack-story",
+    "title": "Send the Launcher to the Hangar: The Chibi Mecha Icon Pack Story",
+    "subtitle": "Tiny armoured robots with glowing visors, neon eyes and bolts holding the plates together.",
+    "description": "Chibi Mecha: 2,900+ tiny armoured robot icons with glowing visors in ten paint jobs, plus 12 wallpapers.",
+    "intro": "Small, sturdy machines deserve a home screen of their own. Chibi Mecha turns all of its 2,900+ icons into tiny armoured robots, each with a glowing visor, bright neon eyes and bolts holding its plates together.",
+    "style_h": "Built like a tiny tank",
+    "style_p": "Every symbol is welded from chunky parts with a bold dark outline. Bolted panels cover the body, caution stripes run along the edge and a rounded visor lights up in the roomiest spot of the glyph. Two neon eyes blink behind the glass, so each app looks awake and ready.",
+    "make_h": "Armour plates and paint jobs",
+    "make_p": "Behind the robot lies a dark metal plate with riveted panels, a honeycomb pattern or heavy overlapping plates. Scratches, bolts and stripes land in new places every time. The factory coats are cobalt, magenta, gold, lime, crimson, violet, cyan, steel, amber and mint, and every familiar app is sprayed in the coat closest to its own.",
+    "colours": "ten paint jobs: cobalt, magenta, gold, lime, crimson, violet, cyan, steel, amber and mint",
+    "tile": "armour plate tile",
+    "wall_h": "Wallpapers from the same hangar",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "robots",
+      "circuit"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "deepsea": {
+    "slug": "deep-sea-glow-icon-pack-story",
+    "title": "A Few Thousand Metres Down: The Deep Sea Glow Icon Pack Story",
+    "subtitle": "Glowing glass creatures of the trench, drifting in dark water with neon light spilling from their edges.",
+    "description": "Deep Sea Glow: 2,900+ glowing jellyfish and neon sea icons in dark water, with 12 matching wallpapers.",
+    "intro": "What does a home screen look like a few thousand metres below the waves? Deep Sea Glow answers with 2,900+ icons that drift in dark water, each symbol a glowing creature with soft neon light spilling from its edges.",
+    "style_h": "Light in the dark",
+    "style_p": "Every symbol is moulded from translucent glass that burns brightest along its outline. The core is a hot pale colour, the body fades into a saturated neon tone, and a thin halo spreads into the black water around it. Dark phones show it off best, but the shapes stay clear on a bright wallpaper too.",
+    "make_h": "Jellies, lures and vents",
+    "make_p": "The tiles behind the glyphs change: a cluster of pulsing jellyfish with trailing tentacles, the dangling lantern of an anglerfish, or a seabed of vents sending up glowing plumes. Plankton specks float through every one of them, never in the same pattern twice.",
+    "colours": "ten sea colours: abyss, medusa, lantern, kelp, coral, violet, trench, plankton, ember and sprite, plus a near black inkwell",
+    "tile": "calm water tile",
+    "wall_h": "Wallpapers from the deep",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "ocean",
+      "neon"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "nebula": {
+    "slug": "nebula-galaxy-icon-pack-story",
+    "title": "Point Your Launcher at the Sky: The Nebula Galaxy Icon Pack Story",
+    "subtitle": "Small pieces of cosmic glass in front of glowing gas clouds, dark dust lanes and distant stars.",
+    "description": "Nebula Galaxy: 2,900+ glowing star cloud icons cut from cosmic glass, with 12 matching wallpapers.",
+    "intro": "Point your launcher at the sky and let the gas clouds glow. Nebula Galaxy hangs more than 2,900 icons in front of nebulae, dark dust lanes and a sprinkle of distant stars, each one a small piece of cosmic glass.",
+    "style_h": "Glass full of gas",
+    "style_p": "Every symbol is cut from glass with a bright white rim and a soft halo. Inside it swirls its own gas, in magenta, electric blue, gold or green, with a few stars trapped in the glass. The glyph throws a faint glow onto the cloud behind it, so even a small icon on a busy home screen keeps its shape.",
+    "make_h": "Three kinds of sky",
+    "make_p": "The tile behind the glass changes from icon to icon: a hot star with long diffraction spikes, a spiral galaxy arm that swirls out from the centre, or dark dust pillars rising from the bottom edge and lit from the side. The star field and the gas are never quite the same twice.",
+    "colours": "ten galaxy colours: azure, orion, solar, aurora, ember, violet, lagoon, stardust, sunset and comet",
+    "tile": "star cloud tile",
+    "wall_h": "Wallpapers made of sky",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "hologram",
+      "neon"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "planetatlas": {
+    "slug": "planet-atlas-icon-pack-story",
+    "title": "A Page From an Old Astronomy Book: The Planet Atlas Icon Pack Story",
+    "subtitle": "Printed worlds with a symbol carved out of the surface, on a navy chart.",
+    "description": "Planet Atlas: 2,900+ printed planet and moon icons on navy star charts, with 12 matching wallpapers.",
+    "intro": "Turn your home screen into a page from an old astronomy book. Planet Atlas gives its 2,900+ icons the look of small printed worlds: a banded giant, a cratered rock, an ocean planet or a pale moon, with a shadow falling across one side.",
+    "style_h": "Carved from the surface",
+    "style_p": "Each symbol is cut from the surface of its planet. A gas giant shows soft cloud bands, an ocean world has continents and white swirls, a rocky one is pitted with craters, and an ice world gleams with polar caps. Light comes from the upper left and a thin dark line keeps every shape crisp, even when the icon is tiny.",
+    "make_h": "Chart, orbit or constellation",
+    "make_p": "The square behind the world is a navy chart. Some tiles carry a fine graticule and a ringed planet, some a set of dotted orbits with tick marks, and some a constellation of joined stars. Mix them in one folder and the whole screen looks like a surveyor's plate.",
+    "colours": "eleven surfaces in ten hues: ocean, orchid, dune, jungle, rust, twilight, glacier, moon, amber and lagoon, plus a dark lava world",
+    "tile": "chart tile",
+    "wall_h": "Wallpapers from the same atlas",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "origami",
+      "japandi"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "wintervillage": {
+    "slug": "winter-holiday-village-icon-pack-story",
+    "title": "The Night Before the Holidays: The Winter Holiday Village Icon Pack Story",
+    "subtitle": "Painted wooden toys with ribbon bows, set against glowing cottages, snowy pines and fairy lights.",
+    "description": "Winter Holiday Village: 2,900+ snowy cottage and fairy light icons in warm toy colours, plus 12 wallpapers.",
+    "intro": "Picture a snowy little town the night before the holidays. Winter Holiday Village fills your home screen with it: 2,900+ icons shown as warm toy colours wrapped in a ribbon bow, set against twinkling windows, fir trees and drifting snow.",
+    "style_h": "Toys under the tree",
+    "style_p": "Each symbol looks like a painted wooden toy with a bright finish, a pale snow edge and a big ribbon bow tied on top. Chunky outlines and soft highlights keep it readable, whether the icon is big on the dock or small in a folder.",
+    "make_h": "Village, pines or fairy lights",
+    "make_p": "Three scenes sit behind the glyph. One is a row of cottages with glowing windows and curls of chimney smoke, one a stand of snowy pines under a pale moon, and one a double string of fairy lights draped across the night. Snowflakes fall differently in every icon.",
+    "colours": "eleven winter colours: frost, berry, candle, pine, holly, plum, glacier, ash, ginger and mint, plus a coal black night",
+    "tile": "snowy night tile",
+    "wall_h": "Wallpapers for a snowy night",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "cozyisland",
+      "critters"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "frutiger": {
+    "slug": "skygloss-icon-pack-story",
+    "title": "A Sunny Morning on Your Screen: The Skygloss Icon Pack Story",
+    "subtitle": "Bright glass with a white gloss band, floating on blue sky with clouds and drifting bubbles.",
+    "description": "Skygloss: 2,900+ glossy glass bubble icons in the aero style of the early 2000s, with 12 matching wallpapers.",
+    "intro": "Skygloss brings back the cheerful, shiny look of the early 2000s. Close to 3,000 icons are drawn from scratch, each a blob of bright glass with a white gloss band across the top, floating on a blue sky with sunshine, soft clouds and drifting bubbles.",
+    "style_h": "Glass with a smile",
+    "style_p": "Light comes from the top left, so every symbol is bright on its upper half, tinted in the middle and softly lit along the bottom. A thin white rim keeps the outline crisp and a faint halo lifts it off the sky. It all stays clear down to dock size.",
+    "make_h": "Three skies and eleven colours",
+    "make_p": "Pick open sky with a sun flare and clouds, sky over two rolling green hills, or a sky full of small bubbles and a light streak. Bubbles drift behind and sometimes in front of the symbol, never covering what it shows. The sky and the glass pick up each app's colour, so the home screen turns into a bright patchwork.",
+    "colours": "eleven sky colours: aqua, orchid, sunny, lime, coral, grape, lagoon, steel, tangerine and mint, with graphite kept for the dark apps",
+    "tile": "sky tile",
+    "wall_h": "Wallpapers with blue sky in them",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "chrome",
+      "gummy"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "goldbullion": {
+    "slug": "gold-bullion-icon-pack-story",
+    "title": "Struck From Solid Gold: The Gold Bullion Icon Pack Story",
+    "subtitle": "Thick bevels, a brushed grain and a bright edge where the die landed.",
+    "description": "Gold Bullion: 2,900+ stamped gold coin icons on dark lacquer, with 12 matching wallpapers.",
+    "intro": "Gold Bullion turns your apps into stamped gold. Its 2,900+ hand-built icons look struck from solid gold coins, with thick bevels, a brushed grain and a bright edge where the die landed, so a launcher gets the weight of a vault.",
+    "style_h": "On the coin",
+    "style_p": "Every symbol is pressed into heavy metal: a thick bevel, a fine brushed grain, a bright edge where the die struck and a recessed line just inside. The tile behind is dark lacquer with an engraved serial number and fineness mark, and it comes with a ring of coin beads, an engraved frame or a rosette of hairlines.",
+    "make_h": "Tinted gold",
+    "make_p": "Popular apps get the symbol that fits their purpose in the gold nearest to their own colour: sapphire, rose gold, gold, green gold, red gold, royal, verdigris, white gold, bronze and jade. Because the metal stays gold in every shade, the whole home screen still reads as one set.",
+    "colours": "ten tinted golds, from sapphire and rose gold to green gold, bronze and jade, plus black gold",
+    "tile": "lacquer tile",
+    "wall_h": "Wallpapers with some weight",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "gilded",
+      "chrome"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "sterling": {
+    "slug": "sterling-silver-icon-pack-story",
+    "title": "Dressed Like a Laid Table: The Sterling Silver Icon Pack Story",
+    "subtitle": "Polished silverware with a brushed grain, an engraved line and a tiny hallmark.",
+    "description": "Sterling Silver: 2,900+ engraved mirror silver icons with a tiny hallmark, plus 12 matching wallpapers.",
+    "intro": "Sterling Silver dresses your apps like a laid table. Each of the 2,900+ icons shines as polished silverware, bright as a mirror, with a fine brushed grain, a crisp engraved line and a tiny hallmark in the corner.",
+    "style_h": "Polish and engraving",
+    "style_p": "Each symbol reflects a studio window across its curves, with a thin groove cut just inside its edge. Light parts shine white, dark parts turn into deep enamel, and a small flash of light sits on the plate. Everything stays readable down to the size of a dock icon.",
+    "make_h": "Three kinds of plate",
+    "make_p": "The silver plate behind the symbol carries an engraved border: a scroll of filigree, a ring of tiny beads or a double frame, always with a small fineness stamp near the corner. The tint is only a whisper in the plate and in the enamel parts, so the set still looks like one service of silver.",
+    "colours": "ten tinted silvers: azure, rose, champagne, sage, garnet, lilac, aqua, silver, copper and mint, plus graphite for dark apps",
+    "tile": "silver plate",
+    "wall_h": "Wallpapers with a polish",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "chrome",
+      "gilded"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "terrarium": {
+    "slug": "terrarium-icon-pack-story",
+    "title": "Every App in Its Own Little Jar: The Terrarium Icon Pack Story",
+    "subtitle": "Glazed stone grown over with moss, tiny flowers and curling ferns, sealed under a cork lid.",
+    "description": "Terrarium: 2,900+ mossy glass jar icons with ferns, mushrooms and succulents, plus 12 matching wallpapers.",
+    "intro": "Terrarium puts every app on your home screen inside its own little glass jar. More than 2,900 icons show a symbol made of glazed stone, grown over with fluffy moss, tiny flowers and curling ferns, and sealed under a cork lid.",
+    "style_h": "Stone, moss and glass",
+    "style_p": "The glyph is a smooth glazed pebble in a soft colour. Lumpy green moss creeps over the upward faces, small blossoms pop out of the moss, and a few droplets cling to the pale glass wall. A shine runs across the jar and the cork on top keeps the whole thing tidy.",
+    "make_h": "Ferns, mushrooms or succulents",
+    "make_p": "Three plantings rotate behind the glyph: a thicket of feathery ferns, a patch of speckled mushrooms, or a row of plump succulents sitting in dark soil. Each one grows a little differently, so a page of icons feels like a shelf of real jars.",
+    "colours": "ten glaze colours: dew, orchid, honey, moss, clay, heather, fern, pebble, amber and sage, plus a deep peat brown",
+    "tile": "glass jar tile",
+    "wall_h": "Wallpapers from the greenhouse",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "critters",
+      "cozyisland"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "lofidesk": {
+    "slug": "lofi-study-desk-icon-pack-story",
+    "title": "A Desk at Midnight: The Lo-fi Study Desk Icon Pack Story",
+    "subtitle": "A warm lamp, a cup of tea and a sleepy cat curled up in the corner.",
+    "description": "Lo-fi Study Desk: 2,900+ lamp lit desk icons with a cup of tea and a sleeping cat, plus 12 wallpapers.",
+    "intro": "Turn your launcher into a night desk. In Lo-fi Study Desk each of the 2,900+ icons glows in soft purple under a warm lamp, with a cup of tea close by and a sleepy cat curled up in the corner.",
+    "style_h": "Lamp on",
+    "style_p": "Every symbol is lit by a small desk lamp and rests on a dark wooden surface. A steaming cup waits beside it and a tiny cat sleeps with its tail wrapped around. The glow is warm and low, which keeps the icons easy on the eyes after dark.",
+    "make_h": "Three night rooms",
+    "make_p": "In the back you get a window with a pale moon and a few stars, a shelf crowded with books and plants or a poster on the wall. Which cat sleeps where changes with every icon, and ten night shades tint the lamp glow so apps keep a colour close to their logo.",
+    "colours": "ten night shades: midnight, rose, lamp, fern, ember, dusk, lagoon, fog, sunset and sage",
+    "tile": "night room tile",
+    "wall_h": "Wallpapers for late hours",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "catcafe",
+      "cozyisland"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "darkacademia": {
+    "slug": "dark-academia-icon-pack-story",
+    "title": "Light a Candle in the Library: The Dark Academia Icon Pack Story",
+    "subtitle": "Warm brass on tooled leather, with a red wax seal and a small handwritten label.",
+    "description": "Dark Academia: 2,900+ brass and wax seal icons on tooled leather, with 12 matching wallpapers.",
+    "intro": "Light a candle on your launcher. In Dark Academia each of the 2,900+ icons sits in warm brass on tooled leather, framed by a thin gold border, a red wax seal and a small handwritten label.",
+    "style_h": "Brass on leather",
+    "style_p": "Every symbol is cut in candlelit brass and framed by a fine line of gold. A wax seal presses into one corner and a scrap of paper in the other carries a few inked words. The surface around them looks pressed and worn, as if the plate had been handled for decades.",
+    "make_h": "Three leather plates and ten antique hues",
+    "make_p": "Behind the symbol you find round brass studs, corner brackets or a pattern tooled into the leather itself. The seal and the label swap sides, so a full drawer reads like a shelf of different volumes. Frequently used apps are bound in the hide nearest to their own colour.",
+    "colours": "ten antique hues: ink, burgundy, brass, forest, oxblood, plum, verdigris, pewter, copper and sage",
+    "tile": "leather plate",
+    "wall_h": "Wallpapers from the reading room",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "leather",
+      "spellbook"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
+  },
+  "platinum": {
+    "slug": "platinum-noir-icon-pack-story",
+    "title": "One Thin Line on Black Glass: The Platinum Noir Icon Pack Story",
+    "subtitle": "A bright platinum outline with room to breathe, built for OLED screens and quiet home screens.",
+    "description": "Platinum Noir: 2,900+ platinum line icons on black glass, made for OLED screens, plus 12 wallpapers.",
+    "intro": "Platinum Noir is built from one idea: a thin, bright platinum line drawn on black glass. Its 2,900+ icons are clean outlines with room to breathe, a pale gleam across the glass and a double rim around the tile.",
+    "style_h": "Line that stays sharp",
+    "style_p": "The platinum line has the same width all the way round, wide enough to read at dock size and fine enough to look expensive. Small details are dropped instead of squeezed in, so a camera is still a camera when it is tiny.",
+    "make_h": "Three glass tiles and eleven blacks",
+    "make_p": "Choose how the glass looks: plain and smooth, laid with rings that spread from the centre, or sprinkled with a field of fine dots. A soft band of light crosses every tile from the top left. The colour only tints the glass and the accent parts, so the whole set stays one calm family.",
+    "colours": "eleven blacks: midnight blue, plum, amber, forest, crimson, violet, lagoon, slate, ember and jade, plus pure noir",
+    "tile": "glass tile",
+    "wall_h": "Wallpapers in the dark",
+    "wall_p": "The app has 12 matching wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "neon",
+      "chrome"
+    ],
+    "wave": 4,
+    "date": "2026-12-07"
   }
 }

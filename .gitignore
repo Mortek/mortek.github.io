@@ -3,3 +3,4 @@ node_modules/
 /package.json
 tools/batch-render/node_modules/
 .render-tmp-*/
+__pycache__/
