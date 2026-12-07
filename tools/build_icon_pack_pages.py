@@ -337,18 +337,19 @@ def create_page(pack):
     if not os.path.exists(d):
         d = os.path.join(REPO, "packs", pack, "store", "listing", "en")
     name = rd(os.path.join(d, "title.txt")).strip()  # e.g. "Axolotl Bubbles Icon Pack"
-    if pack in ip_common.WAVE5:  # wave 5 only has the 30 character Play titles ("Liquid Glass: Frosted Icons"): page name from the config
-        name = cfg["pack_title"]
-    assert name.endswith(" Icon Pack"), name
-    head = name[: -len(" Icon Pack")]
+    # the page name is always the Play listing title (title.txt), e.g. "Liquid Glass: Frosted Icons" or "Axolotl Bubbles Icon Pack"
+    if ": " in name:
+        head, tail = name.split(": ", 1)
+        h1 = f"<h1>{html.escape(head)}: <span>{html.escape(tail)}</span></h1>"
+    else:
+        assert name.endswith(" Icon Pack"), name
+        h1 = f"<h1>{html.escape(name[: -len(' Icon Pack')])} <span>Icon Pack</span></h1>"
     tagline = cfg["tagline"]
     page = rd(os.path.join(SITE, "sushi-icon-pack.html"))
-    page = page.replace("sushi", pack).replace("Sushi: Nigiri and Maki Icons", html.escape(name))
-    page = page.replace(f"<h1>{html.escape(name)}: <span>{html.escape(name)}</span></h1>", "")
-    page = re.sub(r"<h1>.*?</h1>", f"<h1>{html.escape(head)} <span>Icon Pack</span></h1>", page, count=1)
+    page = page.replace("sushi", pack).replace("Sushi Icon Pack", html.escape(name))
+    page = re.sub(r"<h1>.*?</h1>", lambda _m: h1, page, count=1)
     page = re.sub(r'(<p class="tagline">\s*)[^<]*?(\s*<a href="https://mortek.github.io/privacy)',
                   lambda m: m.group(1) + html.escape(tagline[0].upper() + tagline[1:]) + "." + m.group(2), page, count=1)
-    page = page.replace("Sushi: Nigiri and Maki Icons", html.escape(name))
     if not os.path.isdir(os.path.join(SITE, "terms", f"{pack}-icon-pack")):  # e.g. capybara has no terms page yet
         page = re.sub(r'\n\s*<a href="https://mortek.github.io/terms/[^"]*"[^>]*>Terms</a>', "", page)
     wr(os.path.join(SITE, f"{pack}-icon-pack.html"), page)

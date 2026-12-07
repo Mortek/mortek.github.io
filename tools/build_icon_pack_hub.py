@@ -53,8 +53,6 @@ def cfg(pack):
 
 
 def store_title(pack):
-    if pack in ip_common.WAVE5:  # same name as the page (config pack_title), not the 30 character Play title
-        return cfg(pack)["pack_title"]
     for f in ("listing_seo2", "listing_seo", "listing"):
         p = os.path.join(REPO, "packs", pack, "store", f, "en", "title.txt")
         if os.path.exists(p):
