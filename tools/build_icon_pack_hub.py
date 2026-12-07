@@ -53,6 +53,8 @@ def cfg(pack):
 
 
 def store_title(pack):
+    if pack in ip_common.WAVE5:  # same name as the page (config pack_title), not the 30 character Play title
+        return cfg(pack)["pack_title"]
     for f in ("listing_seo2", "listing_seo", "listing"):
         p = os.path.join(REPO, "packs", pack, "store", f, "en", "title.txt")
         if os.path.exists(p):
@@ -121,7 +123,7 @@ def hub_icon_packs():
     section = f"""
   <section class="ip-incoming" id="incoming">
     <h2>Incoming icon packs</h2>
-    <p>{len(INCOMING)} more styles are on their way to Google Play. Each already has a page with screenshots and wallpapers, but they are not available yet, so there is no store link: check back here or follow the blog.</p>
+    <p>{len(INCOMING)} more styles are on their way to Google Play. Each already has a page with its wallpapers and details, but they are not available yet, so there is no store link: check back here or follow the blog.</p>
     <div class="ip-grid">
 {inc}    </div>
   </section>

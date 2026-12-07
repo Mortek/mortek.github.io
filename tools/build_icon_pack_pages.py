@@ -27,7 +27,7 @@ from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402  (pack lists and the LIVE_PACKS flag)
-from ip_common import NEW_WAVES, WAVE4_DATE, is_live  # noqa: E402
+from ip_common import NEW_WAVES, WAVE4_DATE, WAVE5_DATE, is_live  # noqa: E402
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-icon-packs"))
@@ -91,6 +91,8 @@ def build_images(pack, force):
                 h = round(im.height * w / im.width)
                 im.resize((w, h), Image.LANCZOS).save(dst, "WEBP", quality=76, method=6)
     feat = os.path.join(REPO, "out", "feature", pack, "en.png")  # current English feature graphic
+    if not os.path.exists(feat) and pack in NEW_WAVES:  # wave 5: only the pack's own store feature graphic exists so far
+        feat = os.path.join(REPO, "packs", pack, "store", "feature_1024x500.png")
     if pack in MODERN:
         feat = os.path.join(REPO, "out", "store12", pack, "feature", "en.png")
         ic = os.path.join(REPO, "out", "store12", pack, "icon_512.png")
@@ -256,15 +258,16 @@ def block(pack, title, shots, wps, full, short):
       <strong>{t}</strong>
       <p>{d}</p>
     </div>''' for e, t, d in feats)
-    return f"""<!-- ip:begin -->
-  <section class="ip-gallery-wrap fade-in" aria-label="App screenshots">
+    gal_sec = f"""  <section class="ip-gallery-wrap fade-in" aria-label="App screenshots">
     <h2>Screenshots</h2>
     <div class="ip-gallery">
 {gal}
     </div>
   </section>
 
-  <div class="features ip-features">
+""" if shots else ""  # no screenshots yet: no gallery section, no broken images
+    return f"""<!-- ip:begin -->
+{gal_sec}  <div class="features ip-features">
 {fhtml}
   </div>
 {wall_sec}
@@ -297,6 +300,8 @@ def jsonld(pack, title, short, shots, page):
         # a pack that is not on Google Play yet points at its own page, never at a store listing that does not exist
         "url": ip_common.PLAY_URL + pack if live else f"{DOMAIN}/{pack}-icon-pack.html",
     }
+    if not shots:
+        del data["screenshot"]
     if not live:
         data["offers"]["availability"] = "https://schema.org/PreOrder"
     return '<script type="application/ld+json">\n' + json.dumps(data, indent=2, ensure_ascii=False) + "\n</script>"
@@ -320,8 +325,9 @@ STATUS_RE = re.compile(r'<p>Android icon pack, [^\n]*</p>\n  (?:<a class="store-
 def add_to_sitemap(pack):
     p = os.path.join(SITE, "sitemap.xml")
     s, loc = rd(p), f"{DOMAIN}/{pack}-icon-pack.html"
+    date = WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE
     if loc not in s:
-        wr(p, s.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{WAVE4_DATE}</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>"))
+        wr(p, s.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{date}</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>"))
 
 
 def create_page(pack):
@@ -331,6 +337,8 @@ def create_page(pack):
     if not os.path.exists(d):
         d = os.path.join(REPO, "packs", pack, "store", "listing", "en")
     name = rd(os.path.join(d, "title.txt")).strip()  # e.g. "Axolotl Bubbles Icon Pack"
+    if pack in ip_common.WAVE5:  # wave 5 only has the 30 character Play titles ("Liquid Glass: Frosted Icons"): page name from the config
+        name = cfg["pack_title"]
     assert name.endswith(" Icon Pack"), name
     head = name[: -len(" Icon Pack")]
     tagline = cfg["tagline"]

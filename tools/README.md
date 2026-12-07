@@ -7,7 +7,7 @@
 
 - `ip_common.py`: shared by the three icon pack generators: the wave lists (`WAVE4`, `WAVE5`, joined in `NEW_WAVES`) and the `LIVE_PACKS` flag. Import it with `sys.path.insert(0, <tools dir>)` because `-I` drops the script folder from the path.
 
-After any run: bump `CACHE` in `sw.js` and the `?v=` of `style.min.css` (currently `mortek-v168` and `?v=86`).
+After any run: bump `CACHE` in `sw.js` and the `?v=` of `style.min.css` (currently `mortek-v169` and `?v=87`). Wave 5 (14 packs, in `WAVE5`, date `WAVE5_DATE`) has no screenshots yet: its pages omit the gallery and the posts omit the figures until `out/screenshots/<p>/en` exists (then rerun pages without arguments for those packs, posts and hub); its banner falls back to `packs/<p>/store/feature_1024x500.png` and its page names come from the config `pack_title`.
 
 ## New icon pack waves, and going live
 

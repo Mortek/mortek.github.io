@@ -20,8 +20,11 @@ No em dashes.
 WAVE4 = ["diamondcut", "sakura", "chibimecha", "deepsea", "nebula", "planetatlas", "wintervillage", "frutiger",
          "goldbullion", "sterling", "terrarium", "lofidesk", "darkacademia", "platinum"]
 WAVE4_DATE = "2026-12-07"
-# Wave 5: filled in by the next run.
-WAVE5 = []
+# Wave 5 (December 2026): signed AABs exist, not created in Play Console, no screenshots yet (only feature graphic,
+# icon and wallpapers), so their pages have no gallery until out/screenshots/<p>/en exists.
+WAVE5 = ["liquidglass", "opalpearl", "neumorphic", "vaporwave", "memphis80s", "inkwash", "chibiwitches",
+         "chibiknights", "chibiastronauts", "chibiidolband", "skyisland", "fruitfaces", "kitchenfriends", "cactuspals"]
+WAVE5_DATE = "2026-12-07"
 
 NEW_WAVES = WAVE4 + WAVE5
 

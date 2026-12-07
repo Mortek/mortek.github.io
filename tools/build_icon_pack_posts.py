@@ -76,6 +76,8 @@ def pack_info(pack):
 
 
 def fig(pack, slot, name, caption):
+    if pack in ip_common.WAVE5 and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
+        return ""  # wave 5 packs have no screenshots yet: no figure instead of a broken image
     b = f"../apps/icon-packs/{pack}/shots/{slot}"
     alt = f"{name}, {SHOT_ALT[slot]}"
     return (f'<figure class="article-inline article-inline--portrait"><img src="{b}-540.webp" srcset="{b}-360.webp 360w, {b}-540.webp 540w" '
@@ -141,7 +143,7 @@ def build_post(pack, p, posts, name, play):
         status = f"""<h2>Coming soon on Google Play</h2>
 <p>{esc(name)} is not on Google Play yet, so there is no store link to give you today. When it arrives, any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so a launcher from the list above comes first there.</p>
 
-<p>You can already see the screenshots and the wallpapers on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
+<p>You can already see {"the screenshots and the wallpapers" if os.path.exists(f"apps/icon-packs/{pack}/shots/before-after-540.webp") else "the wallpapers"} on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
     if p.get("modern") and not UPDATE_LIVE or wave:
         body = f"""<p>{esc(p["intro"])}</p>
 

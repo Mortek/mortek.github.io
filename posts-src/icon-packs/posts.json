@@ -849,5 +849,299 @@
     ],
     "wave": 4,
     "date": "2026-12-07"
+  },
+  "liquidglass": {
+    "slug": "liquid-glass-frosted-icon-pack-story",
+    "title": "A Phone Seen Through a Rainy Window: The Liquid Glass Icon Pack Story",
+    "subtitle": "Soft white glass symbols that float over blurred colour, each with one bright edge of light.",
+    "description": "Liquid Glass: 2,900+ frosted white glass icons over blurred colour, with 12 matching wallpapers.",
+    "intro": "Picture a home screen seen through a window after rain. Liquid Glass gives each of its 2,900+ icons a soft white glass symbol with a bright edge of light, resting on a frosted tile that blurs the colours behind it.",
+    "style_h": "Soft glass, bright edge",
+    "style_p": "A gentle white shape carries a thin line of light along its rim and a faint shadow underneath, so it seems to hover a finger's width above the tile. Dark parts of a symbol turn into smoked glass cut-outs, and large backing shapes become a pale frosted pad, which keeps the symbol clear even at dock size.",
+    "make_h": "Three layouts of blurred light",
+    "make_p": "The tile is milky and translucent, with big soft blobs of colour behind it, a glowing rim and a gentle sheen across the top. Three layouts of light and colour mean a full page never looks like a copy and paste. The symbol always stays white and only the colour behind the glass changes, so each busy app lands on the backdrop nearest its own colour.",
+    "colours": "eleven glass colours: ocean, orchid, honey, fern, rose, lilac, lagoon, mist, amber and seafoam, plus graphite for dark apps",
+    "tile": "frosted glass tile",
+    "wall_h": "Wallpapers in blurred colour",
+    "wall_p": "The app has 12 matching wallpapers in the same blurred, glowing colours. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "frutiger",
+      "platinum"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "opalpearl": {
+    "slug": "opal-pearl-iridescent-icon-pack-story",
+    "title": "Turn It in Your Hand and the Colours Change: The Opal Pearl Icon Pack Story",
+    "subtitle": "Glossy, domed opal symbols on pastel pearl tiles, with a rainbow sheen that drifts across the surface.",
+    "description": "Opal Pearl: 2,900+ glossy opal icons on pastel pearl tiles with a rainbow sheen, plus 12 wallpapers.",
+    "intro": "Opal Pearl wraps a phone in mother-of-pearl. Each of its 2,900+ icons is a glossy, domed shape in milky opal, set on a pastel pearl tile where a rainbow sheen drifts with the curve of the surface, the way a shell changes colour as you turn it.",
+    "style_h": "Glossy opal",
+    "style_p": "Light parts of a symbol are a milky opal with a hint of rainbow, and dark parts are a deep opal with a flash of fire inside. A bright window reflection sits on every curve and a soft glow spreads around the shape, so it still reads clearly when it is small.",
+    "make_h": "Three sheens on plump pastel tiles",
+    "make_p": "Each tile is a plump pastel pillow with a shifting rainbow film over it. You get a calm sheen, one turned toward blue and green, and a flatter, satin one. A full home screen shimmers without two icons looking the same, and familiar apps sit on whichever pearl is nearest to their own colour.",
+    "colours": "eleven pearl colours: moonstone, rose quartz, citrine, peridot, coral, amethyst, aquamarine, silver pearl, sunstone and mint opal, plus onyx for dark apps",
+    "tile": "pearl tile",
+    "wall_h": "Wallpapers with a pearly glow",
+    "wall_p": "The app has 12 pearly wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "liquidglass",
+      "gems"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "neumorphic": {
+    "slug": "soft-ui-neumorphic-icon-pack-story",
+    "title": "A Quiet Tray of Clay: The Soft UI Icon Pack Story",
+    "subtitle": "Every icon is cut from one pastel colour, raised from the background and lit from the top left.",
+    "description": "Soft UI: 2,900+ calm pastel neumorphic icons pressed from a single colour, plus 12 hushed wallpapers.",
+    "intro": "Soft UI turns a home screen into a quiet tray of clay. Over 2,900 icons are cut from one pastel colour: the tile rises gently from the background and the symbol sits pressed into it in steps of the same shade. Nothing shouts and nothing has a hard outline.",
+    "style_h": "One colour, many steps",
+    "style_p": "Each icon uses a single hue from edge to edge. The raised tile, the little well beneath the symbol and the symbol itself are all tones of that hue, with a pale highlight where the light lands and a gentle shadow on the far side. The symbol is drawn small enough to leave room to breathe.",
+    "make_h": "Three tile shapes, one light source",
+    "make_p": "Choose a round well under the symbol, a square well, or no well at all with a larger symbol sitting directly on the tile. Mixed on one screen they stay calm, because the light always comes from the same corner. Each well known app is matched to a fitting symbol in the pastel closest to its colour, so the screen still groups itself by hue.",
+    "colours": "eleven pastel colours: sky, blush, butter, sage, peach, lavender, aqua, pebble, apricot and mint, plus slate for dark apps",
+    "tile": "soft tile",
+    "wall_h": "Hushed wallpapers",
+    "wall_p": "The app has 12 hushed pastel wallpapers, made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "japandi",
+      "liquidglass"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "vaporwave": {
+    "slug": "vaporwave-retro-sunset-icon-pack-story",
+    "title": "A Late Night Drive Into the Dusk: The Vaporwave Icon Pack Story",
+    "subtitle": "Polished metal symbols glowing pink and violet in front of a striped sun and a neon grid.",
+    "description": "Vaporwave: 2,900+ polished metal icons glowing under striped neon sunsets, with 12 matching wallpapers.",
+    "intro": "Vaporwave turns a home screen into a dreamy 1980s night drive. Its nearly 3,000 hand-built icons are polished metal symbols glowing pink and violet in front of a striped sun, a scatter of stars and a neon grid that runs off to the horizon.",
+    "style_h": "Metal that glows",
+    "style_p": "Every symbol is lit from above: pale pink on top, a hot pink band, then a dark violet fold underneath, all wrapped in a thin neon outline. The shine stays readable even on a small dock.",
+    "make_h": "Three sunsets over one long road",
+    "make_p": "Choose the classic striped sun, a sun with two palm trees leaning in, or a jagged mountain range traced in neon. The grid below keeps its vanishing point, so a full page of icons looks like one long road into the dusk. Each app lends its colour to the sky and the metal, and well-known apps land on a matching symbol in the closest shade.",
+    "colours": "eleven night skies: flamingo, ultraviolet, neon blue, lagoon, minty, acid, sunbeam, peach, crimson and silver, plus midnight for dark apps",
+    "tile": "sunset tile",
+    "wall_h": "Wallpapers for the late show",
+    "wall_p": "The app has 12 matching wallpapers made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "nebula",
+      "chrome"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "memphis80s": {
+    "slug": "memphis-pop-confetti-icon-pack-story",
+    "title": "A Party for Your Home Screen: The Memphis Pop Icon Pack Story",
+    "subtitle": "Chunky outlines, hard block shadows and flat candy colours on tiles dusted with confetti.",
+    "description": "Memphis Pop: 2,900+ loud 1980s icons with chunky outlines on confetti and squiggle tiles, plus 12 wallpapers.",
+    "intro": "Memphis Pop throws a party on your home screen. Its almost 3,000 icons follow the loud, playful spirit of the 1980s: thick black outlines, offset block shadows, flat candy colours and a tile that looks like someone emptied a bag of confetti over it.",
+    "style_h": "Bold and flat",
+    "style_p": "Each symbol has a chunky outline and a hard shadow stepped down to the right, filled with solid colour instead of gradients. It stays punchy and legible all the way down to a dock icon.",
+    "make_h": "Three tile looks and a bag of squiggles",
+    "make_p": "Pick white with a faint dotted grid, black with cream outlines that make the colours pop, or white graph paper. Squiggles, zigzags, triangles, rings and dots are scattered around the edges, and the pattern flips on some icons so a page never looks copied. Each set mixes three party colours around the colour of the app.",
+    "colours": "eleven colour sets: cobalt, bubblegum, lemon, kiwi, tomato, grape, lagoon, slate, tangerine and mint, plus noir for dark apps",
+    "tile": "confetti tile",
+    "wall_h": "Wallpapers from the same party",
+    "wall_p": "The app has 12 matching wallpapers made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "stickers",
+      "vaporwave"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "inkwash": {
+    "slug": "sumi-ink-brush-painted-icon-pack-story",
+    "title": "Room to Breathe on Rice Paper: The Sumi Ink Icon Pack Story",
+    "subtitle": "Brush drawn symbols with soft grey washes, stamped with one small red seal.",
+    "description": "Sumi Ink: 2,900+ brush painted icons on warm rice paper with a red seal, plus 12 matching wallpapers.",
+    "intro": "Sumi Ink brings the calm of Japanese brush painting to Android. Some 3,000 icons are painted as if with a loaded brush: confident black outlines that break where the bristles run dry, soft grey washes pooling at the edges, all on warm rice paper.",
+    "style_h": "Brush, wash and paper",
+    "style_p": "Every symbol is outlined in one wobbling stroke and filled with a wash that darkens toward the rim, the way ink settles on damp paper. A fine grain and soft mottling sit underneath, and the shapes still read at launcher size.",
+    "make_h": "Three sheets and one red seal",
+    "make_p": "Choose plain rice paper, paper with far mountains fading into mist, or paper with a loose brushed circle behind the symbol. A bottom corner always holds the red seal, the single accent of colour. The wash and the paper take a hint of each app's colour, so a page of icons stays calm but easy to tell apart.",
+    "colours": "eleven tinted washes: indigo, plum, ochre, bamboo, cinnabar, wisteria, celadon, ash, persimmon and jade, plus soot for dark apps",
+    "tile": "paper tile",
+    "wall_h": "Wallpapers in ink and mist",
+    "wall_p": "The app has 12 matching wallpapers made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "woodblock",
+      "sakura"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "chibiwitches": {
+    "slug": "chibi-witches-magic-icon-pack-story",
+    "title": "A Cosy Spell on a Starry Night: The Chibi Witches Icon Pack Story",
+    "subtitle": "A tiny witch with a huge pointed hat peeks over every symbol, with a potion, a cauldron or a black cat nearby.",
+    "description": "Chibi Witches: 2,900+ tiny big-hatted witches with potions and cats on starry tiles, plus 12 wallpapers.",
+    "intro": "Chibi Witches is for anyone who loves a cosy spell on a starry night. Every one of its 2,900+ icons has a tiny witch peeking over the symbol, with a huge pointed hat, sparkling round eyes and a cauldron, a potion or a black cat waiting nearby.",
+    "style_h": "A witch behind every symbol",
+    "style_p": "The symbol sits like the belly of a little witch. Above it she wears a crooked hat with a golden buckle, a fringe of bangs and two braids. Beside it bubbles a green brew, glows a corked potion or blinks a black cat with yellow eyes.",
+    "make_h": "Three night skies and ten spell colours",
+    "make_p": "Each icon rests on a rounded sky tile: a plain starry night, a night with a golden crescent moon, or a sky full of drifting magic wisps. The helpers and the smile change from icon to icon, so no two rows look the same. Familiar apps receive a symbol fitting their job, in a shade close to the original.",
+    "colours": "ten spell colours: midnight, orchid, honey, moss, cherry, violet, lagoon, mist, pumpkin and minty",
+    "tile": "night sky tile",
+    "wall_h": "Wallpapers for a bewitching screen",
+    "wall_p": "The app has 12 matching wallpapers made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "spellbook",
+      "chibiknights"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "chibiknights": {
+    "slug": "chibi-knights-hero-icon-pack-story",
+    "title": "A Pocket-Sized Squad Reports for Duty: The Chibi Knights Icon Pack Story",
+    "subtitle": "Tiny heroes in huge round helmets stand guard behind every symbol, each with a cape and a shield, sword or banner.",
+    "description": "Chibi Knights: 2,900+ tiny helmeted heroes with shields and swords on heraldic plates, plus 12 wallpapers.",
+    "intro": "Chibi Knights sends a squad of pocket-sized heroes onto your phone. Each of the 2,900+ icons stands guard behind its symbol: a huge round steel helmet with a cheerful face in the visor, a billowing cape and a shield, sword or banner at its side.",
+    "style_h": "How the heroes are built",
+    "style_p": "The symbol is the knight's tummy. Over it rises a polished helmet with a coloured stripe along the crest, and on top sits a feathered plume, a pair of white wings, golden horns or a round pom. Rivets, a rosy cheek and a tiny smile finish the look.",
+    "make_h": "Three heraldic plates and ten colours",
+    "make_p": "Every knight stands on a bright plate with rounded corners. It comes with corner rivets, a soft diamond lattice or fanned rays of light, and a white edge makes it stand out on any wallpaper. The colour decides the cape, the shield and the plate, and familiar apps are given a symbol for their trade in a similar shade.",
+    "colours": "ten heraldic colours: azure, rose, gold, forest, crimson, royal, sea, iron, ember and mint",
+    "tile": "heraldic plate tile",
+    "wall_h": "Wallpapers for the whole roster",
+    "wall_p": "The app has 12 matching wallpapers made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "chibimecha",
+      "chibiwitches"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "chibiastronauts": {
+    "slug": "chibi-astronauts-space-icon-pack-story",
+    "title": "Liftoff in Three Taps: The Chibi Astronauts Icon Pack Story",
+    "subtitle": "A pint-sized astronaut in a round white helmet floats behind every symbol, with a planet, a moon or a rocket close by.",
+    "description": "Chibi Astronauts: 2,900+ tiny spacefarers with rockets, rings and stars on deep space tiles, plus 12 wallpapers.",
+    "intro": "Chibi Astronauts launches your home screen into orbit. Behind each of the 2,900+ symbols floats a pint-sized astronaut in a round white helmet, a happy face glowing inside the glossy visor, with a ringed planet, a moon or a rocket drifting close by.",
+    "style_h": "Suited for the journey",
+    "style_p": "The symbol acts as the astronaut's chest panel. Above it sits a shiny helmet with a bright collar, coloured ear caps and a little antenna with a glowing tip. Hair peeks out under the visor, and a pair of round cheeks gives every spacefarer a friendly blush.",
+    "make_h": "Three corners of space, ten cosmic colours",
+    "make_p": "Each icon floats on a rounded tile: a calm field of twinkling stars, a swirl of coloured nebula clouds or thin curved orbit lines crossing the dark. A white outline keeps the tile crisp on any wallpaper. The colour tints the space, the suit trim and the planets, and every known app is paired by purpose with a symbol and a nearby hue.",
+    "colours": "ten cosmic colours: cosmos, nebula, solar, alien, mars, galaxy, ocean, lunar, rocket and comet",
+    "tile": "deep space tile",
+    "wall_h": "Wallpapers from orbit",
+    "wall_p": "The app has 12 matching wallpapers made to go with the icons. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "nebula",
+      "chibiknights"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "chibiidolband": {
+    "slug": "chibi-idol-band-pop-icon-pack-story",
+    "title": "Your Home Screen Is the Concert Poster: The Chibi Idol Band Icon Pack Story",
+    "subtitle": "Tiny pop idols with mics and heart wands perform on a bright pink stage, with your symbol in the spotlight.",
+    "description": "Chibi Idol Band: 2,900+ tiny pop stars with mics and sparkles on bright stage tiles, plus 12 wallpapers.",
+    "intro": "Chibi Idol Band turns your home screen into a concert poster. Every one of the 2,900+ icons features a pint-sized pop idol with big shiny eyes, a microphone in one hand and a heart wand in the other, performing on a bright pink stage.",
+    "style_h": "The band on stage",
+    "style_p": "Pick a row of icons and you meet the whole group: one idol has teal twin tails, the next wears golden buns, another a violet bob with star clips, and a fourth a side ponytail dyed orange. Bows, stars and hearts pick up the accent colour of each tile, and light beams sweep across the back.",
+    "make_h": "Spotlight on the symbol",
+    "make_p": "The app symbol never gets lost in the crowd. It sits on a round cream disc with a dark outline, large enough to read at dock size, while the idol and her sparkles frame it from above and from both sides. Each app lands on the stage nearest its own colour, and the hair colours rotate so neighbours look like different members of the band.",
+    "colours": "eleven stage colours: sapphire, bubblegum, sunbeam, clover, cherry, amethyst, lagoon, silver, tangerine and spearmint, plus a midnight stage for dark apps",
+    "tile": "stage tile",
+    "wall_h": "Wallpapers so the lock screen can join the show",
+    "wall_p": "A dozen matching wallpapers are included. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "sakura",
+      "kawaii"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "skyisland": {
+    "slug": "sky-island-floating-icon-pack-story",
+    "title": "Up Where the Clouds Are Painted: The Sky Island Icon Pack Story",
+    "subtitle": "Each symbol rests on a tiny grass island drifting through a hazy anime summer sky.",
+    "description": "Sky Island: 2,900+ grassy floating island icons in soft painted skies, with 12 matching wallpapers.",
+    "intro": "Sky Island lifts your apps into a hazy anime summer sky. Each of its 2,900+ icons shows the symbol resting on a tiny grass island that drifts between big painted clouds, while a little white cat or bunny peeks over the edge of the meadow.",
+    "style_h": "An island for every app",
+    "style_p": "Under the symbol hangs a chunk of brown earth with roots and stones, topped by bright grass, a few daisies and tufts. Far away, smaller islets float past and a warm patch of sunlight spills across the clouds. The cat and the bunny swap sides from icon to icon.",
+    "make_h": "Seen from a window seat",
+    "make_p": "Soft gradients move from deep blue at the top to pale cream near the horizon, with light rays fanning out from the sun. Three cloud layouts mean a full page of icons reads like a long trip through the sky rather than one picture repeated. The symbol colour is picked to stand out from its own sky.",
+    "colours": "eleven skies: dawn blue, rose wind, golden noon, meadow, red sky, lilac dusk, coral sun, overcast, sky blue and moon pastel, plus a dim twilight for dark apps",
+    "tile": "sky tile",
+    "wall_h": "Wallpapers of the same drifting skies",
+    "wall_p": "Twelve wallpapers of the same drifting skies are bundled in. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "cloudpets",
+      "chibiastronauts"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "fruitfaces": {
+    "slug": "fruit-faces-kawaii-icon-pack-story",
+    "title": "A Fruit Stand Full of Friends: The Fruit Faces Icon Pack Story",
+    "subtitle": "Strawberries, peaches, lemons and plums with kawaii faces, glossy skins and white sticker outlines.",
+    "description": "Fruit Faces: 2,900+ cheerful kawaii fruit icons with sticker outlines, plus 12 wallpapers starring the same fruit.",
+    "intro": "Fruit Faces turns a home screen into a fruit stand full of friends. More than 2,900 icons rest on the cream belly of a strawberry, a peach, a lemon or a plum, each with a glossy skin, a kawaii face, rosy cheeks and a white sticker outline.",
+    "style_h": "Four fruits, one smile",
+    "style_p": "The fruit shape changes from icon to icon, so a row of apps looks like a fruit bowl instead of a grid. Light falls from the top left, which gives every skin a soft shine and a deeper rim, and the face sits above the symbol so the two never fight for room. Thin symbols are thickened a little so they stay readable at small sizes.",
+    "make_h": "Eleven juicy colours",
+    "make_p": "Each fruit wears the shade closest to the app it stands for, and big-name apps get a symbol that suits their category. The sticker outline keeps every fruit crisp on any wallpaper, light or dark.",
+    "colours": "eleven juicy colours: blueberry, dragonfruit, lemon, lime, cherry, plum, melon, coconut, tangerine and mintleaf, plus blackberry for dark apps",
+    "tile": "fruit sticker tile",
+    "wall_h": "Wallpapers starring the fruit crowd",
+    "wall_p": "The app has 12 wallpapers starring the same fruit crowd. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "kawaii",
+      "kitchenfriends"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "kitchenfriends": {
+    "slug": "kitchen-friends-cute-icon-pack-story",
+    "title": "Breakfast on a Bright Morning: The Kitchen Friends Icon Pack Story",
+    "subtitle": "Small appliances in glossy pastel enamel, each with a smile and your symbol on its belly screen.",
+    "description": "Kitchen Friends: 2,900+ pastel appliance icons with smiling faces and sticker rims, plus 12 matching wallpapers.",
+    "intro": "Kitchen Friends fills a launcher with small appliances in a good mood. Over 2,900 icons show the symbol glowing on the belly screen of a toaster, a kettle, a rice cooker or a mug, all in glossy pastel enamel with a smile, rosy cheeks and a white sticker rim.",
+    "style_h": "Four appliances, one crew",
+    "style_p": "Toast pops up from the toaster, the kettle wears a lid with a golden knob, the rice cooker has a dome that looks ready to steam and the mug sends up three curls of vapour. The appliance is picked per icon, so neighbouring apps are rarely the same one.",
+    "make_h": "A cream screen for the symbol",
+    "make_p": "The symbol sits on a cream screen with a dark outline, which keeps it crisp even at launcher size. The enamel follows the colour of each app, and well-known apps receive a symbol that matches what they do.",
+    "colours": "eleven pastel flavours: sky, bubblegum, butter, pistachio, tomato, lilac, aqua, silver, apricot and mint, with licorice for the darkest apps",
+    "tile": "appliance tile",
+    "wall_h": "Wallpapers with the same crew",
+    "wall_p": "Twelve wallpapers with the same crew come along. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "fruitfaces",
+      "mochi"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
+  },
+  "cactuspals": {
+    "slug": "cactus-pals-plant-icon-pack-story",
+    "title": "A Windowsill That Never Needs Watering: The Cactus Pals Icon Pack Story",
+    "subtitle": "Potted barrel cacti, saguaros, prickly pears and aloes with flower hats and kawaii faces.",
+    "description": "Cactus Pals: 2,900+ potted cactus icons with flower hats and faces in terracotta pots, plus 12 wallpapers.",
+    "intro": "Cactus Pals plants a tiny garden on your launcher. On each of its nearly 3,000 icons the symbol is worn on the belly of a potted barrel cactus, saguaro, prickly pear or aloe, topped with a flower, a kawaii face and a white sticker outline.",
+    "style_h": "Four plants, one windowsill",
+    "style_p": "The plant changes from icon to icon: a round barrel with ribs, a tall saguaro with raised arms, a prickly pear with two pads like ears and a spiky aloe. Tiny white spines add texture without clutter, and the symbol sits on a pale green belly above the pot so it is easy to read at small sizes.",
+    "make_h": "The pot is the plate",
+    "make_p": "Instead of a square tile, each icon stands in a glossy terracotta style pot whose colour follows the app. Flowers and pots change together, while familiar apps are given a symbol fitting their category.",
+    "colours": "eleven colourways: bluebell, pinkpetal, sunbloom, greenthumb, poppy, violet, oasis, stone, desert and sage, plus midnight for dark apps",
+    "tile": "pot tile",
+    "wall_h": "A garden across the whole screen",
+    "wall_p": "A set of 12 wallpapers grows the same garden across the whole screen. Set any of them from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "terrarium",
+      "fruitfaces"
+    ],
+    "wave": 5,
+    "date": "2026-12-07"
   }
 }
