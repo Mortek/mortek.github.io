@@ -54,7 +54,10 @@ MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "
 # False: the 14 pages say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
 # Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers per the update report), rerun.
 UPDATE_LIVE = True
-ICONS_TXT = "3,200+"
+ICONS_TXT = "3,250+"
+BRAND_NOTE = ("<p>The pack also includes redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, "
+              "YouTube, WhatsApp and TikTok, in the style of the pack. They are our own drawings, not official logos, "
+              "and we are not affiliated with these companies.</p>")
 
 
 def rd(path):
@@ -123,8 +126,8 @@ def build_images(pack, force):
 
 
 def icons_txt(pack):
-    """Icon count wording from tools/pack_facts.json: 3,200+ everywhere, 3,100+ for kawaii (3,184 icons)."""
-    return "3,100+" if pack == "kawaii" else ICONS_TXT
+    """Icon count wording: 3,250+ everywhere, 3,200+ for kawaii (3,219 icons), owner decision 2026-12-11."""
+    return "3,200+" if pack == "kawaii" else ICONS_TXT
 
 
 def updated(pack):
@@ -140,7 +143,8 @@ def read_listing(pack):
     short, full = rd(os.path.join(d, "short.txt")).strip(), rd(os.path.join(d, "full.txt")).strip()
     if UPDATE_LIVE:  # every pack has 3,200+ icons (pack_facts.json), also the wave 4 and 5 packs
         n = icons_txt(pack)
-        short, full = [x.replace("2,900+", n).replace("2,900", n.rstrip("+")) for x in (short, full)]
+        short, full = [re.sub(r"2,900|3,100|3,200", n.rstrip("+"), x.replace("2,900+", n)) for x in (short, full)]
+        short, full = [re.sub(r"\b(3,(?:250|200))\+\+", r"\1+", x) for x in (short, full)]
     return short, full
 
 
@@ -285,6 +289,7 @@ def block(pack, title, shots, wps, full, short):
   <section class="fade-in ip-about">
     <h2>About this icon pack</h2>
 {render_full(full)}
+    {BRAND_NOTE}
   </section>
 
   <section class="fade-in ip-note">

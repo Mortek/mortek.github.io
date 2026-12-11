@@ -31,9 +31,11 @@ os.chdir(SITE)
 D = "https://mortek.github.io"
 PRICE = "1.99"
 DATE = "2026-11-25"
-# False: the 14 newer posts say only what is live on Google Play production (3,200+ icons, 12 matching wallpapers).
-# Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers, 16 languages), rerun.
+# False: the 14 newer posts say only what is live on Google Play production (3,250+ icons, 12 matching wallpapers).
+# Set True after the 1.1.2 update is promoted (3,250+ icons, premium and live wallpapers, 16 languages), rerun.
 UPDATE_LIVE = False
+BRAND_LI = ("<li>Redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, YouTube, WhatsApp and TikTok, "
+            "in the style of the pack. They are our own drawings, not official logos, and we are not affiliated with these companies.</li>")
 BASE = "blog/balloon-foil-icon-pack-story.html"  # head and footer template
 OLD_TITLE = "Crimped Seams and Rainbow Film: Drawing Foil Balloons for Your Phone"
 OLD_DESC = "Why we made Balloon, an Android icon pack of puffy mirror foil balloon icons with ten foil shades and almost 3,000 icons."
@@ -157,7 +159,8 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,250+ icons in one style, in {esc(p["colours"])}.</li>
+{BRAND_LI}
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
 <li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
 <li>Dark and light mode, search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
@@ -188,7 +191,8 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,250+ icons in one style, in {esc(p["colours"])}.</li>
+{BRAND_LI}
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
 <li>Matching wallpapers: {wall_kinds}.</li>
 <li>16 languages in the app, so the dashboard, the Apply guide and the Wallpapers tab speak your language.</li>
@@ -221,7 +225,8 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,250+ icons in one style, in {esc(p["colours"])}.</li>
+{BRAND_LI}
 <li>A fallback tile for apps that have no icon of their own yet, {esc(p["tile"])}, on launchers that let an icon pack supply one, so the grid has no gaps.</li>
 <li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
 <li>Dark and light mode, with a toggle in the app or following your phone, and search across the whole set.</li>
@@ -249,13 +254,13 @@ def build_post(pack, p, posts, name, play):
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. If an icon you need is missing, send us a request from the app and we will see what we can do.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
     if wave and not live_now:
-        cta_text = f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription."
+        cta_text = f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription."
         cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
     else:
-        cta_text = (("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,200+ icons and 12 wallpapers. Live on Google Play.")
-                    if p.get("modern") else "3,200+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
+        cta_text = (("3,250+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,250+ icons and 12 wallpapers. Live on Google Play.")
+                    if p.get("modern") else "3,250+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
         if wave:
-            cta_text = f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
+            cta_text = f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
         cta_button = f'<a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>'
     wc = len(re.sub(r"<[^>]+>", " ", body).split())
     rt = max(3, round(wc / 220))

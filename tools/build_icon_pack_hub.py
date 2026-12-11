@@ -139,7 +139,7 @@ def hub_icon_packs():
         k = t.index("      }\n", k) + len("      }")
         t = t[:k] + ",\n" + items + t[k:]
     t = re.sub(r"\d+ hand-made icon styles, all live on Google Play,", f"{N_LIVE} hand-made icon styles, all live on Google Play,", t)
-    t = re.sub(r"\d+ hand-made styles with almost 3,000 icons each", f"{N_LIVE} hand-made styles with almost 3,000 icons each", t)
+    t = re.sub(r"\d+ hand-made styles with (?:almost 3,000|3,250\+) icons each", f"{N_LIVE} hand-made styles with 3,250+ icons each", t)
     wr("icon-packs.html", t)
 
 
