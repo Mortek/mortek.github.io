@@ -1,0 +1,35 @@
+<p>If you have seen a "Banked gold" chip in <a href="../tower-defense-kingdom.html">Tower Defense Kingdom: Idle TD</a> and wondered what it is for, this post is the answer. Banked gold is gold you keep between levels. I added it because gold you did not spend used to be easy to waste, and because gold you buy should not vanish at the end of one level. Here is exactly how it works, including the limits.</p>
+
+<h2>What goes into the bank</h2>
+<p>Banked gold is a single stash that stacks over time. These things add to it:</p>
+<ul>
+<li>gold packs and bundles you buy in the store;</li>
+<li>the daily gold of the VIP Pass, castle income, goals and season rewards, and gold from ads;</li>
+<li>the gold a campaign level leaves unspent when it ends, whether you won or lost.</li>
+</ul>
+<p>Nothing is dropped. If a level ends and you hold more gold than that level gave you at the start, the extra goes back in the stash.</p>
+
+<h2>What comes out of it</h2>
+<p>A campaign level starts with its normal starting gold, which is 600 plus whatever the skill tree and relics add, and then the stash on top. When the level ends, the gold you hold beyond the level's own starting gold goes back into the stash. The starting gold itself is never banked. That rule matters: you cannot wait out a level and make gold from nothing.</p>
+
+<figure class="article-inline"><img src="img/tower-defense-kingdom/level-info.webp" alt="Level info popup at the bottom showing a Banked gold chip of 48,500 and the line that this level takes in 4,304" loading="lazy"><figcaption>The bottom of the level info popup shows how much you have banked and how much this level will take in.</figcaption></figure>
+
+<h2>The carry cap, and why it exists</h2>
+<p>A level takes in at most twice its own kill gold. The rest stays banked and waits for a harder level. In the screenshot above, Level 1 takes in 4,304 even though 48,500 is banked. The caps I measured for a few maps are 4,304 for map 1, 6,982 for map 10, 14,748 for map 25, 40,232 for map 50, 82,608 for map 75 and 147,740 for map 100.</p>
+<p>I tested what happens without a cap, using a model of the real wave data and a bot that plays the real game. A very large stash made the first levels trivial: the defence could be four to eight times weaker and still win. With the cap, early levels stay comfortable instead of pointless, and the middle of the campaign keeps nearly all of the value. In my notes, a new player on map 25 goes from a power margin of 0.56 with no stash to 2.41 at the cap, where 1.00 is just enough to win.</p>
+
+<h2>What banked gold cannot do</h2>
+<p>I want to be straight about this, because it is the question people ask. A stash is a head start, not a way to buy the late campaign. In the bot runs, a huge stash made map 1, 10 and 25 flawless, but a new player still lost map 50 and map 100 with 200,000 and 500,000 banked. The skill tree and relics are what carry you there. Gold put into towers is also gone for good, and only what a level leaves unspent returns.</p>
+<p>My own notes show gold stops mattering around 30,000, because by then the defence is fully bought and there is nothing more to spend on in a level. So if you are sitting on a very large number, spend it on reinforcing towers rather than saving it.</p>
+
+<h2>Where it does not apply</h2>
+<p>Daily challenge, endless and expedition runs neither use the stash nor change it. They have fixed rules and records of their own, and I did not want a bought stash to decide a run that is meant to be the same for everyone. Quitting a level halfway also leaves the stash as it was, but the earnings of that run are lost with the run.</p>
+
+<h2>Practical ways to use it</h2>
+<ul>
+<li>Do not rush through levels to dump gold. Carry it and let a harder level take it in.</li>
+<li>If a level takes in less than you have banked, the rest is safe. Nothing expires.</li>
+<li>If you restore a backup or use a transfer code, used gold does not come back. The spent counter follows what leaves the stash, so an older save cannot hand it out twice.</li>
+<li>Combine it with the castle. Castle income pays into the stash too, see <a href="castle-income-offline-gold-gems.html">how castle income works</a>.</li>
+</ul>
+<p>For what else to do with your time and gems in the first days, the <a href="progress-faster-tower-defense-kingdom.html">progress guide</a> covers the daily routine.</p>

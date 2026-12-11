@@ -1,0 +1,195 @@
+#!/usr/bin/env python3
+"""Extra icon pack blog posts, written like game posts.
+
+Source: posts-src/icon-packs-extra/<pack>/<slug>.json + <slug>.html (body fragment, see docs/BLOG_POST_SPEC.md).
+Writes blog/<slug>.html (same page template as the game posts, banner and icon from apps/icon-packs/<pack>/,
+link to <pack>-icon-pack.html and the Google Play link), then rewrites the cards between the PACK-EXTRA-POSTS
+markers in blog.html and the items between the same markers in feed.xml (markers are inserted after the
+ICON-PACK-POSTS block when missing). The sitemap comes from generate-sitemap.sh (it scans blog/*.html).
+Idempotent. Run: python3 -I tools/build_pack_extra_posts.py   No em dashes. Nothing is pushed."""
+import glob, html, json, os, re, sys
+from datetime import datetime
+from PIL import Image
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+D = "https://mortek.github.io"
+esc = html.escape
+REQUIRED = ("slug", "title", "crumb", "subtitle", "description", "badge", "card", "date", "pack", "faq")
+
+
+def rd(p):
+    return open(p, encoding="utf-8").read()
+
+
+tpl = rd("blog/whole.html")
+head_tpl = tpl[:tpl.index('<script type="application/ld+json">')]
+footer = tpl[tpl.index("<footer>"):]
+shell = tpl[tpl.index("</head>"):tpl.index('<main id="main-content"')]
+
+story = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
+LIVE = ip_common.live_pack_ids(ROOT)  # the 55 live packs
+
+
+def pack_info(pack):
+    page = rd(f"{pack}-icon-pack.html")
+    name = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
+    blurb = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
+    return name, blurb, ip_common.PLAY_URL + pack
+
+
+def story_post(pack):
+    """(slug, title) of the pack story post"""
+    if pack in story:
+        return story[pack]["slug"], story[pack]["title"]
+    for f in glob.glob("blog/*icon-pack-story.html"):
+        t = rd(f)
+        if f'content="{D}/apps/icon-packs/{pack}/banner.webp"' in t:
+            return os.path.basename(f)[:-5], html.unescape(re.search(r"<h1>(.*?)</h1>", t).group(1))
+    return None
+
+
+posts = []
+for jf in sorted(glob.glob("posts-src/icon-packs-extra/*/*.json")):
+    hf = jf[:-5] + ".html"
+    p = json.load(open(jf, encoding="utf-8"))
+    miss = [k for k in REQUIRED if k not in p]
+    assert not miss, f"{jf}: missing keys {miss}"
+    assert os.path.exists(hf), f"{jf}: no body file {hf}"
+    assert p["pack"] == jf.split("/")[2], f"{jf}: pack key does not match the folder"
+    assert p["pack"] in LIVE, f"{jf}: {p['pack']} is not a live pack"
+    assert p["slug"] == os.path.basename(jf)[:-5], f"{jf}: slug differs from the file name"
+    p["body"] = rd(hf)
+    posts.append(p)
+posts.sort(key=lambda p: (p["date"], p["slug"]))
+slugs = [p["slug"] for p in posts]
+assert len(slugs) == len(set(slugs)), "duplicate slug"
+
+
+def fix_body(b):
+    def img(m):
+        path = m.group(1)
+        full = os.path.normpath(os.path.join("blog", path))
+        assert os.path.exists(full), f"missing image {full}"
+        w, h = Image.open(full).size
+        return f'src="{path}" width="{w}" height="{h}"'
+    return re.sub(r'src="((?:\.\./apps/icon-packs/|img/)[^"]+\.webp)"(?: width="\d+" height="\d+")?', img, b)
+
+
+def words(b):
+    return len(re.sub(r"<[^>]+>", " ", b).split())
+
+
+for p in posts:
+    pack, slug = p["pack"], p["slug"]
+    name, blurb, play = pack_info(pack)
+    url = f"{D}/blog/{slug}.html"
+    body = fix_body(p["body"])
+    wc = words(body)
+    rt = max(3, round(wc / 220))
+    human = datetime.strptime(p["date"], "%Y-%m-%d").strftime("%B %Y")
+    title, desc, faq = p["title"], p["description"], p["faq"]
+    banner = f"../apps/icon-packs/{pack}/banner.webp"
+    bw, bh = Image.open(banner[3:]).size
+    og = f"{D}/apps/icon-packs/{pack}/banner.webp"
+    head = head_tpl
+    head = re.sub(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{esc(desc)}">', head)
+    head = head.replace("Why True Health Is More Than Physical Fitness | Mortek Blog", esc(title) + " | Mortek Blog")
+    assert "True Health" not in head, "template title not replaced"
+    head = re.sub(r'(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
+    head = head.replace("https://mortek.github.io/blog/whole.html", url).replace("https://mortek.github.io/og-books.png", og)
+    head = head.replace('content="2026-04-09"', f'content="{p["date"]}"')
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
+          "author": {"@type": "Person", "name": "Maurice Moret"},
+          "publisher": {"@type": "Organization", "name": "Mortek", "logo": {"@type": "ImageObject", "url": f"{D}/icon-512.png"}},
+          "datePublished": p["date"], "dateModified": p["date"], "url": url, "image": og,
+          "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "wordCount": wc,
+          "about": {"@type": "MobileApplication", "name": name, "url": play}}
+    bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": D + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": D + "/blog.html"},
+        {"@type": "ListItem", "position": 3, "name": p["crumb"]}]}
+    parts = [ld, bc]
+    if faq:
+        parts.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in faq]})
+    ldj = "".join(f'<script type="application/ld+json">\n{json.dumps(x, indent=2, ensure_ascii=False)}\n</script>\n' for x in parts)
+    # related: other extras of the same pack, the pack story, then extras of other packs
+    rel = [(q["slug"], q["badge"], q["title"]) for q in posts if q["pack"] == pack and q["slug"] != slug][:2]
+    st = story_post(pack)
+    if st:
+        rel.append((st[0], "Making of", st[1]))
+    others = [q for q in posts if q["pack"] != pack]
+    if others and len(rel) < 3:
+        q = others[sum(map(ord, slug)) % len(others)]
+        rel.append((q["slug"], q["badge"], q["title"]))
+    relhtml = "".join(f'<a href="{s}.html" class="related-card"><span class="related-badge">{esc(b)}</span><h4>{esc(t)}</h4></a>\n      ' for s, b, t in rel[:3])
+    faqhtml = ""
+    if faq:
+        faqhtml = "<h2>Frequently Asked Questions</h2>\n" + "".join(f"<h3>{esc(q['q'])}</h3>\n<p>{esc(q['a'])}</p>\n" for q in faq)
+    page = head + ldj + shell + f'''<main id="main-content" class="blog-post">
+  <div class="blog-post-header">
+    <nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="../blog.html">Blog</a><span>/</span>{esc(p["crumb"])}</nav>
+    <h1>{esc(title)}</h1>
+    <p class="post-subtitle">{esc(p["subtitle"])}</p>
+    <p class="post-meta">By Maurice Moret &middot; {human} &middot; <span class="reading-time">{rt} min read</span></p>
+    <div class="article-banner"><img src="{banner}" alt="{esc(name)} banner" width="{bw}" height="{bh}" loading="lazy"></div>
+  </div>
+
+  <article class="blog-post-content">
+{body}
+{faqhtml}  </article>
+
+  <div class="blog-cta">
+    <img src="../apps/icon-packs/{pack}/icon.webp" alt="{esc(name)} app icon" width="256" height="256" loading="lazy">
+    <div class="blog-cta-text">
+      <h3>{esc(name)}</h3>
+      <p>{esc(blurb)}</p>
+      <a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:20px"><a href="../{pack}-icon-pack.html" style="color:var(--accent);font-size:0.9em">About {esc(name)} &rarr;</a></p>
+
+  <div class="related-posts">
+    <h3>Keep Reading</h3>
+    <div class="related-grid">
+      {relhtml}</div>
+  </div>
+</main>
+
+''' + footer
+    open(f"blog/{slug}.html", "w", encoding="utf-8").write(page)
+
+cards = "".join(f'''    <a href="blog/{p["slug"]}.html" class="article-card fade-in" data-type="icon-packs">
+      <span class="article-badge">{esc(p["badge"])}</span><span class="article-type article-type--pack">Icon Pack</span>
+      <h3>{esc(p["title"])}</h3>
+      <p>{esc(p["card"])}</p>
+    </a>
+''' for p in reversed(posts))
+items = "".join(f'''  <item>
+    <title>{esc(p["title"])}</title>
+    <link>{D}/blog/{p["slug"]}.html</link>
+    <guid>{D}/blog/{p["slug"]}.html</guid>
+    <pubDate>{datetime.strptime(p["date"], "%Y-%m-%d").strftime("%a, %d %b %Y")} 00:00:00 +0000</pubDate>
+    <description>{esc(p["description"])}</description>
+  </item>
+
+''' for p in posts)
+
+
+def put(path, indent, body, after):
+    t = rd(path)
+    a, b = f"{indent}<!-- PACK-EXTRA-POSTS -->\n", f"{indent}<!-- /PACK-EXTRA-POSTS -->"
+    if a not in t:
+        t = t.replace(after, after + "\n" + a + b, 1)
+        assert a in t, f"anchor {after!r} not found in {path}"
+    t = re.sub(re.escape(a) + ".*?" + re.escape(b), lambda m: a + body + b, t, flags=re.S)
+    open(path, "w", encoding="utf-8").write(t)
+
+
+put("blog.html", "    ", cards, "    <!-- /ICON-PACK-POSTS -->")
+put("feed.xml", "  ", items, "  <!-- /ICON-PACK-POSTS -->")
+print(len(posts), "extra pack posts built")

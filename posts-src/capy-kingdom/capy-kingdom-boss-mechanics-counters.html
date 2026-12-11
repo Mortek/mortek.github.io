@@ -1,0 +1,52 @@
+<p>Every few stages in <a href="../capy-kingdom.html">Capy Kingdom: Idle Shooter</a> a boss appears, and each one is built around a small set of tricks: armor, shields, summons, regeneration, teleporting and enrage. If a boss keeps beating you, the cause is often not a lack of power but a mismatch between its trick and your weapon. This post lists the six mechanics, what each one does to a fight, and which shot patterns hit back harder.</p>
+
+<h2>Six tricks, one idea</h2>
+<p>I designed the bosses so that every one of them has one or two mechanics, and none of them is a pure damage sponge. A boss with strong defences has less health than a plain one at the same stage, so a mechanic is a puzzle and not a tax. The game also announces shields, teleports and summons a moment before they happen, so you can see them coming even though you are not steering the hero.</p>
+
+<figure class="article-inline article-inline--portrait"><img src="img/capy-kingdom/boss.webp" alt="Capy Kingdom boss fight against the Storm Roc at stage 240 step 5 with a health bar and boss mechanic labels Dodger and Enrage" loading="lazy"><figcaption>The Storm Roc fight shows its mechanics as labels: Dodger and Enrage.</figcaption></figure>
+
+<h2>Armor and shields</h2>
+<p><strong>Armor</strong> cuts every hit by a fixed share of a reference hit, but a small minimum of each hit always gets through. That means many weak hits are the worst answer, and a few heavy ones are the best. King Crab, the first armored boss, teaches this early.</p>
+<p><strong>Shield</strong> bosses raise a barrier on a timer. While it is up, most of your damage is absorbed. You cannot do much about it except wait it out or arrive with burst damage that lands the moment the shield drops.</p>
+
+<h2>Summoners and regenerators</h2>
+<p><strong>Summoner</strong> bosses call small helpers during the fight. The helpers are weak, but they soak up shots that you wanted on the boss. Anything that hits several targets at once helps here.</p>
+<p><strong>Regenerate</strong> bosses start to heal when you stop damaging them for a short moment. A weapon that fires quickly and never leaves a gap is the cure, because the healing never gets a chance to start.</p>
+
+<h2>Dodgers and the enrage timer</h2>
+<p><strong>Dodger</strong> bosses teleport at intervals and cannot be targeted for a short time afterwards. Your shots are not wasted, but the damage stops for those seconds, so spread-out fire and quick shots recover the lost time better than slow, aimed ones.</p>
+<p><strong>Enrage</strong> is different. In the last seconds of the boss timer the boss moves and attacks faster, but it also takes less damage than before. It has no counter pattern at all, which is why I treat it as a pressure effect: if the fight reaches enrage, you were probably a little short already.</p>
+
+<h2>The x1.5 counter rule</h2>
+<p>Every boss lists the shot patterns that counter its mechanics, and a hit from one of those patterns deals one and a half times the damage. This is the part I most wanted players to find on their own, so the game never forces it. The pairings in the data are:</p>
+<ul>
+<li><strong>Armor:</strong> Explosive and Pierce.</li>
+<li><strong>Summoner:</strong> Pierce, Explosive and Lob.</li>
+<li><strong>Shield:</strong> Explosive.</li>
+<li><strong>Regenerate:</strong> Rapid and Chain.</li>
+<li><strong>Dodger:</strong> Rapid, Chain and Spread.</li>
+<li><strong>Enrage:</strong> none.</li>
+</ul>
+<p>A boss with two mechanics counts the union of both lists. A boss that is both armored and a summoner is therefore weak to Explosive, Pierce and Lob, which is a wide net. Explosive appears in three rows, so a weapon with that pattern is the safest single pick when you do not know the next boss. What each pattern does in practice is in <a href="capy-kingdom-shot-patterns-explained.html">the shot patterns article</a>.</p>
+
+<h2>Reading a boss wall</h2>
+<p>When a boss stops you, run through a short check before you reach for the Rebirth button.</p>
+<ul>
+<li>Look at the labels on the boss. Each one names a mechanic from the list above.</li>
+<li>Open your weapons and see which pattern you have equipped. If none of them match, swap in a weapon whose pattern does, even one rarity lower. The bonus is large enough that a lower-rarity match can beat a better mismatch.</li>
+<li>Check pets too. They fight on trips and in the lane, and they use the same patterns.</li>
+<li>If the boss fell short only in the last seconds, enrage is the likely cause, and more raw Power is the fix.</li>
+</ul>
+<p>If nothing helps, the wall may be real, and that is where <a href="capy-kingdom-rebirth-guide.html">the rebirth guide</a> picks up. Losing a boss never costs you progress, because you drop back and keep farming coins on the step before it.</p>
+
+<h2>Why I did not make bosses a pure number check</h2>
+<p>An idle shooter has a risk: if boss fights are only a comparison of your damage with a health bar, the player has nothing to decide. I wanted a reason to open the weapon screen for something other than the highest number. The counters give that reason without asking for reflexes, since the hero still fights on its own. They also make a collection of different shot patterns worth keeping, instead of merging everything into one strong weapon.</p>
+
+<h2>A quick reference before your next boss</h2>
+<ul>
+<li>Armor or shield: bring Explosive.</li>
+<li>Helpers on screen: bring Pierce, Lob or Explosive.</li>
+<li>Boss heals itself: bring Rapid or Chain.</li>
+<li>Boss vanishes and reappears: bring Rapid, Chain or Spread.</li>
+<li>Boss goes wild at the end: add Power and try again.</li>
+</ul>

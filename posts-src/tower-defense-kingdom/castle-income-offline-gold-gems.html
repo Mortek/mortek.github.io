@@ -1,0 +1,32 @@
+<p>The castle in <a href="../tower-defense-kingdom.html">Tower Defense Kingdom: Idle TD</a> is the part that keeps working when you close the game. It earns gold and gems while you are away, and you spend gems to make it earn more. This post covers how the offline timer works, what each castle level pays, and whether climbing to the top is worth the gems. All numbers come from the game's economy notes.</p>
+
+<h2>How the offline timer works</h2>
+<p>Income builds up per whole minute since your last claim, up to a cap of 8 hours. After 8 hours the castle stops adding, so there is no reason to check in more often than that, and no penalty for sleeping through a night. Gold from a claim goes into the start of your next run and into your banked gold, and gems go into your gem wallet.</p>
+<p>The game has no account, so the timer runs on your phone's clock. I made it hard to abuse. If you set the clock back, the castle pays zero and does not move the timer, so winding the clock back and forward again cannot pay twice. Restoring an older backup or transfer code keeps the later timer and the higher level, so it cannot hand out income a second time either.</p>
+
+<h2>What each level pays</h2>
+<p>The base rate is 2 gold per minute. The first ten levels follow the original curve. At level 10, you get 12 gold per minute, which is 5,760 gold per full 8 hours, plus 40 gems. Climbing to level 10 costs 360 gems in total. From level 10 on, gold per minute grows by one every two levels and gems per 8 hours grow by one per level, so level 20 pays 17 gold per minute and 50 gems, and level 30, the maximum, pays 22 gold per minute, 10,560 gold and 60 gems per full claim.</p>
+<ul>
+<li>Level 10: 12 gold per minute, 40 gems per 8 hours.</li>
+<li>Level 20: 17 gold per minute, 50 gems per 8 hours.</li>
+<li>Level 30: 22 gold per minute, 60 gems per 8 hours.</li>
+</ul>
+<p>Every fifth level is a milestone with its own colour and icon on the castle screen.</p>
+
+<h2>Is the top level worth the gems?</h2>
+<p>Honestly, it is a long-term sink and I designed it that way. The cost to leave level L is 40 times L, plus 4 times (L minus 10) squared once you are past level 10. Going from level 10 to 30 costs 25,480 gems. At the top level, three claims a day gives 180 gems, so that climb is about 140 days of top level income. One more level never pays itself back inside 100 days of full claims.</p>
+<p>That is why I recommend the first ten levels as a priority and the rest as something you do when you have nothing better to spend gems on. The early levels pay back fast: level 10 costs 360 gems and returns 120 gems a day if you claim three times.</p>
+
+<h2>The free gem ceiling</h2>
+<p>A top level castle with three claims a day gives 180 gems, or 360 if every claim is doubled with an optional ad. That is below the 190 gems that the smallest 0.99 gem pack gives. I fixed that on purpose, and a test in the project checks it, so free play never outruns the store prices. In practice the castle is a steady trickle, not a replacement for gems from winning levels, the daily challenge or the season track. See the <a href="progress-faster-tower-defense-kingdom.html">progress guide</a> for how those fit together.</p>
+
+<h2>Rewarded ads and the castle</h2>
+<p>There are two optional ad buttons that touch the castle. One doubles a claim, once per wait. The other, the castle boost, adds 60 minutes of income, gold only, up to 3 times a day. The boost does not change the gem rules of the castle. Both are opt-in, and if you own Remove Ads you get the same reward without watching anything.</p>
+
+<h2>A simple routine</h2>
+<ul>
+<li>Claim when you open the game, and again before you go to sleep, so you do not waste the 8 hour cap.</li>
+<li>Spend early gems on the castle until level 10, then compare with the skill tree before going further.</li>
+<li>Use the gold on a level, or leave it in the bank, the <a href="banked-gold-explained.html">banked gold post</a> explains what a level takes in.</li>
+</ul>
+<p>The castle will not win a hard map for you, but it keeps the next session from starting at zero.</p>

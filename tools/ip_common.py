@@ -41,3 +41,10 @@ def is_live(pack):
 
 def incoming():
     return [p for p in NEW_WAVES if not is_live(p)]
+
+
+def live_pack_ids(site_dir):
+    """The packs that count as live for blog extras: every pack page except the wave 5 packs (55 of 69)."""
+    import glob, os
+    ids = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob(os.path.join(site_dir, "*-icon-pack.html")))
+    return [p for p in ids if p not in WAVE5]
