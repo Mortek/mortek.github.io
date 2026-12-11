@@ -1,0 +1,17 @@
+{
+  "slug": "woolly-knitted-icon-pack-story",
+  "pack": "woolly",
+  "title": "A Supply List for Woolly: What Goes Into a Knitted Icon",
+  "crumb": "Woolly story",
+  "subtitle": "Yarn, stitches, rope borders and felt tiles, item by item.",
+  "description": "A supply list for the Woolly icon pack: 11 yarn colours, chunky stitches, rope borders, three felt tile finishes and 3,219 knitted wool icons.",
+  "badge": "Making of",
+  "card": "What is in a Woolly icon? A supply list of yarn, stitches, a rope border and felt tiles, with a note on where wool gets too bulky.",
+  "date": "2026-11-16",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "What tile styles does Woolly have?", "a": "The felt tile comes in three finishes: plain felt, a blanket stitch edge and a knitted edge. No two icons share the same mix of symbol, yarn and tile."},
+    {"q": "How many yarn colours does Woolly have?", "a": "There are 11 yarn colours, from ocean, berry and sunny to coral, mint and charcoal. Apps get the yarn tone nearest to their own colour."},
+    {"q": "Can small knitted icons look blurry?", "a": "Knitted texture is more detailed than a flat set, so on very small icons the stitch pattern can blur. Bold simple symbol shapes help keep it readable."}
+  ]
+}

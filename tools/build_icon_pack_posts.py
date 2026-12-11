@@ -31,7 +31,7 @@ os.chdir(SITE)
 D = "https://mortek.github.io"
 PRICE = "1.99"
 DATE = "2026-11-25"
-# False: the 14 newer posts say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
+# False: the 14 newer posts say only what is live on Google Play production (3,200+ icons, 12 matching wallpapers).
 # Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers, 16 languages), rerun.
 UPDATE_LIVE = False
 BASE = "blog/balloon-foil-icon-pack-story.html"  # head and footer template
@@ -63,7 +63,7 @@ def has_live(pack):
     for line in rd(os.path.join(REPO, "docs", "handoff", "packs_update_report.md")).splitlines():
         cells = [c.strip() for c in line.split("|")]
         if len(cells) > 3 and cells[1] == pack:
-            return "+live" in cells[2]
+            return "live" in cells[2]
     raise KeyError(pack)
 
 
@@ -157,7 +157,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>2,900+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
 <li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
 <li>Dark and light mode, search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
@@ -221,7 +221,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>2,900+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
 <li>A fallback tile for apps that have no icon of their own yet, {esc(p["tile"])}, on launchers that let an icon pack supply one, so the grid has no gaps.</li>
 <li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
 <li>Dark and light mode, with a toggle in the app or following your phone, and search across the whole set.</li>
@@ -249,13 +249,13 @@ def build_post(pack, p, posts, name, play):
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. If an icon you need is missing, send us a request from the app and we will see what we can do.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
     if wave and not live_now:
-        cta_text = f"2,900+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription."
+        cta_text = f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription."
         cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
     else:
-        cta_text = (("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "2,900+ icons and 12 wallpapers. Live on Google Play.")
-                    if p.get("modern") else "2,900+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
+        cta_text = (("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,200+ icons and 12 wallpapers. Live on Google Play.")
+                    if p.get("modern") else "3,200+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
         if wave:
-            cta_text = f"2,900+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
+            cta_text = f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
         cta_button = f'<a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>'
     wc = len(re.sub(r"<[^>]+>", " ", body).split())
     rt = max(3, round(wc / 220))
@@ -346,10 +346,12 @@ def item(slug, t, desc, date=DATE):
 '''
 
 
-def refresh_old_figures():
+def refresh_old_figures(skip_slugs=()):
     """Older posts: replace the two inline screenshots (1.webp, 2.webp) by the new before/after and preview shots."""
     n = 0
     for f in glob.glob("blog/*icon-pack-story.html"):
+        if os.path.basename(f)[:-5] in skip_slugs:
+            continue
         t = rd(f)
         m = re.search(r'\.\./apps/icon-packs/([a-z]+)/1\.webp', t)
         if not m:
@@ -375,18 +377,25 @@ def main():
     for p in posts.values():
         if p.get("modern") and UPDATE_LIVE:
             p["description"] = p["description_update"]
+    # Packs with a rewritten story in posts-src/icon-pack-stories are built (page, card, feed item, sitemap) by
+    # tools/build_pack_extra_posts.py at the same URL. They are skipped here, and the card and feed item that builder
+    # wrote are left alone (run it after this script).
+    skip_slugs = {json.load(open(jf, encoding="utf-8"))["slug"] for jf in glob.glob("posts-src/icon-pack-stories/*/*.json")}
+    all_posts = posts
+    posts = {k: v for k, v in all_posts.items() if v["slug"] not in skip_slugs}
     for pack, p in posts.items():
         name, play = pack_info(pack)
-        build_post(pack, p, posts, name, play)
-    nold = refresh_old_figures()
+        build_post(pack, p, all_posts, name, play)
+    nold = refresh_old_figures(skip_slugs)
 
     # cards, feed items, sitemap for every icon pack post
     new_slugs = {p["slug"] for p in posts.values()}
     b = rd("blog.html")
     f = rd("feed.xml")
+    keep = lambda text: any(f"blog/{s}.html" in text for s in skip_slugs)
     old_cards = re.findall(r'    <a href="blog/[^"]*icon-pack-story\.html".*?</a>\n', b, flags=re.S)
-    old_cards = [c for c in old_cards if not any(f"blog/{s}.html" in c for s in new_slugs)]
-    b = re.sub(r'    <a href="blog/[^"]*icon-pack-story\.html".*?</a>\n', "", b, flags=re.S)
+    old_cards = [c for c in old_cards if not any(f"blog/{s}.html" in c for s in new_slugs) and not keep(c)]
+    b = re.sub(r'    <a href="blog/[^"]*icon-pack-story\.html".*?</a>\n', lambda m: m.group(0) if keep(m.group(0)) else "", b, flags=re.S)
     b = re.sub(r"    <!-- ICON-PACK-POSTS -->\n.*?    <!-- /ICON-PACK-POSTS -->\n", "", b, flags=re.S)
     # newest dates first; posts of the 2026-12-02 and 2026-11-25 groups keep their old relative order (by slug)
     order = sorted(posts.values(), key=lambda x: (-int(x.get("date", DATE).replace("-", "")), x["slug"]))
@@ -395,8 +404,8 @@ def main():
     wr("blog.html", b)
 
     old_items = re.findall(r"  <item>\n(?:(?!</item>).)*?icon-pack-story\.html.*?</item>\n\n", f, flags=re.S)
-    old_items = [i for i in old_items if not any(f"blog/{s}.html" in i for s in new_slugs)]
-    f = re.sub(r"  <item>\n(?:(?!</item>).)*?icon-pack-story\.html.*?</item>\n\n", "", f, flags=re.S)
+    old_items = [i for i in old_items if not any(f"blog/{s}.html" in i for s in new_slugs) and not keep(i)]
+    f = re.sub(r"  <item>\n(?:(?!</item>).)*?icon-pack-story\.html.*?</item>\n\n", lambda m: m.group(0) if keep(m.group(0)) else "", f, flags=re.S)
     f = re.sub(r"  <!-- ICON-PACK-POSTS -->\n.*?  <!-- /ICON-PACK-POSTS -->\n", "", f, flags=re.S)
     new_items = "".join(item(p["slug"], p["title"], p["description"], p.get("date", DATE)) for p in order)
     f = f.replace("  <!-- /GAME-POSTS -->\n", "  <!-- /GAME-POSTS -->\n  <!-- ICON-PACK-POSTS -->\n" + "".join(old_items) + new_items + "  <!-- /ICON-PACK-POSTS -->\n", 1)

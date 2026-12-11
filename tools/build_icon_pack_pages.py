@@ -40,7 +40,7 @@ SHOTS = [
     ("05_before_after", "before-after", "a before and after of the home screen"),
     ("04_drawer", "drawer", "the pack's icons in the app drawer"),
     ("03_folder", "folder", "the pack's icons in a launcher folder"),
-    ("08_wallpapers", "wallpapers", "the Wallpapers tab with 12 matching wallpapers"),
+    ("08_wallpapers", "wallpapers", "the Wallpapers tab with the classic wallpapers"),
     ("01_home", "home", "the home tab, the app dashboard"),
     ("06_apply", "apply", "the Apply tab for one-tap setup in your launcher"),
     ("07_request", "request", "the Request tab for icons that are still missing"),
@@ -53,7 +53,7 @@ MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "
           "hologram", "mochi", "ocean", "pixel", "pups", "robots"]
 # False: the 14 pages say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
 # Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers per the update report), rerun.
-UPDATE_LIVE = False
+UPDATE_LIVE = True
 ICONS_TXT = "3,200+"
 
 
@@ -122,14 +122,25 @@ def build_images(pack, force):
     return shots, wps
 
 
+def icons_txt(pack):
+    """Icon count wording from tools/pack_facts.json: 3,200+ everywhere, 3,100+ for kawaii (3,184 icons)."""
+    return "3,100+" if pack == "kawaii" else ICONS_TXT
+
+
+def updated(pack):
+    """True when the page uses the current numbers (3,200+ icons, classic, premium and live wallpapers): MODERN and all older live packs."""
+    return UPDATE_LIVE and (pack in MODERN or pack not in ip_common.NEW_WAVES)
+
+
 def read_listing(pack):
-    for folder in ("listing_seo", "listing_seo2", "listing"):
+    for folder in ("listing_seo3", "listing_seo", "listing_seo2", "listing"):
         d = os.path.join(REPO, "packs", pack, "store", folder, "en")
         if os.path.exists(os.path.join(d, "full.txt")):
             break
     short, full = rd(os.path.join(d, "short.txt")).strip(), rd(os.path.join(d, "full.txt")).strip()
-    if pack in MODERN and UPDATE_LIVE:
-        short, full = [x.replace("2,900+", ICONS_TXT).replace("2,900", "3,200") for x in (short, full)]
+    if UPDATE_LIVE:  # every pack has 3,200+ icons (pack_facts.json), also the wave 4 and 5 packs
+        n = icons_txt(pack)
+        short, full = [x.replace("2,900+", n).replace("2,900", n.rstrip("+")) for x in (short, full)]
     return short, full
 
 
@@ -212,8 +223,8 @@ def wallpaper_kinds(pack):
     for line in rd(os.path.join(REPO, "docs", "handoff", "packs_update_report.md")).splitlines():
         cells = [c.strip() for c in line.split("|")]
         if len(cells) > 3 and cells[1] == pack:
-            return "+live" in cells[2]
-    return False
+            return "live" in cells[2]
+    return True  # pack_facts.json: every older live pack has 3 live wallpapers
 
 
 def modern_wall_note(pack):
@@ -225,7 +236,7 @@ def modern_wall_note(pack):
 
 
 def block(pack, title, shots, wps, full, short):
-    modern = pack in MODERN and UPDATE_LIVE
+    modern = updated(pack)
     alts = {slot: alt for _, slot, alt in SHOTS}
     gal = "\n".join(
         "      " + img_tag(pack, s, f"{title}, {alts[s]}", lazy=(i > 1))
@@ -245,7 +256,7 @@ def block(pack, title, shots, wps, full, short):
   </section>
 """ if wps else ""
     feats = [
-        ("&#127912;", f"{ICONS_TXT if modern else '2,900+'} icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
+        ("&#127912;", f"{icons_txt(pack)} icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
         ("&#127748;", "Matching wallpapers" if modern else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),

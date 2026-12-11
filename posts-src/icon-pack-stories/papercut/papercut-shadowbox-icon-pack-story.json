@@ -1,0 +1,17 @@
+{
+  "slug": "papercut-shadowbox-icon-pack-story",
+  "pack": "papercut",
+  "title": "Building a Shadowbox Icon: Papercut, Sheet by Sheet",
+  "crumb": "Papercut story",
+  "subtitle": "A bottom-to-top tour of the paper layers inside every Papercut icon.",
+  "description": "How a Papercut icon is stacked: coloured card, torn hills, cut craft paper, soft shadows and a cream frame, across 3,219 layered paper icons.",
+  "badge": "Making of",
+  "card": "Every Papercut icon is a tiny shadowbox. Follow the stack from the coloured card at the bottom to the cream frame on top.",
+  "date": "2026-11-16",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "Why do Papercut icons have a cream frame?", "a": "The cream paper frame gives every tile a clear edge on light or dark wallpapers and makes thousands of different symbols look like one matching set."},
+    {"q": "How many colours and tile styles does Papercut have?", "a": "There are 11 paper colours and three tile styles: classic, torn and waves. Apps get the colour nearest to their own."},
+    {"q": "Does Papercut cover every app on my phone?", "a": "No. Apps without artwork sit on a plain cream framed tile when your launcher allows it, and you can request missing apps from inside the app."}
+  ]
+}

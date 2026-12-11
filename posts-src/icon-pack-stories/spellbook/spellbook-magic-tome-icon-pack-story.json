@@ -1,0 +1,17 @@
+{
+  "slug": "spellbook-magic-tome-icon-pack-story",
+  "pack": "spellbook",
+  "title": "Binding a Phone: How Spellbook Icons Become Grimoire Pages",
+  "crumb": "Spellbook story",
+  "subtitle": "From parchment and gold foil to stitching, covers and a wax seal.",
+  "description": "How a Spellbook icon is bound step by step: parchment, gold foil, stitching, leather, cloth or dragon scale covers and a wax seal, across 3,219 icons.",
+  "badge": "Making of",
+  "card": "Every Spellbook icon is a grimoire page that gets bound: parchment, gold foil, stitching, a cover material and a wax seal.",
+  "date": "2026-11-25",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "What cover materials does Spellbook use?", "a": "The cover comes in leather, woven cloth or dragon scale. Every icon is bound in one of them, in one of 11 cover colours."},
+    {"q": "Why do Spellbook icons have a small coloured dot in the corner?", "a": "That is the wax seal pressed into the lower corner of the cover. Its colour is picked to stand out against the cover shade."},
+    {"q": "Can the gold foil be read at a small size?", "a": "The foil has a dark ink edge so symbols stay crisp at launcher size, but the ornament is busier than a flat set and a dark wallpaper helps."}
+  ]
+}

@@ -48,7 +48,8 @@ for f in sorted(glob.glob("blog/*.html")):
 
 # sources: slug uniqueness and consistency
 src_slugs = defaultdict(list)
-for jf in sorted(glob.glob("posts-src/*/*.json")) + sorted(glob.glob("posts-src/icon-packs-extra/*/*.json")):
+for jf in (sorted(glob.glob("posts-src/*/*.json")) + sorted(glob.glob("posts-src/icon-packs-extra/*/*.json"))
+           + sorted(glob.glob("posts-src/icon-pack-stories/*/*.json"))):
     if not os.path.exists(jf[:-5] + ".html"):
         continue
     j = json.load(open(jf, encoding="utf-8"))

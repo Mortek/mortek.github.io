@@ -1,0 +1,17 @@
+{
+  "slug": "tiny-robots-icon-pack-story",
+  "pack": "robots",
+  "title": "Three Stops Through Tiny Robots, Screenshot by Screenshot",
+  "crumb": "Tiny Robots story",
+  "subtitle": "A guided look at the preview, the home screen and the wallpaper shelf.",
+  "description": "A guided tour of the Tiny Robots icon pack through three screenshots: chest panel symbols, blueprint tiles, 11 metal colours and matching wallpapers.",
+  "badge": "Making of",
+  "card": "A tour of Tiny Robots in three screenshots: the preview list, a full home screen and the matching blueprint wallpapers.",
+  "date": "2026-12-02",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "How is a Tiny Robots icon built?", "a": "The app symbol is the robot's chest panel. Above it sits a brushed metal head with a dark screen face and an antenna, with bolts, jointed arms and boxy feet around it."},
+    {"q": "What are the blueprint tile styles in Tiny Robots?", "a": "The pale tile behind each robot comes as a fine grid, a field of dots or rows of plus signs. They are the three grid, dots and bolts styles."},
+    {"q": "Does Tiny Robots use movie robots or brand logos?", "a": "No. Every robot is built from simple shapes for this pack, and no film characters or company logos are used."}
+  ]
+}

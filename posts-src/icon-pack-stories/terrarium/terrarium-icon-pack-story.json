@@ -1,0 +1,17 @@
+{
+  "slug": "terrarium-icon-pack-story",
+  "pack": "terrarium",
+  "title": "Field Notes From Growing the Terrarium Icon Pack, Jar by Jar",
+  "crumb": "Terrarium story",
+  "subtitle": "A diary of pebbles, moss, glass and the three plantings behind every icon.",
+  "description": "Field notes on the Terrarium icon pack: glazed pebbles, moss, glass jars, three plantings, 11 glaze colours and what happens to apps without a jar.",
+  "badge": "Making of",
+  "card": "A diary of the Terrarium icon pack: the glazed pebble, the glass, the ferns, mushrooms and succulents, and the glazes.",
+  "date": "2026-12-07",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "What grows inside a Terrarium icon?", "a": "Three plantings rotate behind the glyph: feathery ferns, speckled mushrooms or plump succulents in dark soil, with moss, blossoms and droplets on the pebble."},
+    {"q": "How many glaze colours does Terrarium have?", "a": "There are 11 glazes, from dew, orchid and honey to heather, sage and peat. Peat is a deep brown used for dark apps."},
+    {"q": "Can small Terrarium icons look blurry?", "a": "The moss and droplets are fine detail, so at very small sizes they can blur into a green wash. A large grid on a quiet wallpaper keeps them readable."}
+  ]
+}

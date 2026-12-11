@@ -1,0 +1,17 @@
+{
+  "slug": "voxel-world-block-icon-pack-story",
+  "pack": "voxel",
+  "title": "Your Hotbar of Blocks: What Voxel World Icons Are Built From",
+  "crumb": "Voxel World story",
+  "subtitle": "Grass, stone, lava and gold: an inventory of the materials behind each cubic icon.",
+  "description": "An inventory of the blocks inside the Voxel World icon pack: textured cubes, 11 palettes, sky, cave and dusk scenes, and what blocks cannot draw.",
+  "badge": "Making of",
+  "card": "Open the hotbar of Voxel World and see which blocks build each icon, from grass and stone to lava and gold.",
+  "date": "2026-11-25",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "What are Voxel World icons made of?", "a": "Each symbol is assembled from cubes with a tiny pixel texture such as grass, stone, oak, sand, brick, ice, lava, water, crystal, snow or gold, with a lit top edge and darker underside."},
+    {"q": "What scenes sit behind the Voxel World icons?", "a": "A bright sky with square clouds and sun, a dark cave of stone blocks with ore specks, or a dusk with stars and a moon. They alternate from app to app."},
+    {"q": "Are there game characters in Voxel World?", "a": "No. All cubes and symbols are original and generic, with no company logos and no game characters."}
+  ]
+}

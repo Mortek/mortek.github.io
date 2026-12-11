@@ -1,0 +1,17 @@
+{
+  "slug": "origami-folded-paper-icon-pack-story",
+  "pack": "origami",
+  "title": "One Rule Behind Origami: Only Folds a Hand Could Make",
+  "crumb": "Origami story",
+  "subtitle": "How a single design rule shaped 3,219 folded paper icons.",
+  "description": "The making of the Origami icon pack: one rule, only folds a person could make, and how it shaped facets, layers, fold lines and 11 paper colours.",
+  "badge": "Making of",
+  "card": "One rule shaped the whole Origami icon pack: every fold must be one a hand could make. Here is how it plays out in facets, layers and paper colours.",
+  "date": "2026-11-25",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "What makes Origami icons look like folded paper?", "a": "Each symbol is creased into flat facets lit from one side, built from separate shallow sheets with soft shadows between them, and set on a square with its own fold lines."},
+    {"q": "How many paper colours does the Origami icon pack have?", "a": "There are 11 paper colours, from indigo, sakura and matcha to persimmon, saffron and ink, and each app gets the one nearest to its usual colour."},
+    {"q": "What happens to apps that have no Origami icon?", "a": "They get a plain folded paper square if your launcher lets an icon pack supply a blank tile. You can also ask for the missing app from the Request tab."}
+  ]
+}

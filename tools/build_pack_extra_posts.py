@@ -32,17 +32,21 @@ shell = tpl[tpl.index("</head>"):tpl.index('<main id="main-content"')]
 
 story = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
 LIVE = ip_common.live_pack_ids(ROOT)  # the 55 live packs
+ALL_PACKS = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob("*-icon-pack.html"))  # 69, wave 5 included
+STORY_SRC = {}  # pack -> json of the rewritten story (posts-src/icon-pack-stories/<pack>/<slug>.json), filled below
 
 
-def pack_info(pack):
+def pack_info(pack, coming=False):
     page = rd(f"{pack}-icon-pack.html")
     name = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
     blurb = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
-    return name, blurb, ip_common.PLAY_URL + pack
+    return name, blurb, (f"{D}/{pack}-icon-pack.html" if coming else ip_common.PLAY_URL + pack)
 
 
 def story_post(pack):
     """(slug, title) of the pack story post"""
+    if pack in STORY_SRC:
+        return STORY_SRC[pack]["slug"], STORY_SRC[pack]["title"]
     if pack in story:
         return story[pack]["slug"], story[pack]["title"]
     for f in glob.glob("blog/*icon-pack-story.html"):
@@ -53,17 +57,27 @@ def story_post(pack):
 
 
 posts = []
-for jf in sorted(glob.glob("posts-src/icon-packs-extra/*/*.json")):
-    hf = jf[:-5] + ".html"
-    p = json.load(open(jf, encoding="utf-8"))
-    miss = [k for k in REQUIRED if k not in p]
-    assert not miss, f"{jf}: missing keys {miss}"
-    assert os.path.exists(hf), f"{jf}: no body file {hf}"
-    assert p["pack"] == jf.split("/")[2], f"{jf}: pack key does not match the folder"
-    assert p["pack"] in LIVE, f"{jf}: {p['pack']} is not a live pack"
-    assert p["slug"] == os.path.basename(jf)[:-5], f"{jf}: slug differs from the file name"
-    p["body"] = rd(hf)
-    posts.append(p)
+# kind "extra": posts-src/icon-packs-extra (live packs only). kind "story": posts-src/icon-pack-stories, the rewritten pack
+# story at its old URL (any of the 69 packs; one per pack; a pack that is not live on the site gets the Coming soon badge).
+for kind, pattern in (("extra", "posts-src/icon-packs-extra/*/*.json"), ("story", "posts-src/icon-pack-stories/*/*.json")):
+    for jf in sorted(glob.glob(pattern)):
+        hf = jf[:-5] + ".html"
+        p = json.load(open(jf, encoding="utf-8"))
+        miss = [k for k in REQUIRED if k not in p]
+        assert not miss, f"{jf}: missing keys {miss}"
+        assert os.path.exists(hf), f"{jf}: no body file {hf}"
+        assert p["pack"] == jf.split("/")[2], f"{jf}: pack key does not match the folder"
+        if kind == "extra":
+            assert p["pack"] in LIVE, f"{jf}: {p['pack']} is not a live pack"
+        else:
+            assert p["pack"] in ALL_PACKS, f"{jf}: {p['pack']} is not a pack"
+            assert p["slug"].endswith("icon-pack-story"), f"{jf}: a story keeps its old slug (ends in icon-pack-story)"
+            assert p["pack"] not in STORY_SRC, f"{jf}: second story source for {p['pack']}"
+            STORY_SRC[p["pack"]] = p
+        assert p["slug"] == os.path.basename(jf)[:-5], f"{jf}: slug differs from the file name"
+        p["kind"] = kind
+        p["body"] = rd(hf)
+        posts.append(p)
 posts.sort(key=lambda p: (p["date"], p["slug"]))
 slugs = [p["slug"] for p in posts]
 assert len(slugs) == len(set(slugs)), "duplicate slug"
@@ -85,7 +99,9 @@ def words(b):
 
 for p in posts:
     pack, slug = p["pack"], p["slug"]
-    name, blurb, play = pack_info(pack)
+    coming = p["kind"] == "story" and not ip_common.is_live(pack)  # pack not on Google Play per the site flags: badge, no store link
+    name, blurb, play = pack_info(pack, coming)
+    modified = p.get("modified", p["date"])
     url = f"{D}/blog/{slug}.html"
     body = fix_body(p["body"])
     wc = words(body)
@@ -105,9 +121,11 @@ for p in posts:
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
           "author": {"@type": "Person", "name": "Maurice Moret"},
           "publisher": {"@type": "Organization", "name": "Mortek", "logo": {"@type": "ImageObject", "url": f"{D}/icon-512.png"}},
-          "datePublished": p["date"], "dateModified": p["date"], "url": url, "image": og,
+          "datePublished": p["date"], "dateModified": modified, "url": url, "image": og,
           "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "wordCount": wc,
           "about": {"@type": "MobileApplication", "name": name, "url": play}}
+    if coming:
+        ld["about"]["offers"] = {"@type": "Offer", "availability": "https://schema.org/PreOrder"}
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": D + "/"},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": D + "/blog.html"},
@@ -122,10 +140,18 @@ for p in posts:
     st = story_post(pack)
     if st:
         rel.append((st[0], "Making of", st[1]))
+    rel = [r for r in rel if r[0] != slug]  # a story never links to itself
     others = [q for q in posts if q["pack"] != pack]
     if others and len(rel) < 3:
         q = others[sum(map(ord, slug)) % len(others)]
         rel.append((q["slug"], q["badge"], q["title"]))
+    if p["kind"] == "story":  # stories fill all three slots with posts of other packs (deterministic, no repeats)
+        i = sum(map(ord, slug))
+        while others and len(rel) < 3 and i < sum(map(ord, slug)) + len(others) + 3:
+            i += 1
+            q = others[i % len(others)]
+            if q["slug"] not in [r[0] for r in rel]:
+                rel.append((q["slug"], q["badge"], q["title"]))
     relhtml = "".join(f'<a href="{s}.html" class="related-card"><span class="related-badge">{esc(b)}</span><h4>{esc(t)}</h4></a>\n      ' for s, b, t in rel[:3])
     faqhtml = ""
     if faq:
@@ -148,7 +174,7 @@ for p in posts:
     <div class="blog-cta-text">
       <h3>{esc(name)}</h3>
       <p>{esc(blurb)}</p>
-      <a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>
+      {'<span class="coming-soon-badge">Coming soon on Google Play</span>' if coming else f'<a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>'}
     </div>
   </div>
   <p style="text-align:center;margin-top:20px"><a href="../{pack}-icon-pack.html" style="color:var(--accent);font-size:0.9em">About {esc(name)} &rarr;</a></p>
@@ -192,4 +218,15 @@ def put(path, indent, body, after):
 
 put("blog.html", "    ", cards, "    <!-- /ICON-PACK-POSTS -->")
 put("feed.xml", "  ", items, "  <!-- /ICON-PACK-POSTS -->")
-print(len(posts), "extra pack posts built")
+
+# sitemap: stories keep their old URL, so the entry normally exists; add it when missing (generate-sitemap.sh rewrites the file anyway)
+sm = rd("sitemap.xml")
+add = ""
+for p in posts:
+    loc = f"{D}/blog/{p['slug']}.html"
+    if p["kind"] == "story" and loc not in sm:
+        add += f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{p.get('modified', p['date'])}</lastmod>\n    <priority>0.6</priority>\n  </url>\n"
+if add:
+    open("sitemap.xml", "w", encoding="utf-8").write(sm.replace("</urlset>", add + "</urlset>"))
+nstory = len(STORY_SRC)
+print(len(posts) - nstory, "extra pack posts built,", nstory, "rewritten pack stories built")

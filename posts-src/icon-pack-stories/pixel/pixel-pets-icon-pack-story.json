@@ -1,0 +1,17 @@
+{
+  "slug": "pixel-pets-icon-pack-story",
+  "pack": "pixel",
+  "title": "A Day With Pixel Pets: From the Alarm Clock to Dark Mode",
+  "crumb": "Pixel Pets story",
+  "subtitle": "What a pixel art home screen does for you from seven in the morning to bedtime.",
+  "description": "A day with the Pixel Pets icon pack: 24 by 24 pixel pets, retro screen tiles, 11 arcade colours and how the design behaves from morning alarm to dark mode.",
+  "badge": "Making of",
+  "card": "Follow one day on a Pixel Pets home screen and see why a 24 by 24 grid, tiny pet faces and retro tiles work at every hour.",
+  "date": "2026-12-02",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "Why do Pixel Pets icons stay sharp on a small dock?", "a": "Every icon is built from whole pixels on a 24 by 24 grid with a one pixel outline, so there are no soft edges to blur when the icon is shown small."},
+    {"q": "Do Pixel Pets icons use famous game characters?", "a": "No. The pixel critters are invented for this pack and no game characters or company logos appear in it."},
+    {"q": "Which launchers work with Pixel Pets?", "a": "It is built for launchers that support icon packs, including Nova, Lawnchair, Smart, Apex, ADW and Action Launcher. Open the app and use the Apply tab."}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "planet-atlas-icon-pack-story",
+  "pack": "planetatlas",
+  "title": "Plate Versus Phone: What Planet Atlas Kept From Old Charts",
+  "crumb": "Planet Atlas story",
+  "subtitle": "A side by side of the printed astronomy page and the icon it inspired.",
+  "description": "Planet Atlas compared with the vintage astronomy plate it imitates: planet surfaces, chart tiles, colour and what was dropped to fit a launcher icon.",
+  "badge": "Making of",
+  "card": "What does a vintage astronomy plate have in common with a phone icon? A side by side look at what Planet Atlas kept and what it dropped.",
+  "date": "2026-12-07",
+  "modified": "2026-12-11",
+  "faq": [
+    {"q": "What are the Planet Atlas tile styles?", "a": "The navy tile behind each planet comes in three styles: chart with a graticule, orbit with dotted rings and tick marks, and constellation with joined stars."},
+    {"q": "How many planet colours are in Planet Atlas?", "a": "There are 11 planet surfaces, from ocean, dune and jungle to glacier, amber and ember. Apps get the world nearest to their own colour."},
+    {"q": "Are the planets in Planet Atlas copied from real artwork?", "a": "No. Every world is drawn from basic shapes for this pack, so there are no borrowed illustrations, brand logos or known characters."}
+  ]
+}
