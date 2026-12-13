@@ -121,7 +121,7 @@ def hub_icon_packs():
     section = f"""
   <section class="ip-incoming" id="incoming">
     <h2>Incoming icon packs</h2>
-    <p>{len(INCOMING)} more styles are on their way to Google Play. Each already has a page with its wallpapers and details, but they are not available yet, so there is no store link: check back here or follow the blog.</p>
+    <p>{len(INCOMING)} more styles are on their way to Google Play. Each already has a page with its details, but they are not available yet, so there is no store link: check back here or follow the blog.</p>
     <div class="ip-grid">
 {inc}    </div>
   </section>

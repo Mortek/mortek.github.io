@@ -127,6 +127,8 @@ def build_images(pack, force):
 
 def icons_txt(pack):
     """Icon count wording: 3,250+ everywhere, 3,200+ for kawaii (3,219 icons), owner decision 2026-12-11."""
+    if pack in ip_common.WAVE6:  # wave 6 store listings say 2,900+ (generic glyph set, no redrawn brand icons)
+        return "2,900+"
     return "3,200+" if pack == "kawaii" else ICONS_TXT
 
 
@@ -261,7 +263,7 @@ def block(pack, title, shots, wps, full, short):
 """ if wps else ""
     feats = [
         ("&#127912;", f"{icons_txt(pack)} icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
-        ("&#127748;", "Matching wallpapers" if modern else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
+        ("&#127748;", "Matching wallpapers" if modern or pack in ip_common.WAVE6 else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),
         ("&#128179;", f"One-time EUR {PRICE}", "Pay once on Google Play, no subscription and no in-app purchases to unlock icons"),
@@ -289,7 +291,7 @@ def block(pack, title, shots, wps, full, short):
   <section class="fade-in ip-about">
     <h2>About this icon pack</h2>
 {render_full(full)}
-    {BRAND_NOTE}
+    {"" if pack in ip_common.WAVE6 else BRAND_NOTE}
   </section>
 
   <section class="fade-in ip-note">
@@ -352,7 +354,7 @@ def set_robots(page, live):
 def add_to_sitemap(pack):
     p = os.path.join(SITE, "sitemap.xml")
     s, loc = rd(p), f"{DOMAIN}/{pack}-icon-pack.html"
-    date = WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE
+    date = ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else (WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE)
     if loc not in s:
         wr(p, s.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{date}</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>"))
 

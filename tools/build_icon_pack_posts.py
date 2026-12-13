@@ -37,8 +37,9 @@ UPDATE_LIVE = False
 BRAND_LI = ("<li>Redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, YouTube, WhatsApp and TikTok, "
             "in the style of the pack. They are our own drawings, not official logos, and we are not affiliated with these companies.</li>")
 BASE = "blog/balloon-foil-icon-pack-story.html"  # head and footer template
-OLD_TITLE = "Crimped Seams and Rainbow Film: Drawing Foil Balloons for Your Phone"
-OLD_DESC = "Why we made Balloon, an Android icon pack of puffy mirror foil balloon icons with ten foil shades and almost 3,000 icons."
+# title and description that BASE (the rewritten balloon story) carries in its head metas; keep in step with BASE
+OLD_TITLE = "Seven Small Details That Make a Foil Balloon Icon Look Inflated"
+OLD_DESC = "Seven details that make Balloon icons read as inflated foil: crimped seams, mirror highlights, a rainbow film, cushion tiles with prints and eleven foil shades."
 esc = html.escape
 
 SHOT_ALT = {
@@ -78,7 +79,7 @@ def pack_info(pack):
 
 
 def fig(pack, slot, name, caption):
-    if pack in ip_common.WAVE5 and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
+    if (pack in ip_common.WAVE5 or pack in ip_common.WAVE6) and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
         return ""  # wave 5 packs have no screenshots yet: no figure instead of a broken image
     b = f"../apps/icon-packs/{pack}/shots/{slot}"
     alt = f"{name}, {SHOT_ALT[slot]}"
@@ -135,6 +136,7 @@ def build_post(pack, p, posts, name, play):
     short = name.split(":")[0]
     live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
     wave = bool(p.get("wave"))
+    w6 = pack in ip_common.WAVE6
     live_now = is_live(pack)
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
@@ -146,7 +148,46 @@ def build_post(pack, p, posts, name, play):
 <p>{esc(name)} is not on Google Play yet, so there is no store link to give you today. When it arrives, any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so a launcher from the list above comes first there.</p>
 
 <p>You can already see {"the screenshots and the wallpapers" if os.path.exists(f"apps/icon-packs/{pack}/shots/before-after-540.webp") else "the wallpapers"} on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
-    if p.get("modern") and not UPDATE_LIVE or wave:
+    if w6:
+        # wave 6: generic glyphs only (no brand note), no claim about the number of wallpapers, a short status paragraph and a
+        # pack specific extra section, which keeps the posts apart for the uniqueness gate (check_unique_posts.py)
+        if live_now:
+            w6_status = f"""<h2>Live on Google Play</h2>
+<p>{esc(name)} is live on Google Play now: <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Open the app, go to the Apply tab and pick your launcher. More on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>.</p>"""
+        else:
+            w6_status = f"""<h2>Coming soon on Google Play</h2>
+<p>{esc(short)} is not on Google Play yet, so there is no store link today. The <a href="../{pack}-icon-pack.html">{esc(name)} page</a> has the details, and it needs a launcher with icon pack support once it arrives.</p>"""
+        body = f"""<p>{esc(p["intro"])}</p>
+
+<h2>{esc(p["style_h"])}</h2>
+<p>{esc(p["style_p"])}</p>
+
+{fig(pack, "before-after", name, f"Before and after: a home screen with {short} applied.")}
+
+<h2>{esc(p["make_h"])}</h2>
+<p>{esc(p["make_p"])}</p>
+
+<h2>{esc(p["extra_h"])}</h2>
+<p>{esc(p["extra_p"])}</p>
+
+<h2>What is inside</h2>
+<ul>
+<li>2,900+ generic icons in one style, in {esc(p["colours"])}.</li>
+<li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet.</li>
+<li>Search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
+<li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE}.</li>
+</ul>
+
+{fig(pack, "preview", name, "The preview tab shows the icons before you apply them.")}
+
+<h2>{esc(p["wall_h"])}</h2>
+<p>{esc(p["wall_p"])}</p>
+
+{fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
+
+{w6_status}
+<p><strong>More icon packs:</strong> {more}.</p>"""
+    elif p.get("modern") and not UPDATE_LIVE or wave:
         body = f"""<p>{esc(p["intro"])}</p>
 
 <h2>{esc(p["style_h"])}</h2>
@@ -159,10 +200,10 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,250+ icons in one style, in {esc(p["colours"])}.</li>
-{BRAND_LI}
+<li>{"2,900+" if w6 else "3,250+"} icons in one style, in {esc(p["colours"])}.</li>
+{"<li>Generic glyphs only: every drawing is ours, with no company logos and no redrawn brand icons.</li>" if w6 else BRAND_LI}
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
-<li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
+<li>{"Matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab." if w6 else "12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab."}</li>
 <li>Dark and light mode, search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
 <li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE} on Google Play.</li>
 </ul>
@@ -254,7 +295,8 @@ def build_post(pack, p, posts, name, play):
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. If an icon you need is missing, send us a request from the app and we will see what we can do.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
     if wave and not live_now:
-        cta_text = f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription."
+        cta_text = (f"2,900+ icons and matching wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription." if w6
+                    else f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription.")
         cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
     else:
         cta_text = (("3,250+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,250+ icons and 12 wallpapers. Live on Google Play.")

@@ -26,7 +26,13 @@ WAVE5 = ["liquidglass", "opalpearl", "neumorphic", "vaporwave", "memphis80s", "i
          "chibiknights", "chibiastronauts", "chibiidolband", "skyisland", "fruitfaces", "kitchenfriends", "cactuspals"]
 WAVE5_DATE = "2026-12-07"
 
-NEW_WAVES = WAVE4 + WAVE5
+# Wave 6 (December 2026): Premium Icon Studio styles, generic glyphs only (no redrawn brand icons, so no brand note on
+# pages and posts), 2,900+ icons per the store listing, no screenshots, icon, feature graphic or wallpapers yet.
+WAVE6 = ["decofan", "tangram", "datum", "heatsignature", "sealwax", "rakedsand", "radiograph", "atomiclounge",
+         "ivoryinstrument", "riverstone", "hazardgrade", "obsidianember", "overspray", "singlestroke"]
+WAVE6_DATE = "2026-12-13"
+
+NEW_WAVES = WAVE4 + WAVE5 + WAVE6
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
 LIVE_PACKS = set()
@@ -47,4 +53,4 @@ def live_pack_ids(site_dir):
     """The packs that count as live for blog extras: every pack page except the wave 5 packs (55 of 69)."""
     import glob, os
     ids = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob(os.path.join(site_dir, "*-icon-pack.html")))
-    return [p for p in ids if p not in WAVE5]
+    return [p for p in ids if p not in WAVE5 and p not in WAVE6]
