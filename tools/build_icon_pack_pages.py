@@ -45,6 +45,17 @@ SHOTS = [
     ("06_apply", "apply", "the Apply tab for one-tap setup in your launcher"),
     ("07_request", "request", "the Request tab for icons that are still missing"),
 ]
+# Wave 6 screenshots v2 (out/screenshots_v2/<pack>/<lang>/): same slot names as above so pages and posts keep working
+SHOTS_V2 = [
+    ("02_icon_wall", "preview", "a wall of the pack's icons"),
+    ("03_every_app", "before-after", "the pack's icons on a themed home screen"),
+    ("04_craft", "drawer", "a close look at how the pack's icons are drawn"),
+    ("05_colours", "folder", "the colour variants of the pack"),
+    ("08_wallpapers", "wallpapers", "the Wallpapers tab with the matching wallpapers"),
+    ("01_hero", "home", "the pack's icons around the app icon"),
+    ("06_search", "apply", "the search tab to find any icon in the set"),
+    ("07_request", "request", "the Request tab for icons that are still missing"),
+]
 WIDTHS = (360, 540)
 
 # Packs added in the December 2026 big update (3,219 icons, classic + premium + live wallpapers, 16 languages).
@@ -81,8 +92,10 @@ def build_images(pack, force):
     sd = os.path.join(REPO, "out", "screenshots", pack, "en")
     if pack in MODERN:
         sd = os.path.join(REPO, "out", "store12", pack, "screenshots", "en")
+    if pack in ip_common.WAVE6:  # wave 6 screenshots v2 live in out/screenshots_v2
+        sd = os.path.join(REPO, "out", "screenshots_v2", pack, "en")
     os.makedirs(os.path.join(out, "shots"), exist_ok=True)
-    for prefix, slot, _ in SHOTS:
+    for prefix, slot, _ in (SHOTS_V2 if pack in ip_common.WAVE6 else SHOTS):
         src = os.path.join(sd, prefix + ".png")
         if not os.path.exists(src):
             continue
