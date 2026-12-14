@@ -35,7 +35,7 @@ WAVE6_DATE = "2026-12-13"
 NEW_WAVES = WAVE4 + WAVE5 + WAVE6
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
-LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"chibiidolband", "fruitfaces", "vaporwave"})  # wave 4 and 11 of 14 wave 5 packs live (Play web 200, 2026-12-14); those 3 still in review
+LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"chibiidolband", "vaporwave"})  # wave 4 and 12 of 14 wave 5 packs live (Play web 200, 2026-12-14); those 2 not on the Play web yet
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
 
