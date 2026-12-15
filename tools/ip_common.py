@@ -23,16 +23,21 @@ WAVE4_DATE = "2026-12-07"
 # Wave 5 (December 2026): signed AABs exist, not created in Play Console, no screenshots yet (only feature graphic,
 # icon and wallpapers), so their pages have no gallery until out/screenshots/<p>/en exists.
 WAVE5 = ["liquidglass", "opalpearl", "neumorphic", "vaporwave", "memphis80s", "inkwash", "chibiwitches",
-         "chibiknights", "chibiastronauts", "chibiidolband", "skyisland", "fruitfaces", "kitchenfriends", "cactuspals"]
+         "chibiknights", "chibiastronauts", "chibiidolband", "skyisland", "fruitfaces", "kitchenfriends", "cactuspals",
+         "heatsignature", "wayfinder"]
 WAVE5_DATE = "2026-12-07"
 
 # Wave 6 (December 2026): Premium Icon Studio styles, generic glyphs only (no redrawn brand icons, so no brand note on
 # pages and posts), 2,900+ icons per the store listing, no screenshots, icon, feature graphic or wallpapers yet.
-WAVE6 = ["decofan", "tangram", "datum", "heatsignature", "sealwax", "rakedsand", "radiograph", "atomiclounge",
-         "ivoryinstrument", "riverstone", "hazardgrade", "obsidianember", "overspray", "singlestroke"]
+WAVE6 = ["decofan", "tangram", "datum", "sealwax", "rakedsand", "radiograph", "atomiclounge",
+         "ivoryinstrument", "riverstone", "hazardgrade", "obsidianember", "overspray", "singlestroke",
+         "slowmelt", "intaglio"]
 WAVE6_DATE = "2026-12-13"
 
 NEW_WAVES = WAVE4 + WAVE5 + WAVE6
+
+# Packs whose screenshots live in out/screenshots_v2 (wave 6 plus the two wave 6 concepts moved to wave 5).
+SHOTS_V2_PACKS = set(WAVE6) | {"heatsignature", "wayfinder"}
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
 LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"})  # wave 4 and 13 of 14 wave 5 packs live (Play web 200, 2026-12-14); vaporwave not on the Play web yet

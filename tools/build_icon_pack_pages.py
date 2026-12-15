@@ -92,10 +92,10 @@ def build_images(pack, force):
     sd = os.path.join(REPO, "out", "screenshots", pack, "en")
     if pack in MODERN:
         sd = os.path.join(REPO, "out", "store12", pack, "screenshots", "en")
-    if pack in ip_common.WAVE6:  # wave 6 screenshots v2 live in out/screenshots_v2
+    if pack in ip_common.SHOTS_V2_PACKS:  # wave 6 screenshots v2 live in out/screenshots_v2
         sd = os.path.join(REPO, "out", "screenshots_v2", pack, "en")
     os.makedirs(os.path.join(out, "shots"), exist_ok=True)
-    for prefix, slot, _ in (SHOTS_V2 if pack in ip_common.WAVE6 else SHOTS):
+    for prefix, slot, _ in (SHOTS_V2 if pack in ip_common.SHOTS_V2_PACKS else SHOTS):
         src = os.path.join(sd, prefix + ".png")
         if not os.path.exists(src):
             continue
