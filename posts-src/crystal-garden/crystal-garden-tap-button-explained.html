@@ -1,0 +1,34 @@
+<p>There is a round button on the merge screen of <a href="../crystal-garden.html">Crystal Garden: Idle Merge</a> that looks almost too simple to write about. You tap it, gold appears, and a number floats away. But I spent more time on it than on most things in the game, because a tap button in an idle game can easily turn into a chore. This post explains how it behaves now, and why I made it work that way.</p>
+
+<h2>What one tap pays</h2>
+<p>A tap pays a short slice of your current gold income, roughly a second and a half of it at full strength. That means the button grows with your garden. When your gems are small, a tap is a nice pinch of gold. When your gems are strong, the same tap is worth much more, because it is tied to what you already earn per second. It also includes any boost you are running, so a tap during a double income window pays double.</p>
+
+<h2>No cooldown, but diminishing returns</h2>
+<p>An older version of the button locked you out for a few minutes after a number of taps. While testing I found that this felt like being punished for using a button, so I removed the lockout. Today you can tap as fast as your thumb allows. The catch is gentle: every tap in a quick row pays a little less than the one before, down to a small floor. When you stop for a moment, the strength climbs back to full on its own, and from the floor it takes only a few seconds.</p>
+<p>The practical result is that a steady rhythm of about one tap per second pays the most per second. Hammering the button as fast as you can pays noticeably less per second, because the strength never has time to recover. So the best way to use it is not to speed up, it is to relax: tap, glance at the board, merge something, tap again.</p>
+
+<figure class="article-inline article-inline--portrait"><img src="img/crystal-garden/merge.webp" alt="Crystal Garden merge board with gems being dragged together into a bigger crystal" loading="lazy"><figcaption>The merge board, where the tap button sits next to your gems.</figcaption></figure>
+
+<h2>Reading the colors</h2>
+<p>You do not have to remember any of this, because the button tells you. The face of the button shows what the next tap will pay, and a ring around it works as a strength meter: a full ring means full value. Every tap spawns its own floating number, and the number takes a color that shows how strong that tap was:</p>
+<ul>
+<li>Gold means a full value tap.</li>
+<li>Orange means the strength has dropped a little.</li>
+<li>Red means you are tapping faster than the button can recover.</li>
+<li>Purple marks the weakest taps.</li>
+</ul>
+<p>If you see mostly gold, you are doing it right. If the numbers turn purple, take your thumb off for a breath. Nothing is lost, and the gold you did earn is still yours.</p>
+
+<h2>Time in the app is what counts</h2>
+<p>The button works only while the game is open. Nothing about it is saved between visits, and changing the clock on your phone does nothing to it. Offline gold is a different thing entirely, and the Welcome back screen handles that, as I describe in the <a href="crystal-garden-offline-gold-welcome-back.html">offline gold post</a>.</p>
+
+<h2>The Tap recovery upgrade</h2>
+<p>In the gem shop there is an upgrade called Tap recovery with three levels. Each level makes the button recover faster after a burst, and also makes a fresh tap pay a little more. It is an upgrade for people who like to tap often. If you tap once when you open the game and then spend the gold, you can safely leave it for later. The <a href="crystal-garden-gem-shop-what-to-buy-first.html">gem shop guide</a> compares it with the other upgrades, and the shop shows the exact numbers for each level, which I would trust over any blog post.</p>
+
+<h2>How I use it</h2>
+<ol>
+<li>When I open the game, I tap in a slow, steady rhythm for ten or fifteen seconds.</li>
+<li>I spend that gold on seeds straight away, then merge.</li>
+<li>If I am in a hurry for the next island, I come back to the button after a minute, when it is fully recovered.</li>
+</ol>
+<p>That is all it needs. The button is a small treat, not a task. If you would like to see how it feels, Crystal Garden is free on <a href="https://play.google.com/store/apps/details?id=com.mortek.crystalgarden" target="_blank" rel="noopener">Google Play</a>, and the colors will make sense after a few taps.</p>

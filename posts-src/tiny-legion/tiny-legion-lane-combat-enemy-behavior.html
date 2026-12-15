@@ -1,0 +1,43 @@
+<p>A battle in <a href="../tiny-legion.html">Tiny Legion</a> looks chaotic for the first few seconds, then you start to see rules. Hundreds of doodle units share one dirt road, and almost everything they do follows a handful of simple behaviours that I tuned over many playtests. Knowing those rules is the difference between guessing and planning, so here is what happens on the lane and why.</p>
+
+<h2>The shape of the lane</h2>
+<p>Your fort stands at the left. Your soldiers walk out of a door in front of it and march to the right. Enemies come in from the right and stop at the wall in front of the fort, where they start to hit it. The road is a wide band rather than a single line, so units stand on different rows, and a crowd spreads out instead of stacking in one column.</p>
+
+<h2>Where your soldiers go</h2>
+<p>Soldiers walk toward the nearest enemy they can hit. Melee soldiers keep walking until they touch it. Shooters stop once the target is inside a comfortable fraction of their range, so they do not run into trouble. There is also a limit to how far right your army will push: soldiers do not chase past roughly four fifths of the screen width. Melee will still go after an enemy that stands still and shoots from a distance, up to the gate.</p>
+<p>When no enemy is left, soldiers hold a loose formation. Melee soldiers rest around the middle of the screen, and shooters wait further back. That is why a fresh wave meets a wall of swords with archers behind them rather than a scattered line.</p>
+
+<h2>Why shooters hold back</h2>
+<p>Archers and Mages hold a spot a short distance behind your foremost melee soldier and spread over a few depth columns, chosen by the order in which they appeared. If a shooter finds itself ahead of that line without a target, it walks back. When it looks like your archers are retreating for no reason, this is the reason, and it is on purpose. It keeps your fragile damage dealers behind something sturdy.</p>
+
+<h2>Enemies choose rows too</h2>
+<p>In early versions, a plain walker could pass right by a soldier on a different row and head for the fort. I fixed that. Now a walking enemy looks at the area around it for the nearest soldier that is not behind it, and steers toward that soldier's row so the two actually meet. Healers are not chosen this way. Ranged enemies and units that fire at the fort keep doing what they were drawn to do. The result is that a single archer cannot stand on a far row and win a fight alone, which used to be possible.</p>
+
+<h2>Flankers, flyers and other special walkers</h2>
+<ul>
+<li><strong>Flankers</strong> such as the Ice Wolf ignore your Sword and Shield soldiers and run to the shooters.</li>
+<li><strong>Flyers</strong> such as the Cinder Bat attack your backliners, and Swords, Shields and Bombers cannot target them.</li>
+<li><strong>Hoppers</strong> in the first world jump over the first soldier in their way.</li>
+<li><strong>Goblins</strong> steal a coin whenever they hit the fort.</li>
+<li><strong>Tin Sappers</strong> run at the fort and explode against it.</li>
+<li><strong>Blob Menders</strong> heal the enemies around them, so a battle goes better when they die first.</li>
+<li><strong>Packs</strong> such as the sporeling swarm arrive several at a time.</li>
+</ul>
+
+<h2>Elites and their traits</h2>
+<p>From the third world on, some enemies wear a gold outline. These are elites. Each has one extra trait, such as a shield worth a share of its health, a burst of speed when wounded, a split into smaller units when it dies, or slow regeneration. Elites pay a larger bounty, and there are research nodes that make you hit them harder, which is useful later.</p>
+
+<h2>Waves arrive on a clock</h2>
+<p>The top of the screen shows the wave count. Waves come on their own timer. You cannot call the next one early, so the question is not how fast you can tap, it is whether the army you have built can survive until the clock brings more. Boss waves and captains are covered in <a href="tiny-legion-bosses-and-captains-guide.html">the boss and captain guide</a>.</p>
+
+<h2>How to read a fight that is going wrong</h2>
+<ul>
+<li><strong>The fort bar falls fast but your soldiers are alive:</strong> something is slipping past. Look for flankers or flyers and bring the right family.</li>
+<li><strong>Your soldiers die in the first seconds:</strong> the front line is too thin. Add a Shield soldier and a healer.</li>
+<li><strong>Enemies never seem to die:</strong> check for a mender or a reflecting enemy, and shift toward ranged or area damage.</li>
+<li><strong>You are out of space:</strong> the army cap has been reached. Let some soldiers fall, or raise the cap through research later.</li>
+</ul>
+<p>The matching information about what each family is good at lives in <a href="tiny-legion-soldier-families-and-counters.html">the soldier families guide</a>.</p>
+
+<h2>Why I built it this way</h2>
+<p>I wanted a fight you can follow with your eyes even when hundreds of units are on screen. Clear rules, readable banners and red-eyed enemies all serve that. If you want to watch these rules play out, <a href="../tiny-legion.html">see Tiny Legion: Idle Horde on its game page</a> and keep an eye on where your archers stand.</p>

@@ -1,0 +1,34 @@
+<p>The rule of merging in <a href="../crystal-garden.html">Crystal Garden: Idle Merge</a> fits in one sentence: two equal gems become one gem of the next tier. The strategy hides in the numbers around that sentence. I wrote a small simulation to balance the game, and a few of its results are useful for players too. This post explains the three ideas that matter most: how income grows by tier, why seeds get more expensive, and what the 25 cell board really limits.</p>
+
+<h2>Six tiers on every island</h2>
+<p>Each island has six gem tiers, and the sixth is the top of the line. The key fact is how income grows between tiers: a gem of the next tier earns roughly double what the one below it does. Merging two equal gems therefore gives you one gem that earns slightly more than the two together did, and, more importantly, the board gets a free cell back that can hold a new seed. The top tier does not merge further, so it is where a gem stops growing and just earns.</p>
+<p>This is why I say a merge is a raise. It costs nothing, it clears a cell and it nudges your gold per second up for every second afterwards. The same rule makes small gems the cheapest thing on the board to clear, which I mention in the <a href="crystal-garden-beginner-tips-first-hour.html">beginner tips</a>.</p>
+
+<figure class="article-inline article-inline--portrait"><img src="img/crystal-garden/merge.webp" alt="Crystal Garden merge board with gems being dragged together into a bigger crystal" loading="lazy"><figcaption>Two equal gems become one better one, and the board gets a cell back.</figcaption></figure>
+
+<h2>Why seeds get dearer</h2>
+<p>Seeds are what you buy to put new gems on the board. The price of a seed starts low on every island and climbs a little with every seed you have bought on that island. Early on the climb is barely noticeable. After many seeds it becomes steep, which is the game's way of telling you that a long session of buying seeds is not the best use of your gold. At some point it is cheaper to improve gems by merging than to plant another one.</p>
+<p>That has a practical effect. On a new island the first few seeds are cheap, so I buy several at once to get the board working. Later I buy a seed only when I have a free cell and a reason, such as a pair that needs a third gem to line up. The gem shop upgrade for cheaper seeds lowers every price by a fixed share per level, which is worth a lot if you plant often and little if you plant rarely.</p>
+
+<h2>What 25 cells really limit</h2>
+<p>The board is 5 by 5. That is a small space, and it is the whole reason merging is a puzzle. Seeds need an empty cell, so a board with 25 gems that do not match is stuck until you free a cell. In practice there are three board states I try to avoid:</p>
+<ul>
+<li>A board packed with low tiers and no pairs. Nothing can merge, and you cannot plant.</li>
+<li>A board with several tiers each represented once. There are no pairs to merge until you add a seed, and you have no room.</li>
+<li>A board that is full of top tier gems and nothing else. That is not a problem at all, it is the goal.</li>
+</ul>
+<p>The way out of the first two is to keep your gems in a ladder: a few low gems, a few medium gems, and your best near the middle. When you plant a seed, you want it to match something already on the board, so the next merge is right there.</p>
+
+<h2>Blight and the value of a free cell</h2>
+<p>Shadow blight grows on empty cells and slows the income of the gems next to it. A cell that stays empty for a long time is therefore both a place for your next seed and a place blight can settle. If you use the Calm garden setting, blight does not appear and an empty cell is just an empty cell. If you leave blight on, three taps clear it and give you a gem. I wrote about that choice in the <a href="crystal-garden-shadow-blight-and-calm-garden.html">blight and Calm garden post</a>. The simple lesson is that one or two free cells are healthy, and a board with five free cells for a long time is wasting income.</p>
+
+<h2>Drag or tap</h2>
+<p>You can drag a gem onto an equal one, or tap one and then the other. The result is the same, so use what suits your hands. On a crowded board I prefer tapping, because my thumb does not hide the cell I am aiming at. On a quick board with many pairs, dragging is faster.</p>
+
+<h2>A routine for each visit</h2>
+<ol>
+<li>Merge every pair you can find, smallest gems first.</li>
+<li>Plant seeds only when you have a free cell and a plan for where they will match.</li>
+<li>Leave one free cell before you close the game.</li>
+</ol>
+<p>That is most of the strategy. The shop shows the real numbers for seeds and upgrades, so you can always check what a purchase will do. Crystal Garden is free on <a href="https://play.google.com/store/apps/details?id=com.mortek.crystalgarden" target="_blank" rel="noopener">Google Play</a> if you want to try the ladder approach on your own board.</p>

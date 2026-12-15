@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A guide to the Shadowrealm: Age of Darkness economy. How bank interest matures, what marketplace and transfer fees cost, how gear auctions and escrow trades work and where the Black Market fits.">
+<meta name="theme-color" content="#141416">
+<meta name="view-transition" content="same-origin">
+<meta property="og:title" content="Shadowrealm Economy Guide: Bank Interest, Marketplace Fees, Auctions and Trades | Mortek Blog">
+<meta property="og:description" content="A guide to the Shadowrealm: Age of Darkness economy. How bank interest matures, what marketplace and transfer fees cost, how gear auctions and escrow trades work and where the Black Market fits.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mortek.github.io/blog/shadowrealm-gold-bank-marketplace-economy-guide.html">
+<meta property="og:image" content="https://mortek.github.io/blog/img/shadowrealm/banner.webp">
+<meta property="article:published_time" content="2026-11-18">
+<meta property="article:author" content="Maurice Moret">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shadowrealm Economy Guide: Bank Interest, Marketplace Fees, Auctions and Trades | Mortek Blog">
+<meta name="twitter:description" content="A guide to the Shadowrealm: Age of Darkness economy. How bank interest matures, what marketplace and transfer fees cost, how gear auctions and escrow trades work and where the Black Market fits.">
+<meta name="twitter:image" content="https://mortek.github.io/blog/img/shadowrealm/banner.webp">
+<link rel="alternate" type="application/rss+xml" title="Maurice Moret's Blog" href="https://mortek.github.io/feed.xml">
+<link rel="canonical" href="https://mortek.github.io/blog/shadowrealm-gold-bank-marketplace-economy-guide.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../manifest.json">
+<style>:root{--bg:#141416;--surface:#1E1E22;--border:#2A2A30;--text:#e0e0e0;--text-muted:#888890;--accent:#F7931A;--accent-hover:#FFD700;--apps-color:#D97706;--books-color:#F7931A;--music-color:#F59E0B;--font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-heading:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column}a{color:inherit;text-decoration:none}.skip-link{position:absolute;top:-100%}header{width:100%;padding:20px 32px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:24px;background:rgba(20,20,22,.85);position:sticky;top:0;z-index:100}header .logo{font-family:var(--font-heading);font-size:1.1em;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}header nav a{font-size:.9em;color:var(--text-muted)}header nav a.active{color:var(--accent)}.vis-btn{margin-left:auto;background:linear-gradient(135deg,#6c3fc5,#4a90d9);color:#fff;font-family:var(--font-heading);font-size:.8em;font-weight:600;padding:7px 16px;border-radius:8px;white-space:nowrap}.fade-in{opacity:0}h1,h2,h3{font-family:var(--font-heading)}h1{font-size:2em;font-weight:700;color:#fff;margin-bottom:12px}h1 span{color:var(--accent)}footer{width:100%;padding:28px 32px 24px;border-top:1px solid var(--border);text-align:center}</style>
+<link rel="stylesheet" href="../style.min.css?v=87">
+<noscript><style>.fade-in{opacity:1!important;transform:none!important;transition:none!important}</style></noscript>
+<title>Shadowrealm Economy Guide: Bank Interest, Marketplace Fees, Auctions and Trades | Mortek Blog</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Shadowrealm Economy Guide: Bank Interest, Marketplace Fees, Auctions and Trades",
+  "description": "A guide to the Shadowrealm: Age of Darkness economy. How bank interest matures, what marketplace and transfer fees cost, how gear auctions and escrow trades work and where the Black Market fits.",
+  "author": {
+    "@type": "Person",
+    "name": "Maurice Moret"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mortek",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mortek.github.io/icon-512.png"
+    }
+  },
+  "datePublished": "2026-11-18",
+  "dateModified": "2026-11-18",
+  "url": "https://mortek.github.io/blog/shadowrealm-gold-bank-marketplace-economy-guide.html",
+  "image": "https://mortek.github.io/blog/img/shadowrealm/banner.webp",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mortek.github.io/blog/shadowrealm-gold-bank-marketplace-economy-guide.html"
+  },
+  "wordCount": 898,
+  "about": {
+    "@type": "VideoGame",
+    "name": "Shadowrealm: Age of Darkness",
+    "url": "https://www.playshadowrealm.com"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://mortek.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://mortek.github.io/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Economy guide"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much interest does the Shadowrealm bank pay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Up to 1 percent per day. The rate falls as your banked balance grows, and a deposit matures 23 hours after you make it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the marketplace listing fee charged?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When you list an item, at 5 percent of the asking price with a minimum of 10 gold. It is refunded in full if you cancel the listing and is kept once the item sells."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is an unsold auction a loss?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Listing an auction is free, and the sale fee is taken from the final price only if the item sells."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header>
+  <a href="/" class="logo" aria-label="Mortek home">Mortek</a>
+  <nav aria-label="Main navigation">
+    <a href="../games-and-apps.html">Games and apps</a> &nbsp;&middot;&nbsp;
+    <a href="../books.html">Books</a> &nbsp;&middot;&nbsp;
+    <a href="../music.html">Music</a> &nbsp;&middot;&nbsp;
+    <a href="../blog.html" class="active">Blog</a> &nbsp;&middot;&nbsp;
+    <a href="../about.html">About</a>
+  </nav>
+  <a href="../music_visualizer.html" class="vis-btn">Visualizer</a>
+</header>
+
+<main id="main-content" class="blog-post">
+  <div class="blog-post-header">
+    <nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="../blog.html">Blog</a><span>/</span>Economy guide</nav>
+    <h1>Shadowrealm Economy Guide: Bank Interest, Marketplace Fees, Auctions and Trades</h1>
+    <p class="post-subtitle">What the bank really pays, what each fee costs and how to sell without wasting your listing slots.</p>
+    <p class="post-meta">By Maurice Moret &middot; November 2026 &middot; <span class="reading-time">4 min read</span></p>
+    <div class="article-banner"><img src="img/shadowrealm/banner.webp" alt="Shadowrealm: Age of Darkness key art" width="1200" height="454" loading="lazy"></div>
+  </div>
+
+  <article class="blog-post-content">
+<p>Gold in <a href="../shadowrealm.html">Shadowrealm: Age of Darkness</a> is a shared economy, not a personal score. You earn it from actions, you spend it on gear and materials, and other players are the other half of every trade. That makes the fees the most important numbers in the game: over a long career they decide whether your gold compounds or just treads water. This guide lists the real rules for the bank, the marketplace, auctions and trades, and ends with a few habits that save gold.</p>
+
+<h2>The bank pays once, not all day</h2>
+<p>Banked gold earns up to 1 percent per day. The words "up to" matter, because the rate falls as your banked balance grows. A huge hoard earns proportionally far less, so the bank helps a player who is building up.</p>
+<p>The timing is unusual and worth learning. A deposit matures 23 hours after you make it, on your own clock, so there is no shared hour when every vault pays out and no point timing your deposit against anyone else. Interest is paid once, when the deposit matures, and it is calculated on whatever is still in the vault at that moment, so gold you withdraw beforehand earns nothing. When the deposit matures, the whole balance returns to your on-hand gold. An untouched vault does not quietly compound for ever, and collecting late costs you nothing but does not earn extra either. One trap: adding gold to a vault that has not matured restarts the clock for the whole balance, so wait for the countdown to end before you top it up.</p>
+
+<h2>What moving gold costs</h2>
+<p>Sending gold straight to another player costs 4 percent of the amount, with a minimum of 1 gold, and a permanent gem shop unlock called the Courier's Favor halves that. The fee is charged to the sender, so the recipient gets the round number you intended. The same fee applies to gold you place in an escrow trade, and gold you offer in a trade is set aside while the trade waits, so you cannot spend it, bank it or send it elsewhere until the trade is accepted, cancelled or expires.</p>
+<p>A trade can also ask for things in return, such as gear, materials or potions. Nothing is checked until the other player accepts, and if they lack the items, the accept fails and nothing moves.</p>
+
+<figure class="article-inline"><img src="img/shadowrealm/reliquary.webp" width="960" height="670" alt="The Reliquary: shared limited stock, a restock timer and a per-player limit" loading="lazy"><figcaption>The Reliquary sells crafting materials from a shared stock that restocks on a timer.</figcaption></figure>
+
+<h2>The marketplace: slots are the real cost</h2>
+<p>You can list gear and materials on the player marketplace at a fixed price. Listing costs 5 percent of the asking price, with a minimum of 10 gold, and it is charged when you list, not when you sell. If you cancel the listing, the fee comes back in full. It is only kept when the item actually sells. So repricing by cancelling and relisting costs you nothing but time off the market. What the fee really taxes is selling, not experimenting.</p>
+<p>You can hold 10 listings at once, before any Marketplace Expansion slots bought with shadowgems. That cap is the interesting limit. It makes market making a decision: with only a few slots, each one should hold something that will move. New players often fill every slot with low value commons and then cannot list a good drop. A listed piece of gear is also held in escrow, which means it cannot be equipped, upgraded, enchanted or salvaged until you take it back. If an item refuses an action, check whether it is still for sale.</p>
+
+<h2>Auctions for gear</h2>
+<p>Instead of a fixed price you can list a piece of gear as an auction. You set a starting bid and a Buy Now price, with the starting bid lower. Listing is free, and the usual sale fee is taken from the final price only if the item sells, so an unsold auction costs nothing and the item comes back to you. A bid takes its gold at once, and if someone outbids you, your gold returns straight away. Each new bid must beat the last by a minimum step. Buy Now stays open until the first bid, then disappears. A bid near the end pushes the end time out, so nobody wins by sniping the last second. You cannot cancel an auction that has a bid, and an auction uses one of your listing slots.</p>
+
+<h2>Black Market and Reliquary</h2>
+<p>Two shops sit beside the player economy. The Black Market offers six rotating items on a 24 hour cycle, with gear priced at double. The Reliquary sells crafting materials for gold from a stock shared by all players, restocks every 8 hours and has a per-player limit for each rarity. The <a href="shadowrealm-beginner-tips.html">beginner tips</a> suggest a daily look.</p>
+
+<h2>Habits that save gold</h2>
+<ul>
+<li>Deposit before you log off, and top up only after the countdown ends.</li>
+<li>Keep one or two listing slots free for good drops.</li>
+<li>Use an auction when you do not know the price of a rare piece.</li>
+<li>Think twice before staking gold in a duel, since the winner also pays the transfer fee, as the <a href="shadowrealm-arena-duels-pvp-guide.html">PvP guide</a> explains.</li>
+<li>Gamble only with a surplus, as in the <a href="shadowrealm-casino-lottery-gambling-guide.html">gambling guide</a>.</li>
+</ul>
+<p>Prices are set by players, so they move with what the player base does. Watch the market for a few days before you sell something rare. You can play for free at <a href="https://www.playshadowrealm.com" target="_blank" rel="noopener">playshadowrealm.com</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+<h3>How much interest does the Shadowrealm bank pay?</h3>
+<p>Up to 1 percent per day. The rate falls as your banked balance grows, and a deposit matures 23 hours after you make it.</p>
+<h3>When is the marketplace listing fee charged?</h3>
+<p>When you list an item, at 5 percent of the asking price with a minimum of 10 gold. It is refunded in full if you cancel the listing and is kept once the item sells.</p>
+<h3>Is an unsold auction a loss?</h3>
+<p>No. Listing an auction is free, and the sale fee is taken from the final price only if the item sells.</p>
+  </article>
+
+  <div class="blog-cta">
+    <img src="img/shadowrealm/banner.webp" alt="Shadowrealm: Age of Darkness" width="960" height="608" loading="lazy">
+    <div class="blog-cta-text">
+      <h3>Shadowrealm: Age of Darkness</h3>
+      <p>A dark fantasy RPG played entirely in your browser. Build your character, forge gear, battle rivals and conquer four cities.</p>
+      <a href="https://www.playshadowrealm.com" target="_blank" rel="noopener" class="buy-btn">Play free at playshadowrealm.com</a>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:20px"><a href="../shadowrealm.html" style="color:var(--accent);font-size:0.9em">About Shadowrealm: Age of Darkness &rarr;</a></p>
+
+  <div class="related-posts">
+    <h3>Keep Reading</h3>
+    <div class="related-grid">
+      <a href="shadowrealm-beginner-tips.html" class="related-card"><span class="related-badge">Tips</span><h4>Shadowrealm Beginner Tips: Your First Day in the Dark Realm</h4></a>
+      <a href="what-is-shadowrealm-age-of-darkness-browser-rpg.html" class="related-card"><span class="related-badge">Guide</span><h4>What Is Shadowrealm? A Free Dark Fantasy Browser RPG Explained</h4></a>
+      <a href="stardust-quarry-comets-supernova-meteor-shower.html" class="related-card"><span class="related-badge">Explained</span><h4>Stardust Quarry Events: Comets, Supernova and Meteor Showers</h4></a>
+      </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-icons">
+    <a href="mailto:mauricemoret1991@gmail.com" aria-label="Email" class="footer-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+    <a href="https://www.youtube.com/@MortekMusic" target="_blank" rel="noopener" aria-label="YouTube" class="footer-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    <a href="https://www.tiktok.com/@mortekofficial" target="_blank" rel="noopener" aria-label="TikTok" class="footer-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.7a8.18 8.18 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.13z"/></svg></a>
+    <a href="https://www.reddit.com/user/MortekOfficial/" target="_blank" rel="noopener" aria-label="Reddit" class="footer-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg></a>
+    <a href="https://www.facebook.com/mortekofficial" target="_blank" rel="noopener" aria-label="Facebook" class="footer-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+    <a href="https://www.instagram.com/mortek_official/" target="_blank" rel="noopener" aria-label="Instagram" class="footer-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+  </div>
+  <p>&copy; 2026 Mortek</p>
+</footer>
+
+<script src="../site.min.js?v=1"></script>
+</body>
+</html>

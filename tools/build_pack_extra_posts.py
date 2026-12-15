@@ -31,7 +31,7 @@ footer = tpl[tpl.index("<footer>"):]
 shell = tpl[tpl.index("</head>"):tpl.index('<main id="main-content"')]
 
 story = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
-LIVE = ip_common.live_pack_ids(ROOT)  # the 55 live packs
+LIVE = sorted(set(ip_common.live_pack_ids(ROOT)) | set(ip_common.LIVE_PACKS))  # the 55 older packs plus the live wave 5 packs (owner rule 2026-12-15: 3 posts per live pack)
 ALL_PACKS = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob("*-icon-pack.html"))  # 69, wave 5 included
 STORY_SRC = {}  # pack -> json of the rewritten story (posts-src/icon-pack-stories/<pack>/<slug>.json), filled below
 
