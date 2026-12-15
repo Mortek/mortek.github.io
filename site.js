@@ -115,12 +115,22 @@ document.addEventListener('DOMContentLoaded', () => {
   if (filters.length) {
     const cards = document.querySelectorAll('.article-card');
     let cat = 'all', type = 'all';
-    const apply = () => cards.forEach(card => {
-      const badge = card.querySelector('.article-badge');
-      const okCat = cat === 'all' || (badge && badge.textContent.trim() === cat);
-      const okType = type === 'all' || card.dataset.type === type;
-      card.classList.toggle('filter-hidden', !(okCat && okType));
-    });
+    const badgeOf = card => { const b = card.querySelector('.article-badge'); return b ? b.textContent.trim() : ''; };
+    const apply = () => {
+      /* topic buttons with no card in the chosen type are hidden; a hidden active topic falls back to All */
+      const present = new Set();
+      cards.forEach(card => { if (type === 'all' || card.dataset.type === type) present.add(badgeOf(card)); });
+      filters.forEach(b => { b.hidden = b.dataset.filter !== 'all' && !present.has(b.dataset.filter); });
+      if (cat !== 'all' && !present.has(cat)) {
+        cat = 'all';
+        filters.forEach(b => b.classList.toggle('active', b.dataset.filter === 'all'));
+      }
+      cards.forEach(card => {
+        const okCat = cat === 'all' || badgeOf(card) === cat;
+        const okType = type === 'all' || card.dataset.type === type;
+        card.classList.toggle('filter-hidden', !(okCat && okType));
+      });
+    };
     filters.forEach(btn => btn.addEventListener('click', () => {
       filters.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');

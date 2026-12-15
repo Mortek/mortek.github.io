@@ -23,6 +23,20 @@ GAMES["prism-bastion"] = dict(name="Prism Bastion: Idle Defense", short="Prism B
 TL_LIVE = False
 GAMES["tiny-legion"] = dict(name="Tiny Legion: Idle Horde", short="Tiny Legion", url="https://play.google.com/store/apps/details?id=com.mortek.tinylegion" if TL_LIVE else D + "/tiny-legion.html", btn="Get it on Google Play" if TL_LIVE else "See the game page", icon="apps/tiny legion/app_icon.png", page="tiny-legion.html", blurb="Tap to spawn a tiny army, march down the lane and smash the doodle horde. 600 battles, 12 worlds, earns offline." + ("" if TL_LIVE else " Coming soon to Google Play."))
 GAMES["stardust-quarry"] = dict(name="Stardust Quarry: Idle Miner", short="Stardust Quarry", url="https://play.google.com/store/apps/details?id=com.mortek.stardustquarry", btn="Get it on Google Play", icon="apps/stardust quarry/app_icon.png", page="stardust-quarry.html", blurb="Idle space miner: 100 planets, crew, comets, forge alloys, earn offline.")
+# The Clarity Series books: posts-src/<folder>/ like a game, with kind="book" (card type Book, Amazon button, Book schema).
+BOOKS = {
+ "book-stop-overthinking": ("Stop Overthinking", "B0GHQQH4TY", "Stop Overthinking", "Stop Overthinking 1000x1000", "A practical guide to quieting your mind."),
+ "book-the-stoic-mind": ("The Stoic Mind", "B0D32FRDHK", "The Stoic Mind", "The Stoic Mind 1000x1000", "Ancient wisdom for anxiety, distraction and the chaos of modern life."),
+ "book-dopamine-detox": ("Dopamine Detox", "B0D8XJPTY9", "Dopamine Detox", "Dopamine Detox 1000x1000", "Reclaim your brain, focus and energy in a world designed to distract you."),
+ "book-the-discipline-blueprint": ("The Discipline Blueprint", "B0G4XHM75Y", "The Discipline Blueprint", "The Discipline Blueprint 1000x1000", "Building unbreakable habits in a distracted world."),
+ "book-wealth-without-permission": ("Wealth Without Permission", "B0DSZLWYSP", "Wealth Without Permission", "Wealth Without Permissions 1000x1000", "A practical guide to financial freedom for ordinary people."),
+ "book-read-people-like-a-book": ("Read People Like a Book", "B0GHM7MDY4", "Read People Like a Book", "Read People Like a Book 1000x1000", "Understanding human behavior, body language and what people really mean."),
+ "book-whole": ("Whole", "B0D8JTZCHP", "Whole", "Whole 1000x1000", "A practical guide to physical, mental, emotional, social, spiritual and environmental health."),
+}
+for _k, (_t, _asin, _short, _sq, _blurb) in BOOKS.items():
+    GAMES[_k] = dict(kind="book", name=_t, short=_short, url=f"https://www.amazon.com/dp/{_asin}", btn="Buy on Amazon",
+                     icon=f"books/book_banners_and_square_images/{_sq}.webp", page="books.html", blurb=_blurb + " By Maurice Moret.")
+
 tpl = open("blog/whole.html", encoding="utf-8").read()
 head_tpl = tpl[:tpl.index('<script type="application/ld+json">')]
 footer = tpl[tpl.index("<footer>"):]
@@ -75,7 +89,7 @@ for p in posts:
           "author": {"@type": "Person", "name": "Maurice Moret"},
           "publisher": {"@type": "Organization", "name": "Mortek", "logo": {"@type": "ImageObject", "url": f"{D}/icon-512.png"}},
           "datePublished": p["date"], "dateModified": p["date"], "url": url, "image": og,
-          "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "wordCount": wc, "about": {"@type": "VideoGame" if p["game"] != "shadowrealm" else "VideoGame", "name": g["name"], "url": g["url"]}}
+          "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "wordCount": wc, "about": {"@type": "Book" if g.get("kind") == "book" else "VideoGame", "name": g["name"], "url": g["url"]}}
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": D + "/"},
         {"@type": "ListItem", "position": 2, "name": "Blog", "item": D + "/blog.html"},
@@ -123,8 +137,8 @@ for p in posts:
     open(f"blog/{slug}.html", "w", encoding="utf-8").write(page)
 
 # blog.html cards (newest first) between markers
-cards = "".join(f'''    <a href="blog/{p["slug"]}.html" class="article-card fade-in" data-type="games" data-game="{p["game"]}">
-      <span class="article-badge">{esc(p["badge"])}</span><span class="article-type article-type--game">Game</span>
+cards = "".join(f'''    <a href="blog/{p["slug"]}.html" class="article-card fade-in" data-type="{"books" if GAMES[p["game"]].get("kind") == "book" else "games"}" data-game="{p["game"]}">
+      <span class="article-badge">{esc(p["badge"])}</span><span class="article-type article-type--{"book" if GAMES[p["game"]].get("kind") == "book" else "game"}">{"Book" if GAMES[p["game"]].get("kind") == "book" else "Game"}</span>
       <h3>{esc(p["title"])}</h3>
       <p>{esc(p["card"])}</p>
     </a>

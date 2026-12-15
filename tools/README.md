@@ -4,7 +4,9 @@
 - `build_icon_pack_posts.py`: generates the icon pack blog posts from `posts-src/icon-packs/posts.json`, refreshes the screenshots in the older posts, rebuilds the cards (blog.html), feed items and sitemap entries. Run the pages script first.
 - `build_pack_facts.py`: writes `pack_facts.json`, the current facts of all 69 packs (icons, colours, wallpapers, languages, texts, legacy story slug and date, live flags) with the source of every number and an `unknown` list. Rerun before writing.
 - `build_pack_extra_posts.py`: extra pack posts (`posts-src/icon-packs-extra/<pack>/`) and rewritten pack stories (`posts-src/icon-pack-stories/<pack>/<existing-slug>.html` + `.json`, same keys plus `pack`, optional `modified` for dateModified). A pack with a story source is skipped by `build_icon_pack_posts.py`; run the posts script first, then this one. Packs not live per `ip_common.is_live` get the Coming soon badge.
-- `build_game_posts.py`: game blog posts (separate marker block in blog.html and feed.xml).
+- `build_game_posts.py`: game blog posts and the 7 Clarity Series book posts (`BOOKS`, folders `posts-src/book-*`), separate marker block in blog.html and feed.xml.
+- `enhance_pack_pages.py`: run after the pack page, post and hub builders: YouTube trailer (`tools/pack_trailers.json`, refreshed from `~/Trailers/youtube_links.json`), "From the blog" links and the spacing class on every `*-icon-pack.html`.
+- `blog_card_images.py`: run LAST after any builder that rewrites blog.html cards: puts the post banner on top of each card. Then `bash generate-sitemap.sh`, bump `sw.js`, run `make css js` and bump `?v=` when CSS or JS changed.
 - `check_site.py`: offline link, sitemap, redirect and price check, prints `SITE OK`.
 
 - `ip_common.py`: shared by the three icon pack generators: the wave lists (`WAVE4`, `WAVE5`, joined in `NEW_WAVES`) and the `LIVE_PACKS` flag. Import it with `sys.path.insert(0, <tools dir>)` because `-I` drops the script folder from the path.
