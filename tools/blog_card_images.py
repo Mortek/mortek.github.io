@@ -32,11 +32,12 @@ def banner(slug):
 
 
 def repl(m):
-    src = banner(m.group(2))
+    own = f"blog/card/{m.group(2)}.webp"   # unique image made by make_card_images.py
+    src = own if os.path.exists(own) else banner(m.group(2))
     if not src:
         missing.append(m.group(2))
         return m.group(1)
-    return m.group(1) + f'\n      <img class="article-card-img" src="{html.escape(src, quote=True).replace(" ", "%20")}" alt="" width="1024" height="512" loading="lazy" decoding="async">'
+    return m.group(1) + f'\n      <img class="article-card-img" src="{html.escape(src, quote=True).replace(" ", "%20")}" alt="" width="800" height="400" loading="lazy" decoding="async">'
 
 
 b2 = CARD.sub(repl, b)

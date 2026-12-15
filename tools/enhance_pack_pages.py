@@ -73,6 +73,47 @@ def block(pack, name):
     return "\n".join(out)
 
 
+def fix_csp(t):
+    """Pages with a Content-Security-Policy need frame-src for the YouTube embed (without it the player stays black)."""
+    if "Content-Security-Policy" not in t or "youtube-nocookie" in re.search(r'Content-Security-Policy" content="[^"]*"', t).group(0):
+        return t
+    if "frame-src https://www.youtube.com;" in t:
+        return t.replace("frame-src https://www.youtube.com;", "frame-src https://www.youtube.com https://www.youtube-nocookie.com;", 1)
+    return t.replace("img-src 'self' https:;", "img-src 'self' https:; frame-src https://www.youtube-nocookie.com;", 1)
+
+
+PACKS_REPO = "/home/maurice/Projects/mortek-icon-packs/packs"
+OLD_WALL = re.compile(r'<section class="ip-wallpapers fade-in">.*?</section>', re.S)
+
+
+def fix_wallpapers(t, pack):
+    """Current apps ship 3 premium wallpapers and 3 live wallpapers: replace the old '12 matching wallpapers' wording and strip."""
+    if "12 matching wallpapers" not in t:
+        return t
+    from PIL import Image, ImageOps
+    src = f"{PACKS_REPO}/{pack}/wallpapers"
+    files = [(f"premium-{i}", f"{src}/still/thumbs/thumb_0{i}.webp", f"Premium wallpaper {i}") for i in (1, 2, 3)] + \
+            [(f"live-{i}", f"{src}/live/live_0{i}_poster.webp", f"Live wallpaper {i}") for i in (1, 2, 3)]
+    if not all(os.path.exists(p) for _, p, _ in files):
+        return t
+    os.makedirs(f"apps/icon-packs/{pack}/wp", exist_ok=True)
+    name = re.search(r"<h1>(.*?)</h1>", t, re.S)
+    title = html.unescape(re.sub(r"<[^>]+>", "", name.group(1))).strip() if name else pack
+    imgs = []
+    for key, p, alt in files:
+        out = f"apps/icon-packs/{pack}/wp/{key}.webp"
+        if not os.path.exists(out):
+            ImageOps.fit(Image.open(p).convert("RGB"), (180, 400), Image.LANCZOS).save(out, quality=80)
+        imgs.append(f'      <img src="{out}" alt="{html.escape(title, quote=True)} {alt.lower()}" width="180" height="400" loading="lazy" decoding="async">')
+    section = ('<section class="ip-wallpapers fade-in">\n    <h2>3 premium and 3 live wallpapers</h2>\n'
+               '    <p>Premium wallpapers and live wallpapers that move, all made to go with the icons. Set one for the home screen, the lock screen or both, straight from the app.</p>\n'
+               '    <div class="ip-wall-strip">\n' + "\n".join(imgs) + '\n    </div>\n  </section>')
+    t = OLD_WALL.sub(lambda m: section, t, count=1)
+    t = t.replace("<strong>12 matching wallpapers</strong>\n      <p>Set a wallpaper for the home screen, the lock screen or both from inside the app</p>",
+                  "<strong>3 premium and 3 live wallpapers</strong>\n      <p>Premium and live wallpapers made to go with the icons: set one for the home screen, the lock screen or both from inside the app</p>")
+    return t
+
+
 BACK_OLD = '<p><a href="icon-packs.html" style="color:var(--accent)">&larr; All icon packs</a></p>'
 BACK_NEW = '<p class="ip-back"><a href="icon-packs.html" style="color:var(--accent)">&larr; All icon packs</a></p>'
 n = 0
@@ -85,7 +126,64 @@ for page in sorted(glob.glob("*-icon-pack.html")):
     name = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else pack
     t = t.replace("<!-- ip:end -->\n", "<!-- ip:end -->\n" + block(pack, name) + "\n", 1)
     t = t.replace(BACK_OLD, BACK_NEW)
+    t = fix_csp(t)
+    t = fix_wallpapers(t, pack)
     if t != o:
         open(page, "w", encoding="utf-8").write(t)
         n += 1
 print(f"{n} pack pages updated, {len(trailers)} trailers, {sum(len(v) for v in by_pack.values())} linked posts")
+
+# ---- game detail pages and blog posts: trailer embeds ------------------------------------------------------------
+games = {}
+GL = os.path.expanduser("~/Trailers/youtube_games_links.json")
+if os.path.exists(GL):
+    games = {g: v["url"].rsplit("/", 1)[-1].split("?")[0] for g, v in json.load(open(GL, encoding="utf-8")).items() if v.get("url")}
+    json.dump(games, open("tools/game_trailers.json", "w"), indent=1, sort_keys=True)
+else:
+    games = json.load(open("tools/game_trailers.json"))
+
+
+def embed(vid, label, h2="Watch the trailer"):
+    return f'''<section class="ip-trailer fade-in" aria-label="Trailer">
+    <h2>{h2}</h2>
+    <div class="ip-trailer-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html.escape(label, quote=True)} trailer" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+  </section>'''
+
+
+g_pages = 0
+for game, vid in sorted(games.items()):
+    page = f"{game}.html"
+    if not os.path.exists(page):
+        continue
+    t = open(page, encoding="utf-8").read(); o = t
+    t = re.sub(r"  <!-- game-trailer:begin -->.*?<!-- game-trailer:end -->\n?", "", t, flags=re.S)
+    m = re.search(r"<h1>(.*?)</h1>", t, re.S)
+    nm = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else game
+    blk = f"  <!-- game-trailer:begin -->\n  {embed(vid, nm)}\n  <!-- game-trailer:end -->\n"
+    if '<div class="features">' in t:
+        t = t.replace('<div class="features">', blk + '  <div class="features">', 1)
+    else:
+        t = t.replace("</main>", blk + "</main>", 1)
+    t = fix_csp(t)
+    if t != o:
+        open(page, "w", encoding="utf-8").write(t); g_pages += 1
+
+# blog posts of a pack or a game: the trailer after the article text
+slug_game = {}
+for f in glob.glob("posts-src/*/*.json"):
+    g = f.split("/")[1]
+    if g in games and not f.endswith("posts.json"):
+        slug_game[os.path.basename(f)[:-5]] = g
+b_posts = 0
+for path in glob.glob("blog/*.html"):
+    slug = os.path.basename(path)[:-5]
+    pack = owner.get(slug)
+    vid = trailers.get(pack) if pack else games.get(slug_game.get(slug, ""))
+    t = open(path, encoding="utf-8").read(); o = t
+    t = re.sub(r"  <!-- post-trailer:begin -->.*?<!-- post-trailer:end -->\n?", "", t, flags=re.S)
+    if vid and "</article>" in t:
+        label = pack or slug_game.get(slug, "")
+        t = t.replace("</article>", "</article>\n\n  <!-- post-trailer:begin -->\n  " + embed(vid, label.replace("-", " ").title()) + "\n  <!-- post-trailer:end -->", 1)
+    if t != o:
+        open(path, "w", encoding="utf-8").write(t); b_posts += 1
+print(f"{g_pages} game pages and {b_posts} blog posts updated with trailers")
