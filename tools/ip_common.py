@@ -40,7 +40,7 @@ NEW_WAVES = WAVE4 + WAVE5 + WAVE6
 SHOTS_V2_PACKS = set(WAVE6) | {"heatsignature", "wayfinder"}
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
-LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"})  # wave 4 and 13 of 14 wave 5 packs live (Play web 200, 2026-12-14); vaporwave not on the Play web yet
+LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"})  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
 
