@@ -19,8 +19,8 @@ GAMES = {
 D = "https://mortek.github.io"
 GAMES["crystal-garden"] = dict(name="Crystal Garden: Idle Merge", short="Crystal Garden", url=CG_PLAY if CG_LIVE else D + "/crystal-garden.html", btn="Get it on Google Play" if CG_LIVE else "See the game page", icon="apps/crystal garden/app_icon.png", page="crystal-garden.html", blurb="Merge gems into crystals on 18 floating islands. A calm idle garden that pays offline." + ("" if CG_LIVE else " Coming soon to Google Play."))
 GAMES["prism-bastion"] = dict(name="Prism Bastion: Idle Defense", short="Prism Bastion", url="https://play.google.com/store/apps/details?id=com.mortek.prismbastion", btn="Get it on Google Play", icon="apps/prism bastion/app_icon.png", page="prism-bastion.html", blurb="Slide your crystal core, pick glass weapons and hold the line. Earn while idle.")
-# Tiny Legion: Play web page returned 404 on 2026-12-15, so the posts point to the game page until it is live.
-TL_LIVE = False
+# Tiny Legion is live on Google Play (checked 2026-12-16).
+TL_LIVE = True
 GAMES["tiny-legion"] = dict(name="Tiny Legion: Idle Horde", short="Tiny Legion", url="https://play.google.com/store/apps/details?id=com.mortek.tinylegion" if TL_LIVE else D + "/tiny-legion.html", btn="Get it on Google Play" if TL_LIVE else "See the game page", icon="apps/tiny legion/app_icon.png", page="tiny-legion.html", blurb="Tap to spawn a tiny army, march down the lane and smash the doodle horde. 600 battles, 12 worlds, earns offline." + ("" if TL_LIVE else " Coming soon to Google Play."))
 GAMES["stardust-quarry"] = dict(name="Stardust Quarry: Idle Miner", short="Stardust Quarry", url="https://play.google.com/store/apps/details?id=com.mortek.stardustquarry", btn="Get it on Google Play", icon="apps/stardust quarry/app_icon.png", page="stardust-quarry.html", blurb="Idle space miner: 100 planets, crew, comets, forge alloys, earn offline.")
 # The Clarity Series books: posts-src/<folder>/ like a game, with kind="book" (card type Book, Amazon button, Book schema).
