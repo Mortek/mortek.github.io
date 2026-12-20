@@ -27,7 +27,7 @@ NEW_LIVE = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland",
             "hologram", "mochi", "ocean", "pixel", "pups", "robots"]  # December update packs, live
 # New-wave packs (tools/ip_common.py): live ones get live cards, the rest go to the Incoming section with a page link.
 WAVE_LIVE = [p for p in ip_common.NEW_WAVES if ip_common.is_live(p)]
-INCOMING = ip_common.incoming()
+INCOMING = [p for p in ip_common.incoming() if os.path.exists(f"{p}-icon-pack.html")]  # a pack without a built page is not listed yet
 N_LIVE = 27 + len(NEW_LIVE) + len(WAVE_LIVE)
 PLAY = ip_common.PLAY_URL
 BADGE_IMG = "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"

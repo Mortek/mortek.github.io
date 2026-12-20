@@ -79,7 +79,7 @@ def main():
         e["page_file"] = f"{pack}-icon-pack.html"
         e["page_name"] = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
         src["page_name"] = f"<title> of {pack}-icon-pack.html"
-        wave = 4 if pack in ip_common.WAVE4 else (5 if pack in ip_common.WAVE5 else None)
+        wave = 4 if pack in ip_common.WAVE4 else (5 if pack in ip_common.WAVE5 else (7 if pack in ip_common.WAVE7 else None))
         e["wave"] = wave
         e["live_play"] = pack in live_ids
         src["live_play"] = "ip_common.live_pack_ids (every pack page except WAVE5)"

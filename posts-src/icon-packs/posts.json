@@ -1160,7 +1160,10 @@
     "tile": "stepped frame tile",
     "wall_h": "A foyer for the whole screen",
     "wall_p": "The app also brings wallpapers made to go with the icons, with the same ochre and deep colour, ready to set from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["gilded", "goldbullion"],
+    "related": [
+      "gilded",
+      "goldbullion"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1180,7 +1183,10 @@
     "tile": "charcoal piece tile",
     "wall_h": "Big pieces behind the grid",
     "wall_p": "Wallpapers made from the same angular pieces come with the app. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["origami", "papercut"],
+    "related": [
+      "origami",
+      "papercut"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1200,7 +1206,10 @@
     "tile": "navy grid tile",
     "wall_h": "Dashboards across the screen",
     "wall_p": "The app includes wallpapers made in the same chart style, so the screen behind the icons reads as part of the dashboard. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["circuit", "hologram"],
+    "related": [
+      "circuit",
+      "hologram"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1220,7 +1229,10 @@
     "tile": "viewfinder tile",
     "wall_h": "A whole screen of heat",
     "wall_p": "Wallpapers cut from the same cloth ship with the app: warm glows on a cold background. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["hologram", "neon"],
+    "related": [
+      "hologram",
+      "neon"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1240,7 +1252,10 @@
     "tile": "paper tile",
     "wall_h": "Paper and wax on the whole screen",
     "wall_p": "The app has wallpapers cut to match the icons, with the same paper textures and wax tones. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["darkacademia", "leather"],
+    "related": [
+      "darkacademia",
+      "leather"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1260,7 +1275,10 @@
     "tile": "sand tile",
     "wall_h": "A garden that fills the screen",
     "wall_p": "Wallpapers of raked sand and resting stones come with the app, made to go with the icons. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["japandi", "ceramic"],
+    "related": [
+      "japandi",
+      "ceramic"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1280,7 +1298,10 @@
     "tile": "film tile",
     "wall_h": "A light box for the whole screen",
     "wall_p": "The app brings wallpapers in the same film look, with glowing structures on a dark tint. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["hologram", "chrome"],
+    "related": [
+      "hologram",
+      "chrome"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1300,7 +1321,10 @@
     "tile": "print tile",
     "wall_h": "Posters for the whole screen",
     "wall_p": "Wallpapers in the same printed style ship with the app, made to go with the icons. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["memphis80s", "stickers"],
+    "related": [
+      "memphis80s",
+      "stickers"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1320,7 +1344,10 @@
     "tile": "matte panel tile",
     "wall_h": "A control surface for the screen",
     "wall_p": "The app has wallpapers with the same ivory panels and single colour controls. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["lofidesk", "robots"],
+    "related": [
+      "lofidesk",
+      "robots"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1340,7 +1367,10 @@
     "tile": "pebble tile",
     "wall_h": "A riverbed behind the icons",
     "wall_p": "Wallpapers made to go with the stones are built into the app. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["marquetry", "clay"],
+    "related": [
+      "marquetry",
+      "clay"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1360,7 +1390,10 @@
     "tile": "gunmetal plate tile",
     "wall_h": "Steel panels across the screen",
     "wall_p": "The app includes wallpapers in the same plated look. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["chrome", "circuit"],
+    "related": [
+      "chrome",
+      "circuit"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1380,7 +1413,10 @@
     "tile": "volcanic rock tile",
     "wall_h": "A lava field for the screen",
     "wall_p": "Wallpapers of glowing flows on dark rock come with the app, made to go with the icons. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["nebula", "gems"],
+    "related": [
+      "nebula",
+      "gems"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1400,7 +1436,10 @@
     "tile": "concrete wall tile",
     "wall_h": "A whole wall to spray",
     "wall_p": "The app has wallpapers in the same sprayed style, with neon marks on rough walls. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["stickers", "neon"],
+    "related": [
+      "stickers",
+      "neon"
+    ],
     "wave": 6,
     "date": "2026-12-13"
   },
@@ -1420,8 +1459,356 @@
     "tile": "paper tile",
     "wall_h": "A sketchbook page for the screen",
     "wall_p": "The app comes with wallpapers drawn in the same single line. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
-    "related": ["inkwash", "chalk"],
+    "related": [
+      "inkwash",
+      "chalk"
+    ],
     "wave": 6,
     "date": "2026-12-13"
+  },
+  "cloudfluff": {
+    "slug": "cloud-dreams-cotton-icon-pack-story",
+    "extra_h": "Why a scalloped cloud",
+    "extra_p": "A plain rounded square would have turned the grid into a spreadsheet, so each tile is a cloud with a scalloped edge. Three outlines take turns, a ring of small puffs, a few big round puffs and a crowd of tiny bubbles, and the tile fades from a lighter pastel at the top to a deeper one below. The result reads like a sky with weather in it.",
+    "title": "A Sky Made of Cotton: The Cloud Dreams Icon Pack Story",
+    "subtitle": "Soft cotton wool symbols on scalloped pastel clouds, with a pillowy relief, a fuzzy edge and a few loose fibres.",
+    "description": "Cloud Dreams: 3,300+ cotton wool icons on scalloped pastel cloud tiles, with soft sky blue shadows and loose drifting fibres.",
+    "intro": "Cloud Dreams turns the home screen into a pastel sky. More than 3,300 symbols are pressed out of soft cotton wool, each one resting on a scalloped cloud tile, with a pillowy relief and a few loose fibres drifting off the sides.",
+    "style_h": "Little cushions of cotton",
+    "style_p": "Every glyph puffs up in the middle like a cushion, and its outline wobbles the way fluff does. Gentle shadows tinted with sky blue lift each piece off the cloud, so even white cotton on a pale tile stays easy to see. At dock size the fuzz melts into a friendly shape, while up close you can pick out the loose strands.",
+    "make_h": "Light from above, shade from below",
+    "make_p": "The cloud tiles run from a lighter pastel at the top to a deeper tone at the bottom, which gives the whole grid a sense of height. Because the cotton is lit from above, the soft shade collects underneath and the symbol keeps a clear silhouette even when the colours are close.",
+    "colours": "eleven cloud colours: sky blue, orchid, butter, meadow green, coral, lilac, lagoon, fog, peach and mint, plus a dusky charcoal",
+    "tile": "scalloped cloud tile",
+    "wall_h": "Sky for the lock screen too",
+    "wall_p": "The app comes with wallpapers and live wallpapers in the same cotton sky look, and more are planned. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "stickers",
+      "neon"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "feltworld": {
+    "slug": "cute-world-felt-icon-pack-story",
+    "extra_h": "The same smile on every tile",
+    "extra_p": "Below each symbol sits a tiny face with two shiny eyes, rosy cheeks and a smile. It is the identical face on every tile, and that is the whole idea: the screen greets you back. At the smallest sizes the stitches fade into a gentle texture while the pieces and the face keep each icon recognisable.",
+    "title": "Cut, Puffed and Stitched: The Cute World Icon Pack Story",
+    "subtitle": "Symbols appliqued from soft felt onto a plush tile, outlined with white dashed stitches and a smiling face on every tile.",
+    "description": "Cute World: 3,300+ felt appliqué icons with dashed stitches, a woven grain and a smiling face on a plush tile.",
+    "intro": "Cute World dresses the home screen in felt. More than 3,300 symbols are appliqued from soft felt pieces onto a plush tile, outlined with white dashed stitches, and every tile wears a tiny smiling face with blushing cheeks.",
+    "style_h": "A woven grain you can almost feel",
+    "style_p": "The felt has a woven grain and a puffy cushion shape with a little fuzz at the surface. Bigger pieces get their own row of stitches sewn inside, while small ones stay clean so they never turn to noise.",
+    "make_h": "Layers that stay apart",
+    "make_p": "Each piece throws a soft shadow onto the one beneath it. That keeps the layers separate even where two colours are close, so a symbol made of several felt shapes still reads at a glance on the dock.",
+    "colours": "eleven pastel felts: cornflower, bubblegum, custard, pistachio, strawberry, lavender, seafoam, pebble grey, apricot and mint cream, plus a midnight felt with cream eyes",
+    "tile": "plush felt tile",
+    "wall_h": "A craft table for your wallpaper",
+    "wall_p": "Wallpapers and live wallpapers in the same felt craft look come with the app, with more on the way. Pick one in the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "kawaii",
+      "mochi"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "plasticine": {
+    "slug": "soft-objects-clay-icon-pack-story",
+    "extra_h": "No two pieces the same",
+    "extra_p": "Nothing in this set is ruler straight. Every outline drifts and bulges a touch, and no two icons drift the same way, so a row of apps looks like a batch of figures pressed out one after another. The wobble is kept small on purpose, which means every symbol still reads at a glance.",
+    "title": "Pressed by Hand: The Soft Objects Icon Pack Story",
+    "subtitle": "Matte modelling clay symbols with wobbly edges, thumbprints and a soft contact shadow, on a contrasting pastel tile.",
+    "description": "Soft Objects: 3,300+ modelling clay icons with wobbly hand pressed edges, thumbprints and soft shadows on pastel tiles.",
+    "intro": "Soft Objects looks like somebody pressed it together by hand. More than 3,300 symbols are shaped from matte modelling clay, and their edges wobble a little and are never quite the same twice.",
+    "style_h": "Pressed, poked and rolled",
+    "style_p": "Up close the clay is mottled and finely bumpy, with the odd thumbprint of concentric ridges pressed into it. Each piece sits on its tile with a soft contact shadow and a thin shaded ring where it meets the surface.",
+    "make_h": "Two clays for the small parts",
+    "make_p": "Symbols made of several parts use a second clay colour, and cream for the light bits, so small details survive at launcher size. The clay takes the colour of the app and sits on a pastel tile in a different shade, which makes the piece pop.",
+    "colours": "eleven clay colours: blueberry, bubblegum, lemon, lime, tomato, grape, lagoon, slate, tangerine and spearmint, plus liquorice",
+    "tile": "pastel clay tile",
+    "wall_h": "A table of modelled things",
+    "wall_p": "The app has wallpapers and live wallpapers in the same modelling clay look, and more are coming. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "clay",
+      "stickers"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "neonaura": {
+    "slug": "neon-aura-glow-icon-pack-story",
+    "extra_h": "Three layers of light",
+    "extra_p": "The line runs through a four colour gradient, a bright core sits in the middle and three layers of glow spread outward from it. At dock size the glow carries the delicacy, while the line stays crisp when you look closely. The shade shifts a little along the stroke, so no two icons glow exactly alike.",
+    "title": "One Line, Three Layers of Light: The Neon Aura Icon Pack Story",
+    "subtitle": "Hairline symbols on deep midnight tiles, with a colour that sweeps along the stroke and a soft aura of light around it.",
+    "description": "Neon Aura: 3,300+ hairline glow icons with a colour sweep and a soft aura on midnight tiles, including a true black AMOLED colourway.",
+    "intro": "Neon Aura draws the apps as hairlines that glow. More than 3,300 symbols are one clean, thin line on a deep midnight tile, with a colour that sweeps along the stroke and a soft aura of light wrapped around it.",
+    "style_h": "Thin lines stay thin",
+    "style_p": "Thin parts of a symbol are drawn as a single line and bigger shapes get just their outline, so the picture stays light instead of turning solid. Very dense symbols can melt into a glowing blob at the smallest size, but they stay recognisable by their outline.",
+    "make_h": "Midnight, dots and a horizon",
+    "make_p": "Every icon lies on a deep night tile with a hairline rim. Three versions are mixed through the grid: plain midnight, a faint lattice of dots, and a horizon with a glowing floor and three lines that recede into the distance. An AMOLED black colourway keeps the background truly off.",
+    "colours": "eleven sweeps of light: azure, magenta, gold, lime, coral, violet, aqua, ice, tangerine and mint, plus charcoal black",
+    "tile": "midnight tile",
+    "wall_h": "Glow after dark",
+    "wall_p": "Wallpapers and live wallpapers in the same glowing style come with the app, with more planned. The Wallpapers tab sets one for the home screen, the lock screen or both.",
+    "related": [
+      "neon",
+      "hologram"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "cyberhud": {
+    "slug": "cyber-world-hud-icon-pack-story",
+    "extra_h": "A tile that is not a rounded square",
+    "extra_p": "The panel has big cut corners at the top left and bottom right, smaller cuts at the other two, and a gradient border. Three kinds are mixed in the grid: a panel with data bars, scanlines, and a circuit layout with a dot lattice and corner brackets. Launchers that honour the icon mask get a matching shape, so the angular look carries through.",
+    "title": "Two Channels, One Burn: The Cyber World Icon Pack Story",
+    "subtitle": "Neon lines split into two colour channels on chamfered panels, with a glitch slice that nudges part of each symbol sideways.",
+    "description": "Cyber World: 3,300+ heads up display icons with two channel neon lines, a glitch slice and chamfered panels.",
+    "intro": "Cyber World turns the home screen into a heads up display. Over 3,300 symbols arrive as neon lines split into two colour channels, mounted on an angular, chamfered panel, with a glitch slice that nudges part of the symbol sideways.",
+    "style_h": "Drawn twice, in two colours",
+    "style_p": "Each line is drawn twice, a little to the left in one colour and a little to the right in another, each with its own glow. Where the two channels cross, the line burns white. The split is wide enough to stay visible at launcher size.",
+    "make_h": "A glitch band that moves",
+    "make_p": "A band shifts a slice of the symbol to the side, in a different spot and direction from icon to icon. The glitch can cut through a thin detail, so very small symbols such as a hand or a key may look broken in places, and that is part of the look.",
+    "colours": "eleven channel pairs, running from azure with magenta through yellow, orange and red to green, mint, teal, purple and grey, with a charcoal black pair on top",
+    "tile": "chamfered panel tile",
+    "wall_h": "A display for the whole screen",
+    "wall_p": "The app includes wallpapers and live wallpapers in the same heads up display style, and more are on the way. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "circuit",
+      "hologram"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "fineline": {
+    "slug": "fine-art-sketch-icon-pack-story",
+    "extra_h": "A single drop of pigment",
+    "extra_p": "One part of each drawing is picked out in a pigment such as ultramarine, madder red, ochre, viridian or terracotta, chosen to match the colour of the app. The rest stays charcoal, so the colour reads like a single wash dropped into a drawing. A night colour turns the page around, with pale ink on dark paper.",
+    "title": "Hairlines on Warm Paper: The Fine Art Icon Pack Story",
+    "subtitle": "Hairline pictures in charcoal ink on warm paper, each inside a fine frame, with one stroke width across the whole set.",
+    "description": "Fine Art: 3,300+ sketchbook icons drawn as single weight hairlines in charcoal ink with a touch of pigment on paper tiles.",
+    "intro": "Fine Art turns the home screen into a sketchbook. Over 3,300 symbols are drawn as hairline pictures in charcoal ink on warm paper, each inside a fine frame, and the line never gets thicker or thinner anywhere in the set.",
+    "style_h": "One weight of line",
+    "style_p": "Every symbol is drawn with a single stroke width, so the whole screen speaks in the same quiet voice. The strokes wobble a little, the way a pen does when a hand guides it, and a faint grain of paper shows through.",
+    "make_h": "Where the pen paused",
+    "make_p": "At dock size the line stays clear, and up close you can see where the pen paused. Each icon sits on a paper tile with a fine frame, which you can have plain, as graph paper or as vellum with a double frame.",
+    "colours": "eleven pigments chosen to match each app, such as ultramarine, madder red, ochre, viridian and terracotta, plus a night colour with pale ink on dark paper",
+    "tile": "paper tile",
+    "wall_h": "Pages for the background",
+    "wall_p": "Wallpapers and live wallpapers in the same drawn style come with the app, and more are planned. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "origami",
+      "japandi"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "tattooflash": {
+    "slug": "tattoo-art-flash-icon-pack-story",
+    "extra_h": "A misprinted sheet on purpose",
+    "extra_p": "A shadow in a second colour sits a little to one side of each symbol, the way a misprinted sheet would look. Along the lower edge of every coloured part runs a fine stipple of dots that gives the shading, and a thin cream line catches the light on the upper left.",
+    "title": "Fat Lines and Flat Inks: The Tattoo Art Icon Pack Story",
+    "subtitle": "Old-school flash sheet symbols with heavy black outlines, flat inks and an off register colour shadow on aged parchment.",
+    "description": "Tattoo Art: 3,300+ old-school flash icons with fat black outlines, flat inks and stipple shading on parchment tiles in a black frame.",
+    "intro": "Tattoo Art redraws the home screen as a wall of old-school flash sheets. More than 3,300 symbols come with a fat black outline, flat red, teal, mustard and jade inks and a colour shadow sitting just off register behind each one.",
+    "style_h": "Fat black outlines",
+    "style_p": "Each symbol is wrapped in one heavy black line, and a thin black line separates every coloured part from the next. The outline is thick on purpose, so at dock size the icon still reads like a stamp and the flat colours inside stay clean.",
+    "make_h": "Parchment in a black frame",
+    "make_p": "Every symbol stands on a tile of aged parchment with a black double frame. Choose between corner sparkles, a stipple vignette or fans of ink rays. Each app gets the ink nearest its colour and a design suited to what it does.",
+    "colours": "a palette of flat flash inks, led by red, teal, mustard and jade, with a matching ink picked for each app",
+    "tile": "parchment tile",
+    "wall_h": "A whole wall of flash",
+    "wall_p": "The app has wallpapers and live wallpapers in the same flash sheet style, and more are coming. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "stickers",
+      "stained"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "risoprint": {
+    "slug": "retro-print-riso-icon-pack-story",
+    "extra_h": "How the inks behave",
+    "extra_p": "One ink carries the colour of the app, a second draws the line around each part and the halftone shade along the lower right, and a third marks the accents and the pattern on the tile. Each layer sits a hair off the others and prints a little uneven, with a few tiny dropouts, so no two icons look stamped from the same plate.",
+    "title": "Two Inks and a Third by Accident: The Retro Print Icon Pack Story",
+    "subtitle": "Symbols printed in two or three soft fluorescent inks on cream paper, multiplying into a third colour where they overlap.",
+    "description": "Retro Print: 3,300+ risograph style icons in fluorescent inks on cream paper, with halftone dots and misregistered layers.",
+    "intro": "Retro Print prints the home screen like a risograph poster. More than 3,300 symbols are laid down in two or three soft fluorescent inks on cream paper, and where the inks overlap they multiply into a third colour, never quite lining up.",
+    "style_h": "Paper, dots and grain",
+    "style_p": "Halftone dots are sized so that they melt into a tone at dock size, while the grain of the cream paper shows through underneath. Up close you can see the dots and the misregistered edges.",
+    "make_h": "A soft glow where inks meet",
+    "make_p": "The overlap between two inks gives a third colour and a soft glow along the join. Three printed tiles are mixed through the grid: a halftone sun, a halftone field creeping in from the corner and a ring with registration crosses.",
+    "colours": "ink sets of two or three fluorescent colours on cream paper, with the set nearest to each app picked automatically",
+    "tile": "printed paper tile",
+    "wall_h": "Posters for the screen",
+    "wall_p": "Wallpapers and live wallpapers in the same printed poster style come with the app, with more planned. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "stickers",
+      "origami"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "popcomic": {
+    "slug": "pop-art-comic-icon-pack-story",
+    "extra_h": "A page full of panels",
+    "extra_p": "The tile is a flat field of colour in a thick black frame, and the colour follows the colour of each app. Choose a starburst, big ben-day dots or diagonal speed stripes. Every app takes the colour closest to its own, with a symbol suited to its job, so the grid reads like a page of panels.",
+    "title": "Black Ink and Ben-Day Dots: The Pop Art Icon Pack Story",
+    "subtitle": "Comic book symbols with a fat ink outline, flat vivid colours and a hard black shadow, with no gradient anywhere.",
+    "description": "Pop Art: 3,300+ comic book icons with fat black ink, flat vivid colours, ben-day dots and hard shadows.",
+    "intro": "Pop Art prints the home screen as a page of a comic book. More than 3,300 symbols are drawn with a fat black ink outline, flat vivid colours and a hard black shadow knocked slightly off to one side.",
+    "style_h": "No gradient anywhere",
+    "style_p": "Every colour in the set is flat. Shading comes from ben-day dots in a darker tone along the lower right edge of each symbol, and a white gloss stroke flashes at the upper left.",
+    "make_h": "Ink between the parts",
+    "make_p": "A line of ink runs between the parts of every symbol, so even at dock size each icon stays sharp like a comic panel. The hard shadow sits just off to one side and gives the symbol a printed, slightly raised feel.",
+    "colours": "vivid flat comic colours, with the one closest to each app picked automatically",
+    "tile": "flat colour tile in a thick black frame",
+    "wall_h": "Splash pages",
+    "wall_p": "The app includes wallpapers and live wallpapers in the same comic book style, and more are on the way. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "stickers",
+      "pixel"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "dreamsky": {
+    "slug": "dream-world-pastel-sky-icon-pack-story",
+    "extra_h": "Glow, not gloss",
+    "extra_p": "Nothing here is shiny. The surfaces stay flat and smooth, and the light comes from a gentle glow instead: a soft tinted shadow and a pale halo around every symbol keep white shapes readable on a light sky, even at dock size. The little stars keep their distance, so they never nibble at a silhouette.",
+    "title": "One Sky at Three Hours: The Dream World Icon Pack Story",
+    "subtitle": "Soft white symbols floating over pastel sky gradients with cloud banks and sparkle stars, in dawn, dusk and drift scenes.",
+    "description": "Dream World: 3,300+ glowing white icons over pastel sky gradients with cloud banks, sparkle stars and three scenes.",
+    "intro": "Dream World sends the home screen drifting off to a pastel sky. Over 3,300 white symbols glow softly, each one floating over a smooth gradient that is deep at the top and melts into a pale shimmer at the bottom.",
+    "style_h": "A gradient that melts",
+    "style_p": "The tile is a smooth gradient with cloud banks along the lower edge and a few sparkle stars scattered around. Every symbol is white with a pale halo, which keeps it clear against even the lightest sky.",
+    "make_h": "Dawn, dusk and drift",
+    "make_p": "Dawn has a low bank of clouds and a sun glow in the top corner, dusk lets the clouds climb up from the left under a moon glow, and drift stretches two cloud bands across the tile and adds extra stars. They take turns across the grid, so the screen feels like one sky seen at different hours.",
+    "colours": "eleven sky shades: sky blue, bubblegum, butter, meadow, rosewater, lilac, lagoon, mist, peach and seafoam, plus a midnight sky with white stars",
+    "tile": "sky gradient tile",
+    "wall_h": "The same sky, bigger",
+    "wall_p": "Wallpapers and live wallpapers in the same pastel sky come with the app, with more planned. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "cloudpets",
+      "skyisland"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "candypop": {
+    "slug": "candy-pop-glossy-icon-pack-story",
+    "extra_h": "Sprinkles that keep their distance",
+    "extra_p": "Plain tiles carry just a few sprinkles, confetti tiles are packed with them and dot tiles add a polka dot field. The sprinkles are little capsules with a shadow and a highlight stripe, and they always keep clear of the symbol. They are mixed across the grid, so the screen looks like a shelf of sweets.",
+    "title": "A Shelf of Sweets: The Candy Pop Icon Pack Story",
+    "subtitle": "Glossy white porcelain symbols on bright pastel candy tiles with a white inner rim and a scatter of colourful sprinkles.",
+    "description": "Candy Pop: 3,300+ glossy porcelain icons on pastel candy tiles with sprinkles, confetti and polka dots.",
+    "intro": "Candy Pop turns the home screen into a sweet counter. Over 3,300 symbols are made of glossy white porcelain, each one sitting on a bright pastel candy tile with a white inner rim and a scatter of colourful sprinkles.",
+    "style_h": "Shiny like fresh ceramic",
+    "style_p": "Every glyph is a plump little ceramic piece with a sharp highlight, a window reflection, a touch of bounce light and a cooler shade on the far side. A tight shadow and a thin tinted outline keep white shapes readable on a pastel tile, even at dock size.",
+    "make_h": "Candy bright details",
+    "make_p": "Parts of a symbol that carry a colour turn candy bright, so each shape stays easy to recognise. Apps are matched with the candy nearest their own hue and wear a glyph that suits their job.",
+    "colours": "eleven candy colours: bluebell, bubblegum, lemon, mint chip, strawberry, grape, lagoon, marshmallow, tangerine and pistachio, plus a dark liquorice tile",
+    "tile": "candy tile",
+    "wall_h": "A sweeter background",
+    "wall_p": "The app has wallpapers and live wallpapers in the same glossy candy style, and more are coming. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "gems",
+      "kawaii"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "hardcandy": {
+    "slug": "candy-world-boiled-sweets-icon-pack-story",
+    "extra_h": "Peppermint white and plate stays plain",
+    "extra_p": "Light parts of a symbol turn milky white with coloured stripes, like a peppermint, and a symbol sitting on a big plate keeps plain white so it still reads against the swirl. Every sweet also throws a glow in its own flavour onto the tile.",
+    "title": "A Jar of Boiled Sweets: The Candy World Icon Pack Story",
+    "subtitle": "Glassy, striped hard candy symbols with see-through middles, sharp highlights and a dusting of sugar crystals.",
+    "description": "Candy World: 3,300+ glassy boiled sweet icons with swirled stripes, see-through glow and sugar crystals on pale tiles.",
+    "intro": "Candy World fills the home screen like a jar of boiled sweets. Over 3,300 symbols become glassy, striped hard candy: the colour deepens towards the thin edges, glows in the see-through middle and swirls round in stripes.",
+    "style_h": "See-through sweets",
+    "style_p": "Each glyph is blown up like one single sweet. Thin parts glow darker, the fat middle lets light through, and a faint caustic gathers on the side away from the lamp. Sharp window highlights and a dusting of sugar crystals sit on top.",
+    "make_h": "Three ways to wrap it",
+    "make_p": "The tile behind the sweet is pale. One version has sugar dots in the corners with a very fine stripe, another has wide candy cane stripes and a third is covered in a dense sugar speckle. Each one pops up here and there on the grid.",
+    "colours": "eleven flavours: blueberry, raspberry, lemon, lime, cherry, grape, spearmint, coconut, orange, melon and cola, with coconut and cola deliberately muted",
+    "tile": "pale sugar tile",
+    "wall_h": "Sweets by the screenful",
+    "wall_p": "Wallpapers and live wallpapers in the same boiled sweet style come with the app, with more planned. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "gems",
+      "chrome"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "coloraura": {
+    "slug": "color-aura-gradient-glow-icon-pack-story",
+    "extra_h": "No two auroras alike",
+    "extra_p": "The colours of every tile are nudged a little differently, so neighbours never match exactly. Three flows are mixed across the grid: colour that drifts sideways, colour that swirls around the symbol and colour that gathers in one corner. The leading hue of each tile is picked to match its app, so a green app glows green and a red one glows ember.",
+    "title": "A Pillow of Light: The Color Aura Icon Pack Story",
+    "subtitle": "Soft white symbols floating on a smooth four colour gradient, with a gentle halo and a tinted shadow underneath.",
+    "description": "Color Aura: 3,300+ soft white icons on four colour aurora gradients with a halo and a tinted shadow.",
+    "intro": "Color Aura gives every app its own aurora. More than 3,300 soft white symbols float on a smooth gradient where four colours melt into each other, with a gentle halo behind each symbol and a tinted shadow resting underneath.",
+    "style_h": "A rounded white cushion",
+    "style_p": "Every glyph is a rounded white cushion with a faint shine and a hint of the colours around it. The halo and the coloured shadow keep it crisp, so a symbol stays readable even when it is shrunk to dock size.",
+    "make_h": "Plates become smoked pads",
+    "make_p": "When an app's shape is a big plate or badge, it turns into a smoked, tinted pad, so the white never disappears into a pale patch. Rich, deep tones were chosen so white reads on every tile.",
+    "colours": "eleven aurora colours: azure, orchid, sunbeam, meadow, ember, violet, lagoon, mist, coral and seafoam, plus a dark graphite aurora",
+    "tile": "aurora gradient tile",
+    "wall_h": "Gradients for the whole screen",
+    "wall_p": "The app includes wallpapers and live wallpapers in the same gradient glow, and more are on the way. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "neon",
+      "hologram"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "carrara": {
+    "slug": "royal-stone-marble-icon-pack-story",
+    "extra_h": "Gold keeps the inlay apart",
+    "extra_p": "A fine gold line separates each inlay from the white, so even a pale symbol stands out. A big plate behind a symbol turns into a solid stone pad, and the details on top become white marble inlays. A second gold line runs around the tile like a border.",
+    "title": "A Palace Floor in Your Pocket: The Royal Stone Icon Pack Story",
+    "subtitle": "Dark polished jewel stone symbols set into white marble tiles, each traced by a fine gold line.",
+    "description": "Royal Stone: 3,300+ jewel stone icons inlaid in white marble with gold keylines, in three vein layouts.",
+    "intro": "Royal Stone lays every app into a palace floor. Over 3,300 symbols are cut from dark, polished jewel stone and set into a white marble tile, each one traced by a fine gold line.",
+    "style_h": "Stone set in stone",
+    "style_p": "The marble is veined differently on every tile, and the jewel stone has veins of its own plus a soft polished sweep of light.",
+    "make_h": "Three ways of veining",
+    "make_p": "Three vein layouts alternate across the grid: classic, crossing and clouded. The veins are kept soft and wide on purpose, so they read as marble rather than cracks and the home screen stays calm instead of busy.",
+    "colours": "eleven jewel stones: lapis, rhodonite, citrine, malachite, rosso, amethyst, aquamarine, granite, sienna and jade, plus a near black nero",
+    "tile": "white marble tile",
+    "wall_h": "Marble halls on the lock screen",
+    "wall_p": "Wallpapers and live wallpapers in the same marble and gold style come with the app, with more planned. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "gems",
+      "platinum"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
+  },
+  "silvergold": {
+    "slug": "silver-gold-metal-icon-pack-story",
+    "extra_h": "Plates that take turns",
+    "extra_p": "Three plates are mixed across the grid. One is plain brushed silver, one has four small copper rivets in the corners, and one is a sunburst dial with its grain fanning out from the centre like a watch face. Together they keep a full screen from looking like a row of identical coins.",
+    "title": "Three Metals, One Tile: The Silver Gold Icon Pack Story",
+    "subtitle": "Mirror gold symbols on brushed silver plates inside a polished copper ring, with a studio reflection and a thick bevel.",
+    "description": "Silver Gold: 3,300+ polished gold icons on brushed silver plates with a copper ring, in eleven alloys.",
+    "intro": "Silver Gold turns the home screen into a jeweller's tray. More than 3,300 symbols are cast in polished gold, each one set on a brushed silver plate inside a thin ring of copper, with a bright studio reflection and a thick bevel catching the light.",
+    "style_h": "Gold, silver and copper together",
+    "style_p": "The symbol is a mirror gold that reflects a soft studio sky, the plate behind it is silver with a fine horizontal brushing and a faint diagonal sheen, and a polished copper ring runs around the edge like a setting.",
+    "make_h": "Small parts in other metals",
+    "make_p": "Some symbols carry copper and silver parts next to the gold, so small details such as a key tooth or a crown band still read at dock size. Nothing is engraved and nothing is stamped, the metal stays clean.",
+    "colours": "eleven alloys: yellow gold, rose gold, sapphire, emerald, ruby, amethyst, lagoon, white gold, amber and jade, plus a dark graphite",
+    "tile": "brushed silver plate",
+    "wall_h": "Metal for the background",
+    "wall_p": "The app has wallpapers and live wallpapers in the same polished metal style, and more are coming. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "related": [
+      "goldbullion",
+      "platinum"
+    ],
+    "wave": 7,
+    "date": "2026-12-20"
   }
 }

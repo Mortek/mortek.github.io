@@ -79,7 +79,7 @@ def pack_info(pack):
 
 
 def fig(pack, slot, name, caption):
-    if (pack in ip_common.WAVE5 or pack in ip_common.WAVE6) and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
+    if (pack in ip_common.WAVE5 or pack in ip_common.WAVE6 or pack in ip_common.WAVE7) and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
         return ""  # wave 5 packs have no screenshots yet: no figure instead of a broken image
     b = f"../apps/icon-packs/{pack}/shots/{slot}"
     alt = f"{name}, {SHOT_ALT[slot]}"
@@ -136,7 +136,8 @@ def build_post(pack, p, posts, name, play):
     short = name.split(":")[0]
     live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
     wave = bool(p.get("wave"))
-    w6 = pack in ip_common.WAVE6
+    w6 = pack in ip_common.WAVE6 or pack in ip_common.WAVE7
+    n_icons = "3,300+" if pack in ip_common.WAVE7 else "2,900+"
     live_now = is_live(pack)
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
@@ -172,7 +173,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>2,900+ generic icons in one style, in {esc(p["colours"])}.</li>
+<li>{n_icons}{" generic" if pack in ip_common.WAVE6 else ""} icons in one style, in {esc(p["colours"])}.</li>
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet.</li>
 <li>Search across the whole set, and an icon request screen that only goes online when you tap Send.</li>
 <li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE}.</li>
@@ -295,7 +296,7 @@ def build_post(pack, p, posts, name, play):
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. If an icon you need is missing, send us a request from the app and we will see what we can do.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
     if wave and not live_now:
-        cta_text = (f"2,900+ icons and matching wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription." if w6
+        cta_text = (f"{n_icons} icons and matching wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription." if w6
                     else f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription.")
         cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
     else:
@@ -421,6 +422,8 @@ def refresh_old_figures(skip_slugs=()):
 
 def main():
     posts = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
+    # wave 7 posts wait until the pack page exists (the page title is the pack name)
+    posts = {k: v for k, v in posts.items() if not (k in ip_common.WAVE7 and not os.path.exists(f"{k}-icon-pack.html"))}
     for p in posts.values():
         if p.get("modern") and UPDATE_LIVE:
             p["description"] = p["description_update"]

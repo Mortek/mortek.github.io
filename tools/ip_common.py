@@ -34,10 +34,16 @@ WAVE6 = ["decofan", "tangram", "datum", "sealwax", "rakedsand", "radiograph", "a
          "slowmelt", "intaglio"]
 WAVE6_DATE = "2026-12-13"
 
-NEW_WAVES = WAVE4 + WAVE5 + WAVE6
+# Wave 7 (December 2026): not on Google Play yet (coming soon pages), 3,300+ icons per the store listings, same
+# template as wave 6 (no brand note), screenshots v2.
+WAVE7 = ["cloudfluff", "feltworld", "plasticine", "neonaura", "cyberhud", "fineline", "tattooflash", "risoprint",
+         "popcomic", "dreamsky", "candypop", "hardcandy", "coloraura", "carrara", "silvergold"]
+WAVE7_DATE = "2026-12-20"
 
-# Packs whose screenshots live in out/screenshots_v2 (wave 6 plus the two wave 6 concepts moved to wave 5).
-SHOTS_V2_PACKS = set(WAVE6) | {"heatsignature", "wayfinder"}
+NEW_WAVES = WAVE4 + WAVE5 + WAVE6 + WAVE7
+
+# Packs whose screenshots live in out/screenshots_v2 (waves 6 and 7 plus the two wave 6 concepts moved to wave 5).
+SHOTS_V2_PACKS = set(WAVE6) | set(WAVE7) | {"heatsignature", "wayfinder"}
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
 LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"})  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
@@ -58,4 +64,4 @@ def live_pack_ids(site_dir):
     """The packs that count as live for blog extras: every pack page except the wave 5 packs (55 of 69)."""
     import glob, os
     ids = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob(os.path.join(site_dir, "*-icon-pack.html")))
-    return [p for p in ids if p not in WAVE5 and p not in WAVE6]
+    return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7]
