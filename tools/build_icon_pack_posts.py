@@ -423,7 +423,7 @@ def refresh_old_figures(skip_slugs=()):
 def main():
     posts = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
     # wave 7 posts wait until the pack page exists (the page title is the pack name)
-    posts = {k: v for k, v in posts.items() if not (k in ip_common.WAVE7 and not os.path.exists(f"{k}-icon-pack.html"))}
+    posts = {k: v for k, v in posts.items() if not ((k in ip_common.WAVE7 or v.get("wave") == 7) and not os.path.exists(f"{k}-icon-pack.html"))}
     for p in posts.values():
         if p.get("modern") and UPDATE_LIVE:
             p["description"] = p["description_update"]

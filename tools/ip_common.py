@@ -37,7 +37,7 @@ WAVE6_DATE = "2026-12-13"
 # Wave 7 (December 2026): not on Google Play yet (coming soon pages), 3,300+ icons per the store listings, same
 # template as wave 6 (no brand note), screenshots v2.
 WAVE7 = ["cloudfluff", "feltworld", "plasticine", "neonaura", "cyberhud", "fineline", "tattooflash", "risoprint",
-         "popcomic", "dreamsky", "candypop", "hardcandy", "coloraura", "carrara", "silvergold"]
+         "popcomic", "dreamsky", "candypop", "hardcandy", "coloraura", "carrara"]
 WAVE7_DATE = "2026-12-20"
 
 NEW_WAVES = WAVE4 + WAVE5 + WAVE6 + WAVE7
@@ -46,7 +46,8 @@ NEW_WAVES = WAVE4 + WAVE5 + WAVE6 + WAVE7
 SHOTS_V2_PACKS = set(WAVE6) | set(WAVE7) | {"heatsignature", "wayfinder"}
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
-LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"})  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
+WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", "rakedsand", "riverstone"]  # Play live 2026-12-21
+LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"}) | set(WAVE6_LIVE)  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
 
