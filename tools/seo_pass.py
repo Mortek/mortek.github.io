@@ -1,0 +1,567 @@
+#!/usr/bin/env python3
+"""SEO pass (run LAST, after the builders, enhance_pack_pages.py and blog_card_images.py; idempotent, writes a file
+only when its text changes):
+
+  packs   <pack>-icon-pack.html: title "<Name>: <Style> Icon Pack for Android | Mortek", meta description of 130 to 155
+          characters, true per-pack icon count (never 3,250+), JSON-LD (SoftwareApplication, VideoObject,
+          BreadcrumbList), the header trailer link and the iframe read the same video id (tools/pack_trailers.json),
+          a "who is it for" paragraph and a "similar packs" block (families in ip_common.FAMILIES).
+  hub     icon-packs.html: keyword title and description, family H2 sections, named anchors on the cards.
+  posts   blog/*.html: title at most 60 characters (no long suffix), description at most 160, true icon count, a
+          "Keep Reading" block with distinct posts of the same pack or game plus a sibling pack post.
+  games   game pages: Guides block with the 10 posts, JSON-LD (VideoGame, inLanguage, BreadcrumbList, VideoObject),
+          the trailer link follows tools/game_trailers.json.
+  other   terms/*/index.html noindex, blog.html head, stale counts on games-and-apps.html.
+No em dashes. Nothing is pushed."""
+import glob
+import html
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.chdir(ROOT)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402
+import build_icon_pack_pages as bp  # noqa: E402
+
+DOMAIN = "https://mortek.github.io"
+LANGS = ["de", "en", "es", "fr", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "vi", "zh", "zh-TW"]
+FACTS = json.load(open("tools/pack_facts.json", encoding="utf-8"))["packs"]
+TRAILERS = json.load(open("tools/pack_trailers.json"))
+GAME_TRAILERS = json.load(open("tools/game_trailers.json"))
+esc = html.escape
+CHANGED = []
+
+
+def rd(p):
+    with open(p, encoding="utf-8") as f:
+        return f.read()
+
+
+def save(p, old, new):
+    if new != old:
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(new)
+        CHANGED.append(p)
+
+
+def set_meta(t, key, value):
+    """Set content of <meta name|property="key" content="...">."""
+    return re.sub(r'(<meta (?:name|property)="%s" content=")[^"]*"' % re.escape(key), lambda m: m.group(1) + esc(value, quote=True) + '"', t, count=1)
+
+
+def jsonld_block(d):
+    return '<script type="application/ld+json">\n' + json.dumps(d, indent=2, ensure_ascii=False) + "\n</script>"
+
+
+def replace_ld(t, blocks):
+    """Remove every JSON-LD block of the head and write `blocks` before </head>."""
+    head_end = t.index("</head>")
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", t[:head_end], flags=re.S)
+    return head + "\n".join(blocks) + "\n" + t[head_end:]
+
+
+# ---------------------------------------------------------------------------------------------------------- titles
+def short_title(base, limit=60):
+    """At most `limit` characters; a short title gets ' | Mortek' when that still fits."""
+    base = re.sub(r"\s*\|\s*Mortek( Blog)?$", "", html.unescape(base)).strip()
+    if len(base) <= limit:
+        return base + " | Mortek" if len(base) + 9 <= limit else base
+    cut = base[:limit + 1]
+    cut = cut[: cut.rfind(" ")] if " " in cut else cut[:limit]
+    m = max(cut.rfind(":"), cut.rfind(","))
+    if m >= 32:
+        cut = cut[:m]
+    cut = cut.rstrip(" ,:;-")
+    stop = {"and", "or", "the", "a", "an", "of", "to", "for", "in", "on", "with", "vs", "who", "should", "is", "it", "your", "that", "from", "at", "by", "why", "how", "what"}
+    words = cut.split(" ")
+    while len(words) > 3 and words[-1].lower() in stop:
+        words.pop()
+    return " ".join(words).rstrip(" ,:;-")
+
+
+def trim_desc(d, limit=160, target=155):
+    d = html.unescape(d).strip()
+    if len(d) <= limit:
+        return d
+    cut = d[: target + 1]
+    s = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    if s >= 100:
+        return cut[: s + 1]
+    cut = cut[: cut.rfind(" ")]
+    cut = cut.rstrip(" ,:;-")
+    words = cut.split(" ")
+    while len(words) > 3 and words[-1].lower() in {"and", "or", "the", "a", "an", "of", "to", "for", "in", "on", "with", "your", "that", "from", "at", "by"}:
+        words.pop()
+    return " ".join(words).rstrip(" ,:;-") + "."
+
+
+# -------------------------------------------------------------------------------------------------------- pack pages
+def icon_count(pack):
+    if pack in ip_common.WAVE7:
+        return "3,300+"
+    if pack in ip_common.WAVE6:
+        return "2,900+"
+    return "3,100+" if pack == "kawaii" else "3,200+"
+
+
+def fix_count(t, n):
+    """The old 3,250 claim is too high (3,219 icons per pack): use the pack's true figure, with or without the plus."""
+    return re.sub(r"3,250(\+?)", lambda m: n if m.group(1) else n.rstrip("+"), t)
+
+
+def pack_names(t):
+    m = re.search(r"<h1>(.*?)</h1>", t, re.S)
+    txt = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+    if ": " in txt:
+        head, tail = txt.split(": ", 1)
+    else:
+        head, tail = re.sub(r" Icon Pack$", "", txt), ""
+    style = re.sub(r"\s*(Icons|Icon Pack)$", "", tail).strip()
+    return txt, head, style
+
+
+def seo_title(head, style):
+    mid = f"{head}: {style} Icon Pack" if style else f"{head} Icon Pack"
+    for cand in (f"{mid} for Android | Mortek", f"{mid} | Mortek", f"{mid} for Android", mid):
+        if len(cand) <= 60:
+            return cand
+    return mid
+
+
+SHORT_RE = re.compile(r"^(?:(?P<style>.*?) icon pack|Icon pack): (?P<n>[\d,]+\+) (?P<rest>.*?)(?: for Nova (?:&|and) Lawnchair)?\.?(?: No ads\.?)?$")
+
+
+def phrase(pack):
+    """Noun phrase after the icon count, from the store short text, e.g. 'soft frosted glass icons'."""
+    try:
+        short, _ = bp.read_listing(pack)
+    except Exception:
+        return None
+    m = SHORT_RE.match(short.strip())
+    if not m:
+        return None
+    rest = m.group("rest").strip().rstrip(".")
+    return rest if "icon" in rest else rest + " icons"
+
+
+def pack_desc(pack, head, phr, live):
+    n = icon_count(pack)
+    tail = "EUR 1,99, no ads." if live else "Coming soon, EUR 1,99, no ads."
+    cands = [
+        f"{head} icon pack for Android: {n} {phr}, matching wallpapers and 16 languages. Works with Nova and Lawnchair. {tail}",
+        f"{head} icon pack for Android: {n} {phr}, wallpapers, 16 languages. For Nova and Lawnchair. {tail}",
+        f"{head} icon pack: {n} {phr}, wallpapers, 16 languages. For Nova and Lawnchair. {tail}",
+        f"{head}: {n} {phr}, wallpapers, 16 languages. Nova and Lawnchair. {tail}",
+        f"{head}: {n} {phr}. 16 languages, Nova and Lawnchair. {tail}",
+    ]
+    for c in cands:
+        if 130 <= len(c) <= 155:
+            return c
+    ok = [c for c in cands if len(c) <= 155]
+    return ok[0] if ok else cands[-1]
+
+
+def family_of(pack):
+    for key, (name, packs) in ip_common.FAMILIES.items():
+        if pack in packs:
+            return key
+    raise KeyError(pack)
+
+
+def siblings(pack, n=4):
+    key = family_of(pack)
+    packs = ip_common.FAMILIES[key][1]
+    i = packs.index(pack)
+    order = [packs[(i + k) % len(packs)] for k in range(1, len(packs))]
+    live = [p for p in order if ip_common.is_live(p) and os.path.exists(f"{p}-icon-pack.html")]
+    return live[:n]
+
+
+_INFO = {}
+
+
+def info(pack):
+    """head, style, phrase of a pack from its page and the store text (cached)."""
+    if pack not in _INFO:
+        t = rd(f"{pack}-icon-pack.html")
+        txt, head, style = pack_names(t)
+        phr = phrase(pack)
+        if not phr:
+            m = re.search(r'name="description" content="[^"]*?: [\d,]+\+ ([^"]*?)(?: for Nova[^"]*)?"', t)
+            phr = (m.group(1) if m else "hand-made icons").rstrip(".")
+            phr = phr if "icon" in phr else phr + " icons"
+        _INFO[pack] = (txt, head, style, phr)
+    return _INFO[pack]
+
+
+def anchor(pack):
+    _, head, style, _ = info(pack)
+    return f"{head} {style} icon pack" if style else f"{head} icon pack"
+
+
+def who_para(pack, head, phr):
+    f = FACTS.get(pack, {})
+    n = icon_count(pack)
+    names = [x for x in (f.get("tile_colour_names") or []) if isinstance(x, str)]
+    tile = f.get("tile_name") or "tile"
+    tc = f.get("tile_colours")
+    sibs = siblings(pack, 2)
+    cmp_ = ""
+    if len(sibs) >= 2:
+        cmp_ = f" If you are still deciding, compare it with {anchor(sibs[0])} and {anchor(sibs[1])} below."
+    colours = ""
+    if names and tc:
+        colours = f" The {tile} behind each icon comes in {tc} colours, such as {', '.join(names[:3])}."
+    v = sum(map(ord, pack)) % 3
+    if v == 0:
+        return (f"{head} is for people who want {phr} on the home screen, in the app drawer and in folders. "
+                f"It covers {n} icons, so even rarely used apps are themed.{colours} "
+                f"Pick it when you would rather have one clear look than a mix of styles.{cmp_}")
+    if v == 1:
+        return (f"Choose {head} if you like {phr}. The pack has {n} icons, matching premium and live wallpapers and an app in 16 languages.{colours} "
+                f"It suits anyone with a launcher that takes icon packs and a phone that should look like one idea.{cmp_}")
+    return (f"This pack fits a home screen built around {phr}. With {n} icons it also reaches the apps most packs skip.{colours} "
+            f"It is a one-time purchase with no ads, so it is a good first icon pack as well as a fresh look for a phone you already tweaked.{cmp_}")
+
+
+def ip_seo_block(pack):
+    txt, head, style, phr = info(pack)
+    fam_key = family_of(pack)
+    fam_name = ip_common.FAMILIES[fam_key][0]
+    sibs = siblings(pack)
+    cards = "\n".join(
+        f'      <a href="{p}-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>{esc(anchor(p))}</h4></a>' for p in sibs)
+    return f'''  <!-- ip-seo:begin -->
+  <section class="fade-in ip-who">
+    <h2>Who is {esc(head)} for?</h2>
+    <p>{esc(who_para(pack, head, phr))}</p>
+  </section>
+  <section class="ip-posts ip-similar fade-in" aria-label="Similar icon packs">
+    <h2>More {esc(fam_name.lower())} icon packs</h2>
+    <div class="related-grid">
+{cards}
+    </div>
+  </section>
+  <!-- ip-seo:end -->'''
+
+
+def pack_ld(pack, t, title_name, desc, live, vid, phr):
+    old = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S).group(1))
+    page = f"{DOMAIN}/{pack}-icon-pack.html"
+    f = FACTS.get(pack, {})
+    play = ip_common.PLAY_URL + pack
+    app = {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": old.get("name", title_name),
+        "operatingSystem": "Android",
+        "applicationCategory": "MobileApplication",
+        "description": desc,
+        "url": page,
+        "image": old.get("image"),
+    }
+    if old.get("screenshot"):
+        app["screenshot"] = old["screenshot"]
+    app["inLanguage"] = LANGS
+    if live and f.get("version_name"):
+        app["softwareVersion"] = f["version_name"]
+    date = f.get("legacy_date") or (ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else ip_common.WAVE4_DATE)
+    app["datePublished"] = date
+    offer = {"@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" if live else "https://schema.org/PreOrder"}
+    if live:
+        offer["url"] = play
+        app["downloadUrl"] = play
+    app["offers"] = offer
+    app["author"] = {"@type": "Organization", "name": "Mortek"}
+    blocks = [jsonld_block(app)]
+    if vid:
+        up = "2026-12-22" if pack in ip_common.WAVE7 else "2026-12-21" if pack in ip_common.WAVE6 else "2026-12-13"
+        blocks.append(jsonld_block({
+            "@context": "https://schema.org", "@type": "VideoObject",
+            "name": f"{app['name']} trailer",
+            "description": f"Trailer for {info(pack)[1]}, an Android icon pack with {phr}.",
+            "thumbnailUrl": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", "uploadDate": up,
+            "embedUrl": f"https://www.youtube.com/embed/{vid}", "contentUrl": f"https://www.youtube.com/watch?v={vid}"}))
+    blocks.append(jsonld_block({
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Icon packs", "item": DOMAIN + "/icon-packs.html"},
+            {"@type": "ListItem", "position": 3, "name": app["name"], "item": page}]}))
+    return blocks
+
+
+def pack_pass(pack):
+    path = f"{pack}-icon-pack.html"
+    t = o = rd(path)
+    live = ip_common.is_live(pack)
+    txt, head, style, phr = info(pack)
+    title = seo_title(head, style)
+    desc = pack_desc(pack, head, phr, live)
+    t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", t, count=1)
+    t = set_meta(t, "og:title", title)
+    t = set_meta(t, "twitter:title", title)
+    for k in ("description", "og:description", "twitter:description"):
+        t = set_meta(t, k, desc)
+    n = icon_count(pack)
+    t = fix_count(t, n)
+    if pack == "kawaii":
+        t = t.replace("3,200+", "3,100+")
+    vid = TRAILERS.get(pack)
+    if vid:
+        t = re.sub(r'(<a href="https://youtu\.be/)[^"]+(" target="_blank" rel="noopener"[^>]*>Watch the trailer on YouTube</a>)', lambda m: m.group(1) + vid + m.group(2), t)
+        t = re.sub(r'(youtube-nocookie\.com/embed/)[^"?]+', lambda m: m.group(1) + vid, t)
+    t = replace_ld(t, pack_ld(pack, t, txt, desc, live, vid, phr))
+    t = re.sub(r"  <!-- ip-seo:begin -->.*?<!-- ip-seo:end -->\n?", "", t, flags=re.S)
+    t = t.replace("<!-- ip-extra:end -->\n", "<!-- ip-extra:end -->\n" + ip_seo_block(pack) + "\n", 1)
+    save(path, o, t)
+
+
+# --------------------------------------------------------------------------------------------------- posts and games
+def load_owner():
+    owner, game_of = {}, {}
+    for f in glob.glob("posts-src/*/*/*.json") + glob.glob("posts-src/*/*.json"):
+        try:
+            d = json.load(open(f, encoding="utf-8"))
+        except Exception:
+            continue
+        if os.path.basename(f) == "posts.json" and isinstance(d, dict):
+            for pk, x in d.items():
+                if isinstance(x, dict) and x.get("slug"):
+                    owner.setdefault(x["slug"], pk)
+            continue
+        for x in (d if isinstance(d, list) else [d]):
+            if isinstance(x, dict) and x.get("slug") and x.get("pack"):
+                owner.setdefault(x["slug"], x["pack"])
+    for g in os.listdir("posts-src"):
+        if os.path.exists(f"{g}.html") and not g.startswith(("book-", "icon-pack")):
+            for f in glob.glob(f"posts-src/{g}/*.json"):
+                game_of[os.path.basename(f)[:-5]] = g
+    return owner, game_of
+
+
+def post_info(slug):
+    t = rd(f"blog/{slug}.html")
+    h1 = re.search(r"<h1>(.*?)</h1>", t, re.S)
+    return html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else slug
+
+
+BLOG = rd("blog.html")
+
+
+def badge_of(slug):
+    m = re.search(r'<a href="blog/%s\.html" class="article-card[^>]*>\s*(?:<img[^>]*>\s*)?<span class="article-badge">(.*?)</span>' % re.escape(slug), BLOG)
+    return m.group(1) if m else "Blog"
+
+
+def related_cards(slugs):
+    return "\n".join(f'      <a href="{s}.html" class="related-card"><span class="related-badge">{esc(badge_of(s))}</span><h4>{esc(post_info(s))}</h4></a>' for s in slugs)
+
+
+def posts_pass():
+    owner, game_of = load_owner()
+    group = {}
+    for s, p in owner.items():
+        if os.path.exists(f"blog/{s}.html"):
+            group.setdefault(("pack", p), []).append(s)
+    for s, g in game_of.items():
+        if os.path.exists(f"blog/{s}.html"):
+            group.setdefault(("game", g), []).append(s)
+    for k in group:
+        group[k].sort(key=lambda s: (not s.endswith("-story"), s))
+    for path in sorted(glob.glob("blog/*.html")):
+        slug = os.path.basename(path)[:-5]
+        t = o = rd(path)
+        m = re.search(r"<title>(.*?)</title>", t)
+        if not m:
+            continue
+        title = short_title(m.group(1))
+        t = re.sub(r"<title>.*?</title>", lambda _m: f"<title>{esc(title)}</title>", t, count=1)
+        t = set_meta(t, "og:title", title)
+        t = set_meta(t, "twitter:title", title)
+        dm = re.search(r'<meta name="description" content="([^"]*)"', t)
+        if dm:
+            nd = trim_desc(dm.group(1))
+            for k in ("description", "og:description", "twitter:description"):
+                t = set_meta(t, k, nd)
+        pm = re.search(r'\.\./([a-z0-9]+)-icon-pack\.html', t)
+        pack = owner.get(slug) or (pm.group(1) if pm else None)
+        t = fix_count(t, icon_count(pack) if pack else "3,200+")
+        key = ("pack", owner[slug]) if slug in owner else ("game", game_of[slug]) if slug in game_of else None
+        if key and key in group and "related-posts" in t:
+            mine = group[key]
+            others = [s for s in mine if s != slug]
+            i = mine.index(slug) if slug in mine else 0
+            pick = [mine[(i + k) % len(mine)] for k in range(1, len(mine))][:3] if len(mine) > 1 else []
+            if key[0] == "pack":
+                for sp in siblings(key[1], 2):
+                    st = [s for s in group.get(("pack", sp), []) if s.endswith("-story")] or group.get(("pack", sp), [])
+                    if st and st[0] not in pick:
+                        pick.append(st[0])
+                        break
+            if key[0] == "game":
+                guides_for = key[1]
+            if pick:
+                block = ('  <div class="related-posts">\n    <h3>Keep Reading</h3>\n    <div class="related-grid">\n'
+                         + related_cards(pick) + '\n    </div>\n  </div>')
+                t = re.sub(r'  <div class="related-posts">.*?</div>\s*</div>', lambda _m: block, t, count=1, flags=re.S)
+        save(path, o, t)
+
+
+GAMES = ["capy-kingdom", "crypto-mining-tycoon", "crystal-garden", "prism-bastion", "stardust-quarry", "tiny-legion", "tower-defense-kingdom", "void-swarm"]
+
+
+def game_pass():
+    owner, game_of = load_owner()
+    for g in GAMES:
+        path = f"{g}.html"
+        if not os.path.exists(path):
+            continue
+        t = o = rd(path)
+        vid = GAME_TRAILERS.get(g)
+        txt = html.unescape(re.sub(r"<[^>]+>", "", re.search(r"<h1>(.*?)</h1>", t, re.S).group(1))).strip()
+        if vid:
+            t = re.sub(r'(<a href="https://www\.youtube\.com/watch\?v=)[^"]+(" target="_blank" rel="noopener"[^>]*>Trailer</a>)', lambda m: m.group(1) + vid + m.group(2), t)
+            t = re.sub(r'(youtube-nocookie\.com/embed/)[^"?]+', lambda m: m.group(1) + vid, t)
+        tm = re.search(r"<title>(.*?)</title>", t)
+        if tm and "|" in tm.group(1):
+            t = t.replace(tm.group(0), "<title>" + tm.group(1).replace(" | Mortek", " - Mortek") + "</title>", 1)
+        # JSON-LD
+        blocks_raw = re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
+        app = json.loads(blocks_raw[0])
+        nested = app.pop("video", None)
+        app["@type"] = ["SoftwareApplication", "VideoGame"]
+        page = f"{DOMAIN}/{g}.html"
+        play = app.get("url") if "play.google.com" in app.get("url", "") else None
+        if play:
+            app["downloadUrl"] = play
+            app["offers"]["url"] = play
+        app["url"] = page
+        app["inLanguage"] = LANGS
+        blocks = [jsonld_block(app)]
+        if vid:
+            up = (nested or {}).get("uploadDate", "2026-12-13")
+            name = app.get("name", txt)
+            blocks.append(jsonld_block({
+                "@context": "https://schema.org", "@type": "VideoObject", "name": f"{name} official trailer",
+                "description": (nested or {}).get("description", f"Official trailer for {name}, an Android game by Mortek."),
+                "thumbnailUrl": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", "uploadDate": up,
+                "embedUrl": f"https://www.youtube.com/embed/{vid}", "contentUrl": f"https://www.youtube.com/watch?v={vid}"}))
+        blocks.append(jsonld_block({
+            "@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Games and apps", "item": DOMAIN + "/games-and-apps.html"},
+                {"@type": "ListItem", "position": 3, "name": app.get("name", txt), "item": page}]}))
+        t = replace_ld(t, blocks)
+        # Guides block
+        slugs = sorted((s for s, gg in game_of.items() if gg == g and os.path.exists(f"blog/{s}.html")), key=lambda s: (not s.endswith("-story"), s))
+        t = re.sub(r"[ \t]*<!-- game-guides:begin -->.*?<!-- game-guides:end -->\n?", "", t, flags=re.S)
+        if slugs:
+            cards = "\n".join(f'      <a href="blog/{s}.html" class="related-card"><span class="related-badge">{esc(badge_of(s))}</span><h4>{esc(post_info(s))}</h4></a>' for s in slugs)
+            gb = (f'  <!-- game-guides:begin -->\n  <section class="ip-posts fade-in" aria-label="Guides">\n    <h2>{esc(txt.split(":")[0])} guides</h2>\n'
+                  f'    <div class="related-grid">\n{cards}\n    </div>\n  </section>\n  <!-- game-guides:end -->\n')
+            t = t.replace("</main>", gb + "</main>", 1)
+        save(path, o, t)
+
+
+# --------------------------------------------------------------------------------------------------------- hub etc
+def live_count():
+    return sum(1 for f in glob.glob("*-icon-pack.html") if ip_common.is_live(f[: -len("-icon-pack.html")]))
+
+
+def hub_pass():
+    path = "icon-packs.html"
+    t = o = rd(path)
+    n = live_count()
+    title = f"{n} Android Icon Packs for Nova, Lawnchair and More | Mortek"
+    desc = f"{n} Android icon packs by Mortek with 2,900 to 3,300 icons each, matching wallpapers and 16 languages. Works with Nova and Lawnchair. EUR 1,99 one time, no ads."
+    t = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", t, count=1)
+    for k in ("og:title", "twitter:title"):
+        t = set_meta(t, k, title)
+    for k in ("description", "og:description", "twitter:description"):
+        t = set_meta(t, k, desc)
+    t = re.sub(r'("description": ")Android icon packs by Mortek[^"]*"', lambda m: m.group(1) + desc.replace('"', "'") + '"', t, count=1)
+    t = t.replace("<b>3,250+</b> icons per pack", "<b>2,900+</b> icons per pack").replace("3,250+ icons each", "2,900 to 3,300 icons each")
+    # cards -> family sections
+    cards = {}
+    for m in re.finditer(r'    <article class="ip-card">\n.*?\n    </article>\n', t, re.S):
+        pk = re.search(r'href="([a-z0-9]+)-icon-pack\.html"', m.group(0)).group(1)
+        cards[pk] = m.group(0)
+    if cards:
+        # keep the live-cards staging grid (the hub builder adds new cards there) and drop old family sections
+        t = re.sub(r"\n  <!-- FAMILIES:begin -->.*?<!-- FAMILIES:end -->\n", "", t, flags=re.S)
+        t = re.sub(r'    <article class="ip-card">\n.*?\n    </article>\n', "", t, flags=re.S)
+        secs, nav = [], []
+        for key, (name, packs) in ip_common.FAMILIES.items():
+            inner = []
+            for pk in packs:
+                c = cards.get(pk)
+                if not c:
+                    continue
+                c = c.replace("<h2>", '<h3 style="font-size:1.1em;color:#fff;margin-bottom:6px">').replace("</h2>", "</h3>", 1)
+                inner.append(c)
+            if not inner:
+                continue
+            nav.append(f'<a href="#{key}">{esc(name)}</a>')
+            secs.append(f'  <section class="ip-family" id="{key}">\n    <h2 style="text-align:center;margin:40px 0 16px">{esc(name)} icon packs</h2>\n    <div class="ip-grid">\n' + "".join(inner) + "    </div>\n  </section>\n")
+        navp = '  <p class="ip-fam-nav" style="text-align:center;line-height:2">Browse by style: ' + " &middot; ".join(nav) + "</p>\n"
+        block = "\n  <!-- FAMILIES:begin -->\n" + navp + "".join(secs) + "  <!-- FAMILIES:end -->\n"
+        end = t.index("<!-- /LIVE-CARDS -->")
+        end = t.index("</div>\n", end) + len("</div>\n")
+        t = t[:end] + block + t[end:]
+    # named anchors on the cards
+    def named(m):
+        pk = m.group(1)
+        try:
+            return f'<a class="ip-details" href="{pk}-icon-pack.html">{esc(info(pk)[1])} icon pack</a>'
+        except Exception:
+            return m.group(0)
+    t = re.sub(r'<a class="ip-details" href="([a-z0-9]+)-icon-pack\.html">(?:Details|[^<]* icon pack)</a>', named, t)
+    save(path, o, t)
+
+
+def other_pass():
+    n = live_count()
+    p = "games-and-apps.html"
+    t = o = rd(p)
+    t = re.sub(r"\b\d+ icon packs", f"{n} icon packs", t)
+    t = fix_count(t, "3,200+")
+    save(p, o, t)
+    p = "index.html"
+    t = o = rd(p)
+    t = re.sub(r"\b\d+ (hand-made icon packs|Android icon packs)", lambda m: f"{n} {m.group(1)}", t)
+    t = re.sub(r"all \d+ Android icon packs", f"all {n} Android icon packs", t)
+    save(p, o, t)
+    p = "blog.html"
+    t = o = rd(p)
+    t = fix_count(t, "3,200+")
+    title = "Blog: Android Icon Pack Guides, Game Tips and Books | Mortek"
+    desc = "Guides for Android icon packs and Nova or Lawnchair setup, tips for our idle games and articles on mindset and habits from the Clarity Series books."
+    t = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", t, count=1)
+    for k in ("og:title", "twitter:title"):
+        t = set_meta(t, k, title)
+    for k in ("description", "og:description", "twitter:description"):
+        t = set_meta(t, k, desc)
+    save(p, o, t)
+    robots = '<meta name="robots" content="noindex,follow">'
+    for p in glob.glob("terms/**/index.html", recursive=True):
+        t = o = rd(p)
+        if "noindex" not in t:
+            t = t.replace("</head>", robots + "\n</head>", 1)
+        save(p, o, t)
+
+
+if __name__ == "__main__":
+    miss = [f[: -len("-icon-pack.html")] for f in glob.glob("*-icon-pack.html") if not any(f[: -len("-icon-pack.html")] in v[1] for v in ip_common.FAMILIES.values())]
+    assert not miss, f"packs without a family: {miss}"
+    for f in sorted(glob.glob("*-icon-pack.html")):
+        pack_pass(f[: -len("-icon-pack.html")])
+    hub_pass()
+    posts_pass()
+    game_pass()
+    other_pass()
+    print(f"seo pass: {len(CHANGED)} files changed" + (": " + ", ".join(CHANGED) if len(CHANGED) <= 10 else ""))

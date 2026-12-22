@@ -50,6 +50,21 @@ WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", 
 WAVE6_LIVE2 = ["sealwax", "singlestroke", "tangram", "slowmelt", "intaglio"]  # Play live 2026-12-22 (ivoryinstrument and radiograph still in review)
 LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"}) | set(WAVE6_LIVE) | set(WAVE6_LIVE2)  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
 
+# Style families (SEO pass): hub sections and "similar packs" links. Order inside a family = nearest neighbours.
+FAMILIES = {
+    "glass": ("Glass and gloss", ["liquidglass", "frosted", "stained", "terrarium", "frutiger", "opalpearl", "hologram"]),
+    "metal": ("Metal, gold and gem", ["chrome", "sterling", "platinum", "goldbullion", "gilded", "diamondcut", "gems", "circuit", "hazardgrade"]),
+    "stone": ("Stone, marble and ceramic", ["carrara", "terrazzo", "rakedsand", "riverstone", "ceramic", "japandi", "obsidianember", "marquetry"]),
+    "craft": ("Clay, felt, paper and fabric", ["clay", "plasticine", "feltworld", "woolly", "leather", "origami", "papercut", "stickers", "spellbook"]),
+    "candy": ("Candy, sweets and food", ["gummy", "candypop", "hardcandy", "mochi", "sushi", "boba", "fruitfaces", "kitchenfriends"]),
+    "sky": ("Cloud, sky and space", ["cloudpets", "cloudfluff", "dreamsky", "skyisland", "nebula", "planetatlas", "deepsea"]),
+    "neon": ("Neon, retro and tech", ["neon", "neonaura", "cyberhud", "vaporwave", "memphis80s", "atomiclounge", "pixel", "voxel", "heatsignature", "radiograph", "datum", "neumorphic", "coloraura", "overspray"]),
+    "chibi": ("Chibi and kawaii character", ["chibiastronauts", "chibiidolband", "chibiknights", "chibimecha", "chibiwitches", "kawaii", "sakura", "robots", "cactuspals"]),
+    "animals": ("Cute animal and creature", ["axolotl", "capybara", "catcafe", "critters", "dinos", "dragons", "pups", "ocean", "balloon"]),
+    "ink": ("Ink, line art and print", ["inkwash", "woodblock", "watercolour", "risoprint", "tattooflash", "popcomic", "fineline", "singlestroke", "chalk", "intaglio", "decofan", "sealwax", "tangram", "ivoryinstrument", "slowmelt"]),
+    "cozy": ("Cozy world and scene", ["cozyisland", "wintervillage", "lofidesk", "darkacademia", "wayfinder"]),
+}
+
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
 
 

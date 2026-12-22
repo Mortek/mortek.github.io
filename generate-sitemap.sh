@@ -22,6 +22,14 @@ DIRTY=$(git status --porcelain | cut -c4- | tr -d '"')
 
 get_lastmod() {
   local f="$1" d
+  # Blog posts: the content date (dateModified, else datePublished from the Article JSON-LD), so a bulk rebuild
+  # that rewrites unchanged text does not bump lastmod.
+  case "$f" in
+    blog/*.html)
+      d=$(grep -m1 -o '"dateModified": *"[0-9-]*"' "$f" | grep -o '[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]')
+      [ -z "$d" ] && d=$(grep -m1 -o '"datePublished": *"[0-9-]*"' "$f" | grep -o '[0-9]\{4\}-[0-9][0-9]-[0-9][0-9]')
+      if [ -n "$d" ]; then echo "$d"; return; fi ;;
+  esac
   if printf '%s\n' "$DIRTY" | grep -qxF "$f"; then echo "$TODAY"; return; fi
   d=$(git log -1 --format=%cs -- "$f" 2>/dev/null)
   echo "${d:-$TODAY}"
@@ -91,7 +99,8 @@ for f in *.html; do
   echo "  </url>" >> "$OUT"
 done
 
-# Terms of Service pages (terms/index.html and terms/<game>/index.html)
+# Terms of Service pages (terms/index.html and terms/<game>/index.html): noindex since 2026-12-22 (near identical
+# boilerplate), so skip_page leaves them out; the loop stays in case a page loses its noindex tag.
 for f in terms/index.html terms/*/index.html; do
   skip_page "$f" && continue
   url="$DOMAIN/${f%index.html}"

@@ -134,6 +134,22 @@ for post in glob.glob("blog/*icon-pack-story.html"):
     if f"{DOMAIN}/{post}" not in sm:
         errors.append(f"sitemap lacks {post}")
 
+# SEO limits (tools/seo_pass.py enforces them; run it last after any builder)
+import html as _html
+for f in glob.glob("blog/*.html") + glob.glob("*-icon-pack.html"):
+    t = open(f, encoding="utf-8").read()
+    ti = re.search(r"<title>(.*?)</title>", t)
+    de = re.search(r'name="description" content="([^"]*)"', t)
+    if ti and len(_html.unescape(ti.group(1))) > 62:
+        errors.append(f"{f}: title over 62 characters, run tools/seo_pass.py")
+    if de and len(_html.unescape(de.group(1))) > (160 if f.startswith("blog/") else 155):
+        errors.append(f"{f}: meta description too long, run tools/seo_pass.py")
+    if "3,250" in t:
+        errors.append(f"{f}: stale 3,250 icon claim, run tools/seo_pass.py")
+for f in glob.glob("terms/**/index.html", recursive=True):
+    if "noindex" not in open(f, encoding="utf-8").read():
+        errors.append(f"{f}: terms page without noindex")
+
 print(f"{len(pages)} pages, {nref} internal references, {len(locs)} sitemap urls checked")
 if errors:
     print("\n".join(errors[:60]))

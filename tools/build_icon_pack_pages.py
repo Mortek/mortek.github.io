@@ -65,7 +65,7 @@ MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "
 # False: the 14 pages say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
 # Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers per the update report), rerun.
 UPDATE_LIVE = True
-ICONS_TXT = "3,250+"
+ICONS_TXT = "3,200+"  # true count is 3,219 per pack_facts.json (the old 3,250+ claim was too high)
 BRAND_NOTE = ("<p>The pack also includes redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, "
               "YouTube, WhatsApp and TikTok, in the style of the pack. They are our own drawings, not official logos, "
               "and we are not affiliated with these companies.</p>")
@@ -144,7 +144,7 @@ def icons_txt(pack):
         return "2,900+"
     if pack in ip_common.WAVE7:  # wave 7 store listings say more than 3,300
         return "3,300+"
-    return "3,200+" if pack == "kawaii" else ICONS_TXT
+    return "3,100+" if pack == "kawaii" else ICONS_TXT  # kawaii has 3,184 icons, every other pack 3,219 (pack_facts.json)
 
 
 def updated(pack):

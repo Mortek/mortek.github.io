@@ -48,7 +48,7 @@ BLOG = open("blog.html", encoding="utf-8").read()
 
 
 def badge_of(slug):
-    m = re.search(r'<a href="blog/%s\.html" class="article-card[^>]*>\s*<span class="article-badge">(.*?)</span>' % re.escape(slug), BLOG)
+    m = re.search(r'<a href="blog/%s\.html" class="article-card[^>]*>\s*(?:<img[^>]*>\s*)?<span class="article-badge">(.*?)</span>' % re.escape(slug), BLOG)
     return m.group(1) if m else "Blog"
 
 
@@ -156,12 +156,12 @@ for game, vid in sorted(games.items()):
     if not os.path.exists(page):
         continue
     t = open(page, encoding="utf-8").read(); o = t
-    t = re.sub(r"  <!-- game-trailer:begin -->.*?<!-- game-trailer:end -->\n?", "", t, flags=re.S)
+    t = re.sub(r"[ \t]*<!-- game-trailer:begin -->.*?<!-- game-trailer:end -->\n?", "", t, flags=re.S)
     m = re.search(r"<h1>(.*?)</h1>", t, re.S)
     nm = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else game
     blk = f"  <!-- game-trailer:begin -->\n  {embed(vid, nm)}\n  <!-- game-trailer:end -->\n"
     if '<div class="features">' in t:
-        t = t.replace('<div class="features">', blk + '  <div class="features">', 1)
+        t = re.sub(r'[ \t]*<div class="features">', lambda _m: blk + '  <div class="features">', t, count=1)
     else:
         t = t.replace("</main>", blk + "</main>", 1)
     t = fix_csp(t)
@@ -180,7 +180,8 @@ for path in glob.glob("blog/*.html"):
     pack = owner.get(slug)
     vid = trailers.get(pack) if pack else games.get(slug_game.get(slug, ""))
     t = open(path, encoding="utf-8").read(); o = t
-    t = re.sub(r"  <!-- post-trailer:begin -->.*?<!-- post-trailer:end -->\n?", "", t, flags=re.S)
+    t = re.sub(r"\n+[ \t]*<!-- post-trailer:begin -->.*?<!-- post-trailer:end -->", "", t, flags=re.S)  # stable: no blank lines pile up per run
+    t = re.sub(r"(</article>|<!-- post-trailer:end -->)\n{3,}", r"\1\n\n", t)
     if vid and "</article>" in t:
         label = pack or slug_game.get(slug, "")
         t = t.replace("</article>", "</article>\n\n  <!-- post-trailer:begin -->\n  " + embed(vid, label.replace("-", " ").title()) + "\n  <!-- post-trailer:end -->", 1)
