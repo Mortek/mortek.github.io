@@ -47,7 +47,8 @@ SHOTS_V2_PACKS = set(WAVE6) | set(WAVE7) | {"heatsignature", "wayfinder"}
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
 WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", "rakedsand", "riverstone"]  # Play live 2026-12-21
-LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"}) | set(WAVE6_LIVE)  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
+WAVE6_LIVE2 = ["sealwax", "singlestroke", "tangram", "slowmelt", "intaglio"]  # Play live 2026-12-22 (ivoryinstrument and radiograph still in review)
+LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"}) | set(WAVE6_LIVE) | set(WAVE6_LIVE2)  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
 

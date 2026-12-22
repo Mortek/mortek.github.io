@@ -1292,11 +1292,35 @@
   <!-- /GAME-POSTS -->
   <!-- ICON-PACK-POSTS -->
   <item>
+    <title>A Shelf of Sweets: The Candy Pop Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/candy-pop-glossy-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/candy-pop-glossy-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Candy Pop: 3,300+ glossy porcelain icons on pastel candy tiles with sprinkles, confetti and polka dots.</description>
+  </item>
+
+  <item>
+    <title>A Jar of Boiled Sweets: The Candy World Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/candy-world-boiled-sweets-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/candy-world-boiled-sweets-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Candy World: 3,300+ glassy boiled sweet icons with swirled stripes, see-through glow and sugar crystals on pale tiles.</description>
+  </item>
+
+  <item>
     <title>A Sky Made of Cotton: The Cloud Dreams Icon Pack Story</title>
     <link>https://mortek.github.io/blog/cloud-dreams-cotton-icon-pack-story.html</link>
     <guid>https://mortek.github.io/blog/cloud-dreams-cotton-icon-pack-story.html</guid>
     <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     <description>Cloud Dreams: 3,300+ cotton wool icons on scalloped pastel cloud tiles, with soft sky blue shadows and loose drifting fibres.</description>
+  </item>
+
+  <item>
+    <title>A Pillow of Light: The Color Aura Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/color-aura-gradient-glow-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/color-aura-gradient-glow-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Color Aura: 3,300+ soft white icons on four colour aurora gradients with a halo and a tinted shadow.</description>
   </item>
 
   <item>
@@ -1308,11 +1332,75 @@
   </item>
 
   <item>
+    <title>Two Channels, One Burn: The Cyber World Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/cyber-world-hud-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/cyber-world-hud-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Cyber World: 3,300+ heads up display icons with two channel neon lines, a glitch slice and chamfered panels.</description>
+  </item>
+
+  <item>
+    <title>One Sky at Three Hours: The Dream World Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/dream-world-pastel-sky-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/dream-world-pastel-sky-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Dream World: 3,300+ glowing white icons over pastel sky gradients with cloud banks, sparkle stars and three scenes.</description>
+  </item>
+
+  <item>
+    <title>Hairlines on Warm Paper: The Fine Art Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/fine-art-sketch-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/fine-art-sketch-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Fine Art: 3,300+ sketchbook icons drawn as single weight hairlines in charcoal ink with a touch of pigment on paper tiles.</description>
+  </item>
+
+  <item>
+    <title>One Line, Three Layers of Light: The Neon Aura Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/neon-aura-glow-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/neon-aura-glow-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Neon Aura: 3,300+ hairline glow icons with a colour sweep and a soft aura on midnight tiles, including a true black AMOLED colourway.</description>
+  </item>
+
+  <item>
+    <title>Black Ink and Ben-Day Dots: The Pop Art Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/pop-art-comic-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/pop-art-comic-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Pop Art: 3,300+ comic book icons with fat black ink, flat vivid colours, ben-day dots and hard shadows.</description>
+  </item>
+
+  <item>
+    <title>Two Inks and a Third by Accident: The Retro Print Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/retro-print-riso-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/retro-print-riso-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Retro Print: 3,300+ risograph style icons in fluorescent inks on cream paper, with halftone dots and misregistered layers.</description>
+  </item>
+
+  <item>
+    <title>A Palace Floor in Your Pocket: The Royal Stone Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/royal-stone-marble-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/royal-stone-marble-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Royal Stone: 3,300+ jewel stone icons inlaid in white marble with gold keylines, in three vein layouts.</description>
+  </item>
+
+  <item>
     <title>Pressed by Hand: The Soft Objects Icon Pack Story</title>
     <link>https://mortek.github.io/blog/soft-objects-clay-icon-pack-story.html</link>
     <guid>https://mortek.github.io/blog/soft-objects-clay-icon-pack-story.html</guid>
     <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     <description>Soft Objects: 3,300+ modelling clay icons with wobbly hand pressed edges, thumbprints and soft shadows on pastel tiles.</description>
+  </item>
+
+  <item>
+    <title>Fat Lines and Flat Inks: The Tattoo Art Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/tattoo-art-flash-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/tattoo-art-flash-icon-pack-story.html</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Tattoo Art: 3,300+ old-school flash icons with fat black outlines, flat inks and stipple shading on parchment tiles in a black frame.</description>
   </item>
 
   <item>
@@ -1345,30 +1433,6 @@
     <guid>https://mortek.github.io/blog/radiograph-x-ray-icon-pack-story.html</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <description>Radiograph: 2,900+ see-through X ray film icons with glowing walls, rings and ribs on three film tiles.</description>
-  </item>
-
-  <item>
-    <title>Pressed, Not Printed: The Sealwax Icon Pack Story</title>
-    <link>https://mortek.github.io/blog/sealwax-wax-seal-icon-pack-story.html</link>
-    <guid>https://mortek.github.io/blog/sealwax-wax-seal-icon-pack-story.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Sealwax: 2,900+ relief emblems pressed into poured wax seals with beaded edges, on cream, linen and kraft paper.</description>
-  </item>
-
-  <item>
-    <title>Pen Down, Pen Up: The Single Stroke Icon Pack Story</title>
-    <link>https://mortek.github.io/blog/single-stroke-line-icon-pack-story.html</link>
-    <guid>https://mortek.github.io/blog/single-stroke-line-icon-pack-story.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Single Stroke: 2,900+ icons drawn as one unbroken ink line on mottled paper, each finishing on a vermilion dot.</description>
-  </item>
-
-  <item>
-    <title>Three Straight Cuts: The Tangram Icon Pack Story</title>
-    <link>https://mortek.github.io/blog/tangram-puzzle-icon-pack-story.html</link>
-    <guid>https://mortek.github.io/blog/tangram-puzzle-icon-pack-story.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Tangram: 2,900+ icons cut into matte angular puzzle pieces, with a sunset to lagoon colour sweep on charcoal tiles.</description>
   </item>
 
   <!-- /ICON-PACK-POSTS -->
@@ -3358,6 +3422,14 @@
   </item>
 
   <item>
+    <title>Cut Into Paper: The Intaglio Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/intaglio-engraved-line-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/intaglio-engraved-line-icon-pack-story.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The making of Intaglio, the engraved icon pack: 2,900+ symbols built from fine ink lines, hatching and a ruled border on pale paper.</description>
+  </item>
+
+  <item>
     <title>Japandi Reviewed: Small Symbols, Big Margins and What You Trade</title>
     <link>https://mortek.github.io/blog/japandi-honest-review-small-symbols-big-margins.html</link>
     <guid>https://mortek.github.io/blog/japandi-honest-review-small-symbols-big-margins.html</guid>
@@ -3486,11 +3558,35 @@
   </item>
 
   <item>
+    <title>Pressed, Not Printed: The Sealwax Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/sealwax-wax-seal-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/sealwax-wax-seal-icon-pack-story.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The making of Sealwax, the wax seal icon pack: 2,900+ relief emblems, a beaded edge, eleven wax colours and three papers.</description>
+  </item>
+
+  <item>
+    <title>Pen Down, Pen Up: The Single Stroke Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/single-stroke-line-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/single-stroke-line-icon-pack-story.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The making of Single Stroke, the line icon pack: 2,900+ one line drawings on tinted paper, a vermilion dot and a charcoal chalk tint.</description>
+  </item>
+
+  <item>
     <title>How to Apply Skygloss on Your Phone, Step by Step</title>
     <link>https://mortek.github.io/blog/skygloss-apply-and-set-up-guide-step-by-step.html</link>
     <guid>https://mortek.github.io/blog/skygloss-apply-and-set-up-guide-step-by-step.html</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <description>A step by step guide to applying the Skygloss icon pack: pick a launcher that supports icon packs, press Apply, search icons, set a wallpaper and request missing apps.</description>
+  </item>
+
+  <item>
+    <title>Caught Halfway: The Slow Melt Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/slow-melt-glowing-wax-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/slow-melt-glowing-wax-icon-pack-story.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The making of Slow Melt, the glowing wax icon pack: 2,900+ symbols that sag, drip and glow from the inside in a deep tinted liquid.</description>
   </item>
 
   <item>
@@ -3515,6 +3611,14 @@
     <guid>https://mortek.github.io/blog/stitched-leather-hide-colour-wallpaper-pairing-tips.html</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <description>Tips for pairing the ten hide colours and three finishes of the Stitched Leather icon pack with wallpapers, widgets, docks and folders, using only what the pack offers.</description>
+  </item>
+
+  <item>
+    <title>Three Straight Cuts: The Tangram Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/tangram-puzzle-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/tangram-puzzle-icon-pack-story.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The making of Tangram, the puzzle icon pack: 2,900+ icons cut into angular pieces, a colour sweep and eleven sweeps on a charcoal tile.</description>
   </item>
 
   <item>
@@ -4339,6 +4443,86 @@
     <guid>https://mortek.github.io/blog/riverstone-pebble-anatomy-explained.html</guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     <description>A layer by layer look at a Riverstone icon: the lopsided outline, the dome lighting, the stone texture, the chalk symbol and the gap that keeps it crisp.</description>
+  </item>
+
+  <item>
+    <title>Lines Instead of Fills: How an Intaglio Icon Is Engraved</title>
+    <link>https://mortek.github.io/blog/intaglio-hatching-and-ink-explained.html</link>
+    <guid>https://mortek.github.io/blog/intaglio-hatching-and-ink-explained.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>How an Intaglio icon works: fine ink lines, hatching and cross hatching for shade, a ruled border, a line pattern behind the symbol and inks matched to each app.</description>
+  </item>
+
+  <item>
+    <title>Intaglio Home Screen Ideas: Lay Out Your Phone Like a Book of Plates</title>
+    <link>https://mortek.github.io/blog/intaglio-printers-proof-home-screen-ideas.html</link>
+    <guid>https://mortek.github.io/blog/intaglio-printers-proof-home-screen-ideas.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Home screen ideas for the Intaglio icon pack: sort pages by ink colour, keep the dock simple, choose plain widgets and match the paper wallpapers.</description>
+  </item>
+
+  <item>
+    <title>Four Heights of Wax: How a Sealwax Emblem Is Pressed</title>
+    <link>https://mortek.github.io/blog/sealwax-relief-levels-explained.html</link>
+    <guid>https://mortek.github.io/blog/sealwax-relief-levels-explained.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A close look at a Sealwax icon: the poured seal, the beaded edge, the four relief heights of an emblem and the paper underneath.</description>
+  </item>
+
+  <item>
+    <title>Sealwax Home Screen Ideas: Lay Your Phone Out Like a Writing Desk</title>
+    <link>https://mortek.github.io/blog/sealwax-writing-desk-home-screen-ideas.html</link>
+    <guid>https://mortek.github.io/blog/sealwax-writing-desk-home-screen-ideas.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Home screen ideas for the Sealwax icon pack: sort pages by wax colour, anchor the dock with dark wax, keep widgets plain and pick matching wallpapers.</description>
+  </item>
+
+  <item>
+    <title>Single Stroke Home Screen Ideas: A Phone That Looks Like a Sketchbook</title>
+    <link>https://mortek.github.io/blog/single-stroke-calm-sketchbook-home-screen-ideas.html</link>
+    <guid>https://mortek.github.io/blog/single-stroke-calm-sketchbook-home-screen-ideas.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Home screen ideas for the Single Stroke icon pack: tint pages by paper, use the charcoal tint for the dock, keep widgets light and match the wallpaper.</description>
+  </item>
+
+  <item>
+    <title>One Pen, No Lifting: How a Single Stroke Icon Is Drawn</title>
+    <link>https://mortek.github.io/blog/single-stroke-one-line-glyph-explained.html</link>
+    <guid>https://mortek.github.io/blog/single-stroke-one-line-glyph-explained.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>How a Single Stroke icon works: one continuous ink line, thin details traced along their middle, hairline links between parts, paper tints and a vermilion dot.</description>
+  </item>
+
+  <item>
+    <title>Slow Melt Home Screen Ideas: A Phone That Glows Like a Lava Lamp</title>
+    <link>https://mortek.github.io/blog/slow-melt-lava-lamp-home-screen-ideas.html</link>
+    <guid>https://mortek.github.io/blog/slow-melt-lava-lamp-home-screen-ideas.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Home screen ideas for the Slow Melt icon pack: sort pages by glow colour, use a dark dock, keep widgets calm and pick matching wallpapers.</description>
+  </item>
+
+  <item>
+    <title>Sag, Drip and Glow: How a Slow Melt Icon Melts</title>
+    <link>https://mortek.github.io/blog/slow-melt-wax-sag-and-glow-explained.html</link>
+    <guid>https://mortek.github.io/blog/slow-melt-wax-sag-and-glow-explained.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>How a Slow Melt icon is built: a bold outline, sagging lower edges, a drip, a glossy body, inner glow and soft bubbles in a tinted liquid.</description>
+  </item>
+
+  <item>
+    <title>Tangram Home Screen Ideas: Arrange Your Phone by Colour Sweep</title>
+    <link>https://mortek.github.io/blog/tangram-sunset-to-lagoon-home-screen-ideas.html</link>
+    <guid>https://mortek.github.io/blog/tangram-sunset-to-lagoon-home-screen-ideas.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Home screen ideas for the Tangram icon pack: group pages by colour sweep, use graphite in the dock, keep widgets matte and match the wallpapers.</description>
+  </item>
+
+  <item>
+    <title>Three Cuts and a Colour Sweep: How a Tangram Icon Is Made</title>
+    <link>https://mortek.github.io/blog/tangram-three-cuts-explained.html</link>
+    <guid>https://mortek.github.io/blog/tangram-three-cuts-explained.html</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <description>How a Tangram icon works: three straight cuts, even gaps, no tiny slivers, backing shapes cut while the symbol stays whole, and colour by direction.</description>
   </item>
 
   <!-- /PACK-EXTRA-POSTS -->
