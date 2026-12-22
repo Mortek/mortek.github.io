@@ -38,7 +38,7 @@ STORY_SRC = {}  # pack -> json of the rewritten story (posts-src/icon-pack-stori
 
 def pack_info(pack, coming=False):
     page = rd(f"{pack}-icon-pack.html")
-    name = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
+    name = ip_common.page_name(page)
     blurb = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
     return name, blurb, (f"{D}/{pack}-icon-pack.html" if coming else ip_common.PLAY_URL + pack)
 
@@ -101,6 +101,9 @@ for p in posts:
     pack, slug = p["pack"], p["slug"]
     coming = p["kind"] == "story" and not ip_common.is_live(pack)  # pack not on Google Play per the site flags: badge, no store link
     name, blurb, play = pack_info(pack, coming)
+    if os.path.exists(f"blog/{slug}.html"):  # keep the CTA line of an existing post: the page description is the longer SEO text
+        cta = re.search(r'<div class="blog-cta-text">\s*<h3>.*?</h3>\s*<p>(.*?)</p>', rd(f"blog/{slug}.html"), re.S)
+        blurb = html.unescape(cta.group(1)) if cta else blurb
     modified = p.get("modified", p["date"])
     url = f"{D}/blog/{slug}.html"
     body = fix_body(p["body"])
@@ -113,8 +116,8 @@ for p in posts:
     og = f"{D}/apps/icon-packs/{pack}/banner.webp"
     head = head_tpl
     head = re.sub(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{esc(desc)}">', head)
-    head = head.replace("Why True Health Is More Than Physical Fitness | Mortek Blog", esc(title) + " | Mortek Blog")
-    assert "True Health" not in head, "template title not replaced"
+    head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)} | Mortek Blog</title>", head, count=1)
+    head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + ' | Mortek Blog"', head)
     head = re.sub(r'(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
     head = head.replace("https://mortek.github.io/blog/whole.html", url).replace("https://mortek.github.io/og-books.png", og)
     head = head.replace('content="2026-04-09"', f'content="{p["date"]}"')

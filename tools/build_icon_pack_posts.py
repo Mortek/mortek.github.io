@@ -31,15 +31,12 @@ os.chdir(SITE)
 D = "https://mortek.github.io"
 PRICE = "1.99"
 DATE = "2026-11-25"
-# False: the 14 newer posts say only what is live on Google Play production (3,250+ icons, 12 matching wallpapers).
-# Set True after the 1.1.2 update is promoted (3,250+ icons, premium and live wallpapers, 16 languages), rerun.
+# False: the 14 newer posts say only what is live on Google Play production (3,200+ icons, 12 matching wallpapers).
+# Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers, 16 languages), rerun.
 UPDATE_LIVE = False
 BRAND_LI = ("<li>Redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, YouTube, WhatsApp and TikTok, "
             "in the style of the pack. They are our own drawings, not official logos, and we are not affiliated with these companies.</li>")
 BASE = "blog/balloon-foil-icon-pack-story.html"  # head and footer template
-# title and description that BASE (the rewritten balloon story) carries in its head metas; keep in step with BASE
-OLD_TITLE = "Seven Small Details That Make a Foil Balloon Icon Look Inflated"
-OLD_DESC = "Seven details that make Balloon icons read as inflated foil: crimped seams, mirror highlights, a rainbow film, cushion tiles with prints and eleven foil shades."
 esc = html.escape
 
 SHOT_ALT = {
@@ -72,7 +69,7 @@ def has_live(pack):
 
 def pack_info(pack):
     page = rd(f"{pack}-icon-pack.html")
-    name = html.unescape(re.search(r"<title>(.*?) - Mortek</title>", page).group(1))
+    name = ip_common.page_name(page)
     # the Play URL is only used for live packs; a pack that is not on Google Play yet has no store listing to link to
     play = ip_common.PLAY_URL + pack if is_live(pack) else None
     return name, play
@@ -111,7 +108,10 @@ def build_post(pack, p, posts, name, play):
     base = rd(BASE)
     head = base[: base.index('<script type="application/ld+json">')]
     t, desc = p["title"], p["description"]
-    head = head.replace(OLD_TITLE, esc(t)).replace(OLD_DESC, esc(desc, quote=True))
+    # by tag, not by the old text: seo_pass.py rewrites the titles of the template post
+    head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(t)} | Mortek</title>", head, count=1)
+    head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(t) + '"', head)
+    head = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc, quote=True) + '"', head)
     head = head.replace("blog/balloon-foil-icon-pack-story.html", f"blog/{slug}.html")
     head = head.replace("apps/icon-packs/balloon/banner.webp", f"apps/icon-packs/{pack}/banner.webp")
     date = p.get("date", DATE)
@@ -137,16 +137,16 @@ def build_post(pack, p, posts, name, play):
     live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
     wave = bool(p.get("wave"))
     w6 = pack in ip_common.WAVE6 or pack in ip_common.WAVE7
-    n_icons = "3,300+" if pack in ip_common.WAVE7 else "2,900+"
+    n_icons = "3,300+" if pack in ip_common.WAVE7 else "3,200+"
     live_now = is_live(pack)
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
-<p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so install one of the launchers above first.</p>
+<p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use one of the launchers above.</p>
 
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
     else:
         status = f"""<h2>Coming soon on Google Play</h2>
-<p>{esc(name)} is not on Google Play yet, so there is no store link to give you today. When it arrives, any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so a launcher from the list above comes first there.</p>
+<p>{esc(name)} is not on Google Play yet, so there is no store link to give you today. When it arrives, any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use a launcher from the list above.</p>
 
 <p>You can already see {"the screenshots and the wallpapers" if os.path.exists(f"apps/icon-packs/{pack}/shots/before-after-540.webp") else "the wallpapers"} on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
     if w6:
@@ -201,7 +201,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>{"2,900+" if w6 else "3,250+"} icons in one style, in {esc(p["colours"])}.</li>
+<li>{"3,200+"} icons in one style, in {esc(p["colours"])}.</li>
 {"<li>Generic glyphs only: every drawing is ours, with no company logos and no redrawn brand icons.</li>" if w6 else BRAND_LI}
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
 <li>{"Matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab." if w6 else "12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab."}</li>
@@ -233,7 +233,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,250+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
 {BRAND_LI}
 <li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
 <li>Matching wallpapers: {wall_kinds}.</li>
@@ -250,7 +250,7 @@ def build_post(pack, p, posts, name, play):
 {fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
 
 <h2>Live on Google Play</h2>
-<p>{esc(name)} is live on Google Play now. {esc(p["launch_p"])} Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's own launcher, One UI Home, does not take icon packs, so install one of the launchers above first.</p>
+<p>{esc(name)} is live on Google Play now. {esc(p["launch_p"])} Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use one of the launchers above.</p>
 
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
@@ -267,7 +267,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,250+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
 {BRAND_LI}
 <li>A fallback tile for apps that have no icon of their own yet, {esc(p["tile"])}, on launchers that let an icon pack supply one, so the grid has no gaps.</li>
 <li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
@@ -290,20 +290,20 @@ def build_post(pack, p, posts, name, play):
 <li>Open {esc(short)} and go to the Apply tab. Pick your launcher for a one-tap apply, or open the launcher settings and choose {esc(short)} as the icon pack.</li>
 <li>Later, after the pack has been updated, tap Refresh icons in the app to apply the new set again. If the launcher still shows old icons, restart it.</li>
 </ol>
-<p><strong>On a Samsung phone?</strong> Samsung's own launcher, One UI Home, does not support icon packs, so install one of the launchers above first and set it as your home app. The app has a short guide that walks you through it.</p>
+<p><strong>On a Samsung phone?</strong> Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone. If it does not, install one of the launchers above and set it as your home app.</p>
 
 <h2>Take a look</h2>
 <p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. If an icon you need is missing, send us a request from the app and we will see what we can do.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
     if wave and not live_now:
         cta_text = (f"{n_icons} icons and matching wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription." if w6
-                    else f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription.")
+                    else f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription.")
         cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
     else:
-        cta_text = (("3,250+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,250+ icons and 12 wallpapers. Live on Google Play.")
-                    if p.get("modern") else "3,250+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
+        cta_text = (("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,200+ icons and 12 wallpapers. Live on Google Play.")
+                    if p.get("modern") else "3,200+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
         if wave:
-            cta_text = f"3,250+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
+            cta_text = f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
         cta_button = f'<a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>'
     wc = len(re.sub(r"<[^>]+>", " ", body).split())
     rt = max(3, round(wc / 220))

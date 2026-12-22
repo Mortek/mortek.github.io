@@ -25,6 +25,7 @@ os.chdir(ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
 import build_icon_pack_pages as bp  # noqa: E402
+import build_style_pages  # noqa: E402
 
 DOMAIN = "https://mortek.github.io"
 LANGS = ["de", "en", "es", "fr", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "vi", "zh", "zh-TW"]
@@ -69,6 +70,7 @@ def short_title(base, limit=60):
     base = re.sub(r"\s*\|\s*Mortek( Blog)?$", "", html.unescape(base)).strip()
     if len(base) <= limit:
         return base + " | Mortek" if len(base) + 9 <= limit else base
+    full_base = base
     cut = base[:limit + 1]
     cut = cut[: cut.rfind(" ")] if " " in cut else cut[:limit]
     m = max(cut.rfind(":"), cut.rfind(","))
@@ -79,7 +81,9 @@ def short_title(base, limit=60):
     words = cut.split(" ")
     while len(words) > 3 and words[-1].lower() in stop:
         words.pop()
-    return " ".join(words).rstrip(" ,:;-")
+    out = " ".join(words).rstrip(" ,:;-")
+    # a shortened title gets the suffix at once when it fits, so a second run changes nothing
+    return out + " | Mortek" if out != full_base and len(out) + 9 <= limit else out
 
 
 def trim_desc(d, limit=160, target=155):
@@ -102,8 +106,6 @@ def trim_desc(d, limit=160, target=155):
 def icon_count(pack):
     if pack in ip_common.WAVE7:
         return "3,300+"
-    if pack in ip_common.WAVE6:
-        return "2,900+"
     return "3,100+" if pack == "kawaii" else "3,200+"
 
 
@@ -426,9 +428,6 @@ def game_pass():
         if vid:
             t = re.sub(r'(<a href="https://www\.youtube\.com/watch\?v=)[^"]+(" target="_blank" rel="noopener"[^>]*>Trailer</a>)', lambda m: m.group(1) + vid + m.group(2), t)
             t = re.sub(r'(youtube-nocookie\.com/embed/)[^"?]+', lambda m: m.group(1) + vid, t)
-        tm = re.search(r"<title>(.*?)</title>", t)
-        if tm and "|" in tm.group(1):
-            t = t.replace(tm.group(0), "<title>" + tm.group(1).replace(" | Mortek", " - Mortek") + "</title>", 1)
         # JSON-LD
         blocks_raw = re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
         app = json.loads(blocks_raw[0])
@@ -478,14 +477,14 @@ def hub_pass():
     t = o = rd(path)
     n = live_count()
     title = f"{n} Android Icon Packs for Nova, Lawnchair and More | Mortek"
-    desc = f"{n} Android icon packs by Mortek with 2,900 to 3,300 icons each, matching wallpapers and 16 languages. Works with Nova and Lawnchair. EUR 1,99 one time, no ads."
+    desc = f"{n} Android icon packs by Mortek with 3,100+ icons each, matching wallpapers and 16 languages. Works with Nova and Lawnchair. EUR 1,99 one time, no ads."
     t = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", t, count=1)
     for k in ("og:title", "twitter:title"):
         t = set_meta(t, k, title)
     for k in ("description", "og:description", "twitter:description"):
         t = set_meta(t, k, desc)
-    t = re.sub(r'("description": ")Android icon packs by Mortek[^"]*"', lambda m: m.group(1) + desc.replace('"', "'") + '"', t, count=1)
-    t = t.replace("<b>3,250+</b> icons per pack", "<b>2,900+</b> icons per pack").replace("3,250+ icons each", "2,900 to 3,300 icons each")
+    t = re.sub(r'("description": ")(?:\d+ )?Android icon packs by Mortek[^"]*"', lambda m: m.group(1) + desc.replace('"', "'") + '"', t, count=1)
+    t = t.replace("<b>3,250+</b> icons per pack", "<b>3,100+</b> icons per pack").replace("3,250+ icons each", "3,100+ icons each")
     # cards -> family sections
     cards = {}
     for m in re.finditer(r'    <article class="ip-card">\n.*?\n    </article>\n', t, re.S):
@@ -509,6 +508,8 @@ def hub_pass():
             nav.append(f'<a href="#{key}">{esc(name)}</a>')
             secs.append(f'  <section class="ip-family" id="{key}">\n    <h2 style="text-align:center;margin:40px 0 16px">{esc(name)} icon packs</h2>\n    <div class="ip-grid">\n' + "".join(inner) + "    </div>\n  </section>\n")
         navp = '  <p class="ip-fam-nav" style="text-align:center;line-height:2">Browse by style: ' + " &middot; ".join(nav) + "</p>\n"
+        navp += ('  <p class="ip-fam-nav" style="text-align:center;line-height:2">Style guides: '
+                 + " &middot; ".join(f'<a href="{f}">{p["nav"]} icon packs</a>' for f, p in build_style_pages.PAGES.items()) + "</p>\n")
         block = "\n  <!-- FAMILIES:begin -->\n" + navp + "".join(secs) + "  <!-- FAMILIES:end -->\n"
         end = t.index("<!-- /LIVE-CARDS -->")
         end = t.index("</div>\n", end) + len("</div>\n")

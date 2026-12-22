@@ -62,7 +62,7 @@ WIDTHS = (360, 540)
 # Their pages are created by create_page() from the Sushi page and use the newer texts.
 MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "dinos", "dragons",
           "hologram", "mochi", "ocean", "pixel", "pups", "robots"]
-# False: the 14 pages say only what is live on Google Play production (2,900+ icons, 12 matching wallpapers).
+# False: the 14 pages say only what is live on Google Play production (12 matching wallpapers).
 # Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers per the update report), rerun.
 UPDATE_LIVE = True
 ICONS_TXT = "3,200+"  # true count is 3,219 per pack_facts.json (the old 3,250+ claim was too high)
@@ -139,9 +139,7 @@ def build_images(pack, force):
 
 
 def icons_txt(pack):
-    """Icon count wording: 3,250+ everywhere, 3,200+ for kawaii (3,219 icons), owner decision 2026-12-11."""
-    if pack in ip_common.WAVE6:  # wave 6 store listings say 2,900+ (generic glyph set, no redrawn brand icons)
-        return "2,900+"
+    """Icon count wording: 3,200+ everywhere, 3,100+ for kawaii, 3,300+ for wave 7."""
     if pack in ip_common.WAVE7:  # wave 7 store listings say more than 3,300
         return "3,300+"
     return "3,100+" if pack == "kawaii" else ICONS_TXT  # kawaii has 3,184 icons, every other pack 3,219 (pack_facts.json)
@@ -227,8 +225,7 @@ def render_full(full):
 
 
 def split_title(page):
-    m = re.search(r"<title>(.*?) - Mortek</title>", page)
-    return html.unescape(m.group(1))
+    return ip_common.page_name(page)
 
 
 def img_tag(pack, slot, alt, lazy=True, sizes="(min-width:760px) 22vw, 62vw"):
@@ -312,7 +309,7 @@ def block(pack, title, shots, wps, full, short):
   <section class="fade-in ip-note">
     <h2>Which launcher do I need?</h2>
     <p>Icon packs work through a launcher that supports them, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher. Install one, set it as your home app, open {html.escape(title.split(":")[0])} and press Apply for your launcher.</p>
-    <p><strong>Samsung phone?</strong> Samsung's own launcher (One UI Home) does not support icon packs, so Samsung owners first install one of the launchers above. The app includes a short step by step guide for it.</p>
+    <p><strong>Samsung phone?</strong> One UI Home has no icon pack setting of its own. You can check whether Theme Park, a module of Samsung's Good Lock app, offers this pack on your phone. If it does not, or Good Lock is not available to you, use one of the launchers above.</p>
   </section>
   <!-- ip:end -->"""
 

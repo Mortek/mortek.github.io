@@ -28,7 +28,7 @@ WAVE5 = ["liquidglass", "opalpearl", "neumorphic", "vaporwave", "memphis80s", "i
 WAVE5_DATE = "2026-12-07"
 
 # Wave 6 (December 2026): Premium Icon Studio styles, generic glyphs only (no redrawn brand icons, so no brand note on
-# pages and posts), 2,900+ icons per the store listing, no screenshots, icon, feature graphic or wallpapers yet.
+# pages and posts), no screenshots, icon, feature graphic or wallpapers yet.
 WAVE6 = ["decofan", "tangram", "datum", "sealwax", "rakedsand", "radiograph", "atomiclounge",
          "ivoryinstrument", "riverstone", "hazardgrade", "obsidianember", "overspray", "singlestroke",
          "slowmelt", "intaglio"]
@@ -48,7 +48,7 @@ SHOTS_V2_PACKS = set(WAVE6) | set(WAVE7) | {"heatsignature", "wayfinder"}
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
 WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", "rakedsand", "riverstone"]  # Play live 2026-12-21
 WAVE6_LIVE2 = ["sealwax", "singlestroke", "tangram", "slowmelt", "intaglio"]  # Play live 2026-12-22 (ivoryinstrument and radiograph still in review)
-LIVE_PACKS = set(WAVE4) | (set(WAVE5) - {"vaporwave"}) | set(WAVE6_LIVE) | set(WAVE6_LIVE2)  # wave 4 and 15 of 16 wave 5 packs live (Play web 200, 2026-12-15); vaporwave not on the Play web yet
+LIVE_PACKS = set(WAVE4) | set(WAVE5) | set(WAVE6_LIVE) | set(WAVE6_LIVE2)  # wave 4 and all wave 5 packs live (vaporwave: Play web 200, 2026-12-22)
 
 # Style families (SEO pass): hub sections and "similar packs" links. Order inside a family = nearest neighbours.
 FAMILIES = {
@@ -66,6 +66,13 @@ FAMILIES = {
 }
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
+
+
+def page_name(page):
+    """Store name of a pack from the <h1> of its page (the <title> is the SEO title written by seo_pass.py)."""
+    import html, re
+    h1 = re.search(r"<h1>(.*?)</h1>", page, re.S).group(1)
+    return html.unescape(re.sub(r"<[^>]+>", "", h1)).strip()
 
 
 def is_live(pack):
