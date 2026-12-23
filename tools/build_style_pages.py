@@ -50,7 +50,7 @@ PAGES = {
         ],
         "faq": [
             ("Which cute icon pack is good for children's phones?", "All of them are friendly drawings with no ads. Dino Tots and Pocket Dragons are the most playful."),
-            ("What happens with apps that have no icon in the pack?", "They get a matching tile on launchers that let an icon pack supply one, and you can send an icon request from the pack's app."),
+            ("What happens with apps that have no icon in the pack?", "They keep their own icon, shrunk onto a matching tile, on launchers that let an icon pack do that, and you can send an icon request from the pack's app."),
             ("Is there a free version?", "No. Each pack is a paid app at EUR 1,99, once, without ads or in-app purchases to unlock icons."),
         ],
     },

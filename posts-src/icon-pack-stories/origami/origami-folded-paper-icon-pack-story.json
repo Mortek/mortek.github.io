@@ -12,6 +12,6 @@
   "faq": [
     {"q": "What makes Origami icons look like folded paper?", "a": "Each symbol is creased into flat facets lit from one side, built from separate shallow sheets with soft shadows between them, and set on a square with its own fold lines."},
     {"q": "How many paper colours does the Origami icon pack have?", "a": "There are 11 paper colours, from indigo, sakura and matcha to persimmon, saffron and ink, and each app gets the one nearest to its usual colour."},
-    {"q": "What happens to apps that have no Origami icon?", "a": "They get a plain folded paper square if your launcher lets an icon pack supply a blank tile. You can also ask for the missing app from the Request tab."}
+    {"q": "What happens to apps that have no Origami icon?", "a": "Their own icons rest smaller on a folded paper square if your launcher lets an icon pack supply a fallback tile. You can also ask for the missing app from the Request tab."}
   ]
 }

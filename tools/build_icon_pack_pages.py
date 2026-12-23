@@ -274,7 +274,7 @@ def block(pack, title, shots, wps, full, short):
   </section>
 """ if wps else ""
     feats = [
-        ("&#127912;", f"{icons_txt(pack)} icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
+        ("&#127912;", f"{icons_txt(pack)} icons", "Every icon in one hand-made style, and apps not drawn yet keep their own icon on a matching tile, where the launcher supports it"),
         ("&#127748;", "Matching wallpapers" if modern or pack in ip_common.GENERIC_WAVES else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),

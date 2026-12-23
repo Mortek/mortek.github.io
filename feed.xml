@@ -1570,7 +1570,7 @@
     <link>https://mortek.github.io/blog/frosted-crystal-glass-icon-pack-story.html</link>
     <guid>https://mortek.github.io/blog/frosted-crystal-glass-icon-pack-story.html</guid>
     <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Follow one day on a phone with the Frosted Crystal icon pack: milky glass icons with coloured glow, the dock, the drawer, plain slab fallbacks and dark mode.</description>
+    <description>Follow one day on a phone with the Frosted Crystal icon pack: milky glass icons with coloured glow, the dock, the drawer, frosted slab fallbacks and dark mode.</description>
   </item>
 
   <item>
@@ -1658,7 +1658,7 @@
     <link>https://mortek.github.io/blog/critter-pals-monster-icon-pack-story.html</link>
     <guid>https://mortek.github.io/blog/critter-pals-monster-icon-pack-story.html</guid>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Five design rules behind Critter Pals: invented creatures only, fixed big eyes, ten element colours plus coal, quiet plates and honest gaps for missing apps.</description>
+    <description>Five design rules behind Critter Pals: invented creatures only, fixed big eyes, ten element colours plus coal, quiet plates and honest handling of missing apps.</description>
   </item>
 
   <item>
@@ -1778,7 +1778,7 @@
     <link>https://mortek.github.io/blog/critter-pals-bare-element-tile-request-an-icon.html</link>
     <guid>https://mortek.github.io/blog/critter-pals-bare-element-tile-request-an-icon.html</guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <description>An app has no monster in Critter Pals? Learn about the plain element tile fallback, how to search the set first and how the Request tab sends your list.</description>
+    <description>An app has no monster in Critter Pals? Learn about the element tile fallback, how to search the set first and how the Request tab sends your list.</description>
   </item>
 
   <item>
@@ -1918,11 +1918,11 @@
   </item>
 
   <item>
-    <title>Why One App Stayed Plain: Frosted Crystal Gaps and Requests</title>
+    <title>Why One App Kept Its Old Icon: Frosted Crystal Gaps and Requests</title>
     <link>https://mortek.github.io/blog/frosted-crystal-missing-apps-plain-slab-request-tab.html</link>
     <guid>https://mortek.github.io/blog/frosted-crystal-missing-apps-plain-slab-request-tab.html</guid>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <description>Understand missing icons in the Frosted Crystal pack: the plain crystal slab fallback, launcher settings that matter and how the Request tab and Send work.</description>
+    <description>Understand missing icons in the Frosted Crystal pack: the crystal slab fallback, launcher settings that matter and how the Request tab and Send work.</description>
   </item>
 
   <item>
@@ -1938,7 +1938,7 @@
     <link>https://mortek.github.io/blog/catcafe-unthemed-apps-polka-tile-request.html</link>
     <guid>https://mortek.github.io/blog/catcafe-unthemed-apps-polka-tile-request.html</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description>An app has no cat in the Cat Cafe icon pack? See the plain wall tile fallback, how to search the set, and how the Request tab sends the apps you want added.</description>
+    <description>An app has no cat in the Cat Cafe icon pack? See the wall tile fallback, how to search the set, and how the Request tab sends the apps you want added.</description>
   </item>
 
   <item>
@@ -1974,11 +1974,11 @@
   </item>
 
   <item>
-    <title>The Empty Spot on Your Sticker Sheet: Missing Icons Explained</title>
+    <title>The Odd One Out on Your Sticker Sheet: Missing Icons Explained</title>
     <link>https://mortek.github.io/blog/stickers-bare-sheet-missing-icon-request.html</link>
     <guid>https://mortek.github.io/blog/stickers-bare-sheet-missing-icon-request.html</guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <description>What happens when an app has no Die-cut Stickers icon: the bare sheet tile, the launcher setting that decides it, and how the Request screen gets a sticker drawn.</description>
+    <description>What happens when an app has no Die-cut Stickers icon: its own icon on the sheet tile, the launcher setting that decides it, and how the Request screen gets a sticker drawn.</description>
   </item>
 
   <item>
@@ -2306,7 +2306,7 @@
     <link>https://mortek.github.io/blog/mochi-friends-missing-icon-dotted-tile-request.html</link>
     <guid>https://mortek.github.io/blog/mochi-friends-missing-icon-dotted-tile-request.html</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    <description>What Mochi Friends does with apps that have no icon yet: the plain dotted tile, the launcher setting that shows it and how the Request tab sends missing apps.</description>
+    <description>What Mochi Friends does with apps that have no icon yet: their own icon on a dotted tile, the launcher setting that shows it and how the Request tab sends missing apps.</description>
   </item>
 
   <item>
@@ -2386,7 +2386,7 @@
     <link>https://mortek.github.io/blog/sumi-ink-set-up-in-a-minute-launcher-guide.html</link>
     <guid>https://mortek.github.io/blog/sumi-ink-set-up-in-a-minute-launcher-guide.html</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    <description>A setup guide for the Sumi Ink icon pack: choosing a launcher, tapping Apply, using the search box and light or dark themes, and what to do about icons that stay plain.</description>
+    <description>A setup guide for the Sumi Ink icon pack: choosing a launcher, tapping Apply, using the search box and light or dark themes, and what to do about icons that keep their old look.</description>
   </item>
 
   <item>
@@ -2482,7 +2482,7 @@
     <link>https://mortek.github.io/blog/gold-bullion-fallback-lacquer-tile-and-icon-requests.html</link>
     <guid>https://mortek.github.io/blog/gold-bullion-fallback-lacquer-tile-and-icon-requests.html</guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <description>What Gold Bullion shows for apps without an icon: the plain dark lacquer tile, launcher settings that control it and how the Request tab and Send work.</description>
+    <description>What Gold Bullion shows for apps without a coin: their own icon on a dark lacquer tile, launcher settings that control it and how the Request tab and Send work.</description>
   </item>
 
   <item>
@@ -2874,7 +2874,7 @@
     <link>https://mortek.github.io/blog/neon-brick-wall-tiles-frames-explained.html</link>
     <guid>https://mortek.github.io/blog/neon-brick-wall-tiles-frames-explained.html</guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Explains the wall tiles in the Neon icon pack: dark brick, small brick and tile, the glowing frame, how the glow spills onto the wall and what apps without a symbol receive.</description>
+    <description>Explains the wall tiles in the Neon icon pack: dark brick, small brick and tile, the glowing frame, how the glow spills onto the wall and how apps without a symbol are framed.</description>
   </item>
 
   <item>
@@ -2974,11 +2974,11 @@
   </item>
 
   <item>
-    <title>Apps Without a Brass Icon: The Plain Leather Plate Explained</title>
+    <title>Apps Without a Brass Icon: The Leather Plate Fallback Explained</title>
     <link>https://mortek.github.io/blog/unshelved-apps-plain-leather-plate-request.html</link>
     <guid>https://mortek.github.io/blog/unshelved-apps-plain-leather-plate-request.html</guid>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    <description>What an app without an icon looks like in the Dark Academia pack, how the plain leather fallback plate works in launchers and how to send an icon request.</description>
+    <description>What an app without a drawing looks like in the Dark Academia pack, how the leather fallback plate frames it in launchers and how to send an icon request.</description>
   </item>
 
   <item>
@@ -2994,7 +2994,7 @@
     <link>https://mortek.github.io/blog/axolotl-missing-app-icons-water-tile.html</link>
     <guid>https://mortek.github.io/blog/axolotl-missing-app-icons-water-tile.html</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description>An app has no icon in Axolotl Bubbles? See the blank water tile fallback, how to check the set by search and how the Request tab sends your list to the developer.</description>
+    <description>An app has no icon in Axolotl Bubbles? See the water tile fallback, how to check the set by search and how the Request tab sends your list to the developer.</description>
   </item>
 
   <item>
@@ -3058,7 +3058,7 @@
     <link>https://mortek.github.io/blog/origami-pack-asking-for-a-missing-fold.html</link>
     <guid>https://mortek.github.io/blog/origami-pack-asking-for-a-missing-fold.html</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    <description>What to do when an app has no icon in the Origami pack: the plain folded paper tile, the launcher setting that shows it, quick checks and the Request tab.</description>
+    <description>What to do when an app has no icon in the Origami pack: the folded paper fallback, the launcher setting that shows it, quick checks and the Request tab.</description>
   </item>
 
   <item>
@@ -3138,7 +3138,7 @@
     <link>https://mortek.github.io/blog/heat-signature-apply-and-setup-guide.html</link>
     <guid>https://mortek.github.io/blog/heat-signature-apply-and-setup-guide.html</guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <description>How to set up the Heat Signature thermal icon pack: pick a launcher with icon pack support, tap Apply, check blank thermal tiles, send requests and set a matching wallpaper.</description>
+    <description>How to set up the Heat Signature thermal icon pack: pick a launcher with icon pack support, tap Apply, check for fallback tiles, send requests and set a matching wallpaper.</description>
   </item>
 
   <item>
@@ -3346,7 +3346,7 @@
     <link>https://mortek.github.io/blog/sushi-icon-pack-apply-and-setup-guide.html</link>
     <guid>https://mortek.github.io/blog/sushi-icon-pack-apply-and-setup-guide.html</guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Step by step setup for the Sushi icon pack on Android: check launcher support, press Apply, use search, set a wallpaper, handle plain plates and send requests.</description>
+    <description>Step by step setup for the Sushi icon pack on Android: check launcher support, press Apply, use search, set a wallpaper, handle undrawn apps and send requests.</description>
   </item>
 
   <item>
@@ -3482,7 +3482,7 @@
     <link>https://mortek.github.io/blog/diamond-cut-folders-and-drawer-tips.html</link>
     <guid>https://mortek.github.io/blog/diamond-cut-folders-and-drawer-tips.html</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Tips for the Diamond Cut icon pack: a plain drawer background, folders of four to six stones, a dock that keeps the girdle visible, icon size and plain velvet tiles.</description>
+    <description>Tips for the Diamond Cut icon pack: a plain drawer background, folders of four to six stones, a dock that keeps the girdle visible, icon size and the velvet fallback.</description>
   </item>
 
   <item>
@@ -3542,7 +3542,7 @@
   </item>
 
   <item>
-    <title>Kitchen Friends Setup Guide: Apply, Search and Fix a Bare Tile</title>
+    <title>Kitchen Friends Setup Guide: Apply, Search and Fix a Missing Icon</title>
     <link>https://mortek.github.io/blog/kitchen-friends-apply-and-troubleshoot-guide.html</link>
     <guid>https://mortek.github.io/blog/kitchen-friends-apply-and-troubleshoot-guide.html</guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
@@ -3886,11 +3886,11 @@
   </item>
 
   <item>
-    <title>Liquid Glass Setup Guide: Apply, Search and Blank Tiles</title>
+    <title>Liquid Glass Setup Guide: Apply, Search and Missing Icons</title>
     <link>https://mortek.github.io/blog/liquid-glass-apply-search-and-blank-tile-guide.html</link>
     <guid>https://mortek.github.io/blog/liquid-glass-apply-search-and-blank-tile-guide.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>A setup guide for the Liquid Glass icon pack: Apply, name your home app, search for any pane and use the Request tab or About tab for blank tiles.</description>
+    <description>A setup guide for the Liquid Glass icon pack: Apply, name your home app, search for any pane and use the Request tab or About tab for missing apps.</description>
   </item>
 
   <item>
@@ -3922,7 +3922,7 @@
     <link>https://mortek.github.io/blog/opal-pearl-apply-and-wallpaper-setup-guide.html</link>
     <guid>https://mortek.github.io/blog/opal-pearl-apply-and-wallpaper-setup-guide.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>A setup guide for the Opal Pearl icon pack: tap Apply, choose your launcher, search the collection, set a wallpaper and request apps that show a bare tile.</description>
+    <description>A setup guide for the Opal Pearl icon pack: tap Apply, choose your launcher, search the collection, set a wallpaper and request apps that still show their own icon.</description>
   </item>
 
   <item>
@@ -3986,7 +3986,7 @@
     <link>https://mortek.github.io/blog/terrazzo-brass-strips-chips-and-grain-explained.html</link>
     <guid>https://mortek.github.io/blog/terrazzo-brass-strips-chips-and-grain-explained.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    <description>How a Terrazzo icon is built: cement colours per part, thin brass dividers, classic, bold and fine grain, ten shades, and plain brass edged tiles for apps without art.</description>
+    <description>How a Terrazzo icon is built: cement colours per part, thin brass dividers, classic, bold and fine grain, ten shades, and brass edged tiles behind the own icons of apps without art.</description>
   </item>
 
   <item>
@@ -4066,7 +4066,7 @@
     <link>https://mortek.github.io/blog/chibi-astronauts-what-an-unthemed-app-looks-like.html</link>
     <guid>https://mortek.github.io/blog/chibi-astronauts-what-an-unthemed-app-looks-like.html</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Missing an icon in Chibi Astronauts? See the plain astronaut tile, the launcher fallback setting and how the Request tab sends your list.</description>
+    <description>Missing an icon in Chibi Astronauts? See how own icons sit on the astronaut tile, the launcher fallback setting and how the Request tab sends your list.</description>
   </item>
 
   <item>
@@ -4098,7 +4098,7 @@
     <link>https://mortek.github.io/blog/chibi-knights-plates-fallback-and-requests-explained.html</link>
     <guid>https://mortek.github.io/blog/chibi-knights-plates-fallback-and-requests-explained.html</guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-    <description>How Chibi Knights deals with every app: three heraldic plates, a plain knight tile for gaps and a Request tab that sends missing apps.</description>
+    <description>How Chibi Knights deals with every app: three heraldic plates, a knight tile behind the app&#x27;s own icon for gaps and a Request tab that sends missing apps.</description>
   </item>
 
   <item>
@@ -4626,7 +4626,7 @@
     <link>https://mortek.github.io/blog/atomic-lounge-apps-without-an-icon-explained.html</link>
     <guid>https://mortek.github.io/blog/atomic-lounge-apps-without-an-icon-explained.html</guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    <description>What Atomic Lounge does with apps it has no symbol for, how the Request list works, what starts ticked and what the app sends when you tap Send.</description>
+    <description>What Atomic Lounge does with the icons of apps it has no symbol for, how the Request list works, what starts ticked and what the app sends when you tap Send.</description>
   </item>
 
   <item>

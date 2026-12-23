@@ -235,7 +235,7 @@ def who_para(pack, head, phr):
     v = sum(map(ord, pack)) % 3
     if v == 0:
         return (f"{head} is for people who want {phr} on the home screen, in the app drawer and in folders. "
-                f"It covers {n} icons, so even rarely used apps are themed.{colours} "
+                f"It covers {n} icons, rarely used apps included.{colours} "
                 f"Pick it when you would rather have one clear look than a mix of styles.{cmp_}")
     if v == 1:
         return (f"Choose {head} if you like {phr}. The pack has {n} icons, matching premium and live wallpapers and an app in 16 languages.{colours} "

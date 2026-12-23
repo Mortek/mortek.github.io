@@ -102,6 +102,11 @@ def titles():
     return out
 
 
+def tile_name(p):
+    """The pack's tile without the article and filler word from posts.json."""
+    return re.sub(r"^an? (?:plain |bare )?", "", p["tile"])
+
+
 def build_post(pack, p, posts, name, play):
     slug = p["slug"]
     url = f"{D}/blog/{slug}.html"
@@ -174,7 +179,7 @@ def build_post(pack, p, posts, name, play):
 <h2>What is inside</h2>
 <ul>
 <li>{n_icons}{" generic" if pack in ip_common.WAVE6 else ""} icons in one style, in {esc(p["colours"])}.</li>
-<li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet.</li>
+<li>Apps not drawn yet keep their own icon, shrunk onto the {esc(tile_name(p))}, where the launcher supports it.</li>
 <li>Search across the whole set, and an app that goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE}.</li>
 </ul>
@@ -203,7 +208,7 @@ def build_post(pack, p, posts, name, play):
 <ul>
 <li>{"3,200+"} icons in one style, in {esc(p["colours"])}.</li>
 {"<li>Generic glyphs only: every drawing is ours, with no company logos and no redrawn brand icons.</li>" if w6 else BRAND_LI}
-<li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
+<li>For apps not drawn yet, their own icon set small on the {esc(tile_name(p))}, on launchers that let an icon pack do that.</li>
 <li>{"Matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab." if w6 else "12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab."}</li>
 <li>Dark and light mode, search across the whole set, and an app that goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE} on Google Play.</li>
@@ -235,7 +240,7 @@ def build_post(pack, p, posts, name, play):
 <ul>
 <li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
 {BRAND_LI}
-<li>A fallback {esc(p["tile"])} for apps that have no icon of their own yet, on launchers that let an icon pack supply one.</li>
+<li>For apps not drawn yet, their own icon set small on the {esc(tile_name(p))}, on launchers that let an icon pack do that.</li>
 <li>Matching wallpapers: {wall_kinds}.</li>
 <li>16 languages in the app, so the dashboard, the Apply guide and the Wallpapers tab speak your language.</li>
 <li>Dark and light mode, search across the whole set, and an app that goes online for icon requests, messages to the maker and their replies.</li>
@@ -269,10 +274,10 @@ def build_post(pack, p, posts, name, play):
 <ul>
 <li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
 {BRAND_LI}
-<li>A fallback tile for apps that have no icon of their own yet, {esc(p["tile"])}, on launchers that let an icon pack supply one, so the grid has no gaps.</li>
+<li>Undrawn apps keep their own icon, made smaller on the {esc(tile_name(p))}, on launchers that let an icon pack do that, so the grid stays even.</li>
 <li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
 <li>Dark and light mode, with a toggle in the app or following your phone, and search across the whole set.</li>
-<li>An icon request screen. Tap Send and the list of apps you see, plus an email if you type one, goes straight to the developer. The app goes online for icon requests, messages to the maker and their replies.</li>
+<li>An icon request screen. The missing apps start ticked, so untick any to leave out, then tap Send: the list, plus an email if you type one, goes straight to the developer. The app goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription. It is a one-time purchase of EUR {PRICE} on Google Play.</li>
 </ul>
 <p>All the symbols are generic. They are drawn by our own tools, and none of them copies a company logo, so no app is promised an exact match. Apps get a symbol that suits what they do, in a colour close to their own.</p>

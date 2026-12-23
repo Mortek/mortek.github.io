@@ -12,6 +12,6 @@
   "faq": [
     {"q": "Why do Papercut icons have a cream frame?", "a": "The cream paper frame gives every tile a clear edge on light or dark wallpapers and makes thousands of different symbols look like one matching set."},
     {"q": "How many colours and tile styles does Papercut have?", "a": "There are 11 paper colours and three tile styles: classic, torn and waves. Apps get the colour nearest to their own."},
-    {"q": "Does Papercut cover every app on my phone?", "a": "No. Apps without artwork sit on a plain cream framed tile when your launcher allows it, and you can request missing apps from inside the app."}
+    {"q": "Does Papercut cover every app on my phone?", "a": "No. Apps without artwork sit, shrunk, on a cream framed tile when your launcher allows it, and you can request missing apps from inside the app."}
   ]
 }

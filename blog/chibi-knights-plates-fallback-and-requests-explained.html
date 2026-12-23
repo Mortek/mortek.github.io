@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="How Chibi Knights deals with every app: three heraldic plates, a plain knight tile for gaps and a Request tab that sends missing apps.">
+<meta name="description" content="How Chibi Knights deals with every app: three heraldic plates, a knight tile behind the app&#x27;s own icon for gaps and a Request tab that sends missing apps.">
 <meta name="theme-color" content="#141416">
 <meta name="view-transition" content="same-origin">
 <meta property="og:title" content="Plates, Plain Knights and Requests | Mortek">
-<meta property="og:description" content="How Chibi Knights deals with every app: three heraldic plates, a plain knight tile for gaps and a Request tab that sends missing apps.">
+<meta property="og:description" content="How Chibi Knights deals with every app: three heraldic plates, a knight tile behind the app&#x27;s own icon for gaps and a Request tab that sends missing apps.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mortek.github.io/blog/chibi-knights-plates-fallback-and-requests-explained.html">
 <meta property="og:image" content="https://mortek.github.io/apps/icon-packs/chibiknights/banner.webp">
@@ -15,7 +15,7 @@
 <meta property="article:author" content="Maurice Moret">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Plates, Plain Knights and Requests | Mortek">
-<meta name="twitter:description" content="How Chibi Knights deals with every app: three heraldic plates, a plain knight tile for gaps and a Request tab that sends missing apps.">
+<meta name="twitter:description" content="How Chibi Knights deals with every app: three heraldic plates, a knight tile behind the app&#x27;s own icon for gaps and a Request tab that sends missing apps.">
 <meta name="twitter:image" content="https://mortek.github.io/apps/icon-packs/chibiknights/banner.webp">
 <link rel="alternate" type="application/rss+xml" title="Maurice Moret's Blog" href="https://mortek.github.io/feed.xml">
 <link rel="canonical" href="https://mortek.github.io/blog/chibi-knights-plates-fallback-and-requests-explained.html">
@@ -31,7 +31,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Plates, Plain Knights and Requests: How Chibi Knights Handles Every App",
-  "description": "How Chibi Knights deals with every app: three heraldic plates, a plain knight tile for gaps and a Request tab that sends missing apps.",
+  "description": "How Chibi Knights deals with every app: three heraldic plates, a knight tile behind the app's own icon for gaps and a Request tab that sends missing apps.",
   "author": {
     "@type": "Person",
     "name": "Maurice Moret"
@@ -52,7 +52,7 @@
     "@type": "WebPage",
     "@id": "https://mortek.github.io/blog/chibi-knights-plates-fallback-and-requests-explained.html"
   },
-  "wordCount": 648,
+  "wordCount": 655,
   "about": {
     "@type": "MobileApplication",
     "name": "Chibi Knights: Hero Icons",
@@ -92,7 +92,7 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is a plain knight tile?",
+      "name": "What happens to an app on the knight tile?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A fallback tile shown for apps without artwork, wherever the launcher supports a fallback background."
@@ -138,7 +138,7 @@
   <div class="blog-post-header">
     <nav class="breadcrumb"><a href="/">Home</a><span>/</span><a href="../blog.html">Blog</a><span>/</span>Chibi Knights plates and requests</nav>
     <h1>Plates, Plain Knights and Requests: How Chibi Knights Handles Every App</h1>
-    <p class="post-subtitle">Where the plate styles come from, what a plain knight tile is and how a request reaches the developer.</p>
+    <p class="post-subtitle">Where the plate styles come from, how own icons sit on a knight tile and how a request reaches the developer.</p>
     <p class="post-meta">By Maurice Moret &middot; December 2026 &middot; <span class="reading-time">3 min read</span></p>
     <div class="article-banner"><img src="../apps/icon-packs/chibiknights/banner.webp" alt="Chibi Knights: Hero Icons banner" width="1024" height="500" loading="lazy"></div>
   </div>
@@ -154,10 +154,10 @@
 <p>The plate takes its colour from the app, through ten heraldic colours: azure, rose, gold, forest, crimson, royal, sea, iron, ember and mint. The same colour appears in the cape and the shield. A well-known app is paired with a symbol for its trade, in a shade close to the original, so you can find it by colour before you read the symbol.</p>
 
 <h2>When an app has no knight</h2>
-<p>Not every app has artwork yet. For these, the listing describes a plain knight tile that appears wherever the launcher supports a fallback background. In practice this means you may need to switch on an option in the launcher's icon settings, often described as a background for icons that are not themed. If you do not switch it on, the app simply keeps its own icon. Neither outcome means something is broken.</p>
+<p>Not every app has artwork yet. For these, the app's own icon is set small on a knight tile, wherever the launcher supports a fallback background. In practice this means you may need to switch on an option in the launcher's icon settings, often described as a background for icons that are not themed. If you do not switch it on, the app simply keeps its own icon. Neither outcome means something is broken.</p>
 
 <h2>How to ask for the knight you need</h2>
-<p>Open the Request tab, choose the app from the list and dispatch it. I read these myself, and they are the main way the roster grows. If you would like to write something longer, the About tab has a way to send word to the developer.</p>
+<p>Open the Request tab, untick the apps that can wait and dispatch the rest. I read these myself, and they are the main way the roster grows. If you would like to write something longer, the About tab has a way to send word to the developer.</p>
 
 <h2>What leaves the phone</h2>
 <p>The app calls the network for icon requests, messages to the maker and their replies. It has no adverts and nothing keeps score of you. There is no subscription: the pack is a paid app at 1,99 euro, bought once.</p>
@@ -172,13 +172,13 @@
 <ul>
 <li>Plate styles: rivets, diamond lattice, rays of light.</li>
 <li>Colours: ten heraldic shades.</li>
-<li>Gaps: plain knight tile with a fallback background in your launcher.</li>
+<li>Gaps: own icon, shrunk, on a knight tile with a fallback background in your launcher.</li>
 <li>Requests: Request tab, sent only when you press Send.</li>
 </ul>
 <p>If you would like to see where the helmets and plumes came from, the <a href="chibi-knights-hero-icon-pack-story.html">field guide post</a> is the next stop. For now, remember the order: plate, colour, fallback, request.</p>
 
 <h2>Frequently Asked Questions</h2>
-<h3>What is a plain knight tile?</h3>
+<h3>What happens to an app on the knight tile?</h3>
 <p>A fallback tile shown for apps without artwork, wherever the launcher supports a fallback background.</p>
 <h3>What does the Request tab send?</h3>
 <p>The apps you choose, sent only when you press Send.</p>

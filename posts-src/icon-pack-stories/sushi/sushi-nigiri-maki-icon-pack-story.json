@@ -12,6 +12,6 @@
   "faq": [
     {"q": "What toppings appear in the Sushi icon pack?", "a": "Salmon, tuna, tamago, avocado, cucumber, eel, shrimp, roe and pickled ginger, each bound with a band of dark nori and placed on white rice."},
     {"q": "What plate materials does Sushi use?", "a": "There are three plates: black lacquer with a deep gloss, celadon ceramic with a fine crackle in the glaze, and woven bamboo with visible slats."},
-    {"q": "What happens to apps without a Sushi icon?", "a": "They sit on a plain plate on launchers that let a pack supply a blank tile, and you can ask for the app through the Request screen."}
+    {"q": "What happens to apps without a Sushi icon?", "a": "Their own icons sit small on a plate on launchers that let a pack supply a fallback tile, and you can ask for the app through the Request screen."}
   ]
 }
