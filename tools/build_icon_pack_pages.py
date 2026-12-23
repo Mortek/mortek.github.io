@@ -279,7 +279,7 @@ def block(pack, title, shots, wps, full, short):
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),
         ("&#128179;", f"One-time EUR {PRICE}", "Pay once on Google Play, no subscription and no in-app purchases to unlock icons"),
-        ("&#128683;", "No ads, no analytics", "The app only goes online when you tap Send on an icon request"),
+        ("&#128683;", "No ads, no analytics", "The app goes online for icon requests, messages to the maker and their replies"),
     ]
     fhtml = "\n".join(
         f'''    <div class="feature fade-in">

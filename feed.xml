@@ -4622,6 +4622,22 @@
   </item>
 
   <item>
+    <title>When Atomic Lounge Has No Symbol for an App</title>
+    <link>https://mortek.github.io/blog/atomic-lounge-apps-without-an-icon-explained.html</link>
+    <guid>https://mortek.github.io/blog/atomic-lounge-apps-without-an-icon-explained.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>What Atomic Lounge does with apps it has no symbol for, how the Request list works, what starts ticked and what the app sends when you tap Send.</description>
+  </item>
+
+  <item>
+    <title>Robot Bartender, Round Window, Rocket: The Atomic Lounge Wallpapers</title>
+    <link>https://mortek.github.io/blog/atomic-lounge-wallpapers-bar-lounge-rocket.html</link>
+    <guid>https://mortek.github.io/blog/atomic-lounge-wallpapers-bar-lounge-rocket.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>A guide to the three Atomic Lounge wallpapers and their live versions: a cocktail party, a lounge at night and a rocket launch, with layout tips for each.</description>
+  </item>
+
+  <item>
     <title>Audit Your Phone Like a Report: A Declutter Plan with Datum</title>
     <link>https://mortek.github.io/blog/datum-declutter-home-screen-weekend-audit.html</link>
     <guid>https://mortek.github.io/blog/datum-declutter-home-screen-weekend-audit.html</guid>
@@ -4670,6 +4686,22 @@
   </item>
 
   <item>
+    <title>Talking Back: Messages and Replies Inside Obsidian Ember</title>
+    <link>https://mortek.github.io/blog/obsidian-ember-messages-to-the-maker-explained.html</link>
+    <guid>https://mortek.github.io/blog/obsidian-ember-messages-to-the-maker-explained.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>How messages and replies work in the Obsidian Ember app: requests versus messages, notifications, background reply checks and what is sent.</description>
+  </item>
+
+  <item>
+    <title>Eruption, Cave and Valley: Choosing an Obsidian Ember Wallpaper</title>
+    <link>https://mortek.github.io/blog/obsidian-ember-volcano-wallpapers-guide.html</link>
+    <guid>https://mortek.github.io/blog/obsidian-ember-volcano-wallpapers-guide.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Compare the three Obsidian Ember wallpapers, an eruption, a lava cave and a glowing valley, and see where to place icons on each one.</description>
+  </item>
+
+  <item>
     <title>Unthemed Apps in Overspray? Tips for Filling the Gaps</title>
     <link>https://mortek.github.io/blog/overspray-missing-icons-and-search-tips.html</link>
     <guid>https://mortek.github.io/blog/overspray-missing-icons-and-search-tips.html</guid>
@@ -4702,6 +4734,22 @@
   </item>
 
   <item>
+    <title>From Install to Pebbles: Applying and Searching Riverstone</title>
+    <link>https://mortek.github.io/blog/riverstone-setup-search-explained.html</link>
+    <guid>https://mortek.github.io/blog/riverstone-setup-search-explained.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Set up the Riverstone icon pack: launcher support, the Apply tab, restarting for stubborn icons, searching by name or colour and missing apps.</description>
+  </item>
+
+  <item>
+    <title>Falls, Cairn and Smiling Shallows: Wallpapers for Riverstone</title>
+    <link>https://mortek.github.io/blog/riverstone-waterfall-stream-wallpapers.html</link>
+    <guid>https://mortek.github.io/blog/riverstone-waterfall-stream-wallpapers.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The three Riverstone wallpapers, a waterfall with a stone bridge, a clear stream and a sandy bank of smiling pebbles, with icon placement tips.</description>
+  </item>
+
+  <item>
     <title>Setting Up Sealwax on a New Phone: Tips in the Right Order</title>
     <link>https://mortek.github.io/blog/sealwax-new-or-reset-phone-tips.html</link>
     <guid>https://mortek.github.io/blog/sealwax-new-or-reset-phone-tips.html</guid>
@@ -4714,7 +4762,7 @@
     <link>https://mortek.github.io/blog/sealwax-requests-and-privacy-explained.html</link>
     <guid>https://mortek.github.io/blog/sealwax-requests-and-privacy-explained.html</guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Sealwax has no ads or analytics and goes online only for requests and messages to the maker. What is sent, what stays optional and what to check first.</description>
+    <description>Sealwax has no ads or analytics and goes online for icon requests, messages to the maker and their replies. What is sent, what stays optional and what to check first.</description>
   </item>
 
   <item>
@@ -4747,6 +4795,22 @@
     <guid>https://mortek.github.io/blog/slow-melt-setup-without-surprises-tips.html</guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <description>Setup tips for the Slow Melt icon pack: check launcher support, apply, switch off extra icon effects, use search, send requests and pick a wallpaper.</description>
+  </item>
+
+  <item>
+    <title>A Dragon, a Marching Fox and a Lagoon: Tangram Wallpapers</title>
+    <link>https://mortek.github.io/blog/tangram-dragon-fox-lagoon-wallpapers.html</link>
+    <guid>https://mortek.github.io/blog/tangram-dragon-fox-lagoon-wallpapers.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The three Tangram wallpapers, a dragon, an animal parade and a sunset lagoon, in still and live form, with advice on where icons fit on each.</description>
+  </item>
+
+  <item>
+    <title>Missing Pieces: Asking for an App Tangram Has Not Cut Yet</title>
+    <link>https://mortek.github.io/blog/tangram-request-the-missing-pieces-explained.html</link>
+    <guid>https://mortek.github.io/blog/tangram-request-the-missing-pieces-explained.html</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <description>How to handle an app without a Tangram icon: checks to try, the charcoal tile behind it, the request list that starts ticked and follow up messages.</description>
   </item>
 
   <item>
