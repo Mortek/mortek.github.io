@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/blog.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -87,12 +87,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-8.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-9.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -295,7 +295,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/games-and-apps.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -335,7 +335,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/icon-packs.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1199,6 +1199,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/cozy-world-soft-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/critter-pals-apply-step-by-step-guide.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.6</priority>
@@ -1274,6 +1279,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/crystal-clear-glass-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/crystal-garden-18-islands-tour.html</loc>
     <lastmod>2026-12-02</lastmod>
     <priority>0.6</priority>
@@ -1344,6 +1354,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/dark-edition-satin-black-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/dark-phone-deep-sea-glow-setup.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.6</priority>
@@ -1381,6 +1396,11 @@
   <url>
     <loc>https://mortek.github.io/blog/deco-fan-ochre-frame-and-fan-explained.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/deep-black-amoled-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1594,6 +1614,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/fluid-dreams-liquid-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/frosted-crystal-apply-and-first-evening-setup-guide.html</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.6</priority>
@@ -1616,6 +1641,11 @@
   <url>
     <loc>https://mortek.github.io/blog/frosted-crystal-who-it-suits-and-who-should-skip.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/frozen-glass-frost-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1701,6 +1731,11 @@
   <url>
     <loc>https://mortek.github.io/blog/gold-bullion-ten-tinted-golds-explained.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/golden-touch-black-gold-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2026,6 +2061,16 @@
   <url>
     <loc>https://mortek.github.io/blog/memphis-pop-tiles-squiggles-and-hard-shadows-explained.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/metal-edge-titanium-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/mirror-shine-metal-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2379,6 +2424,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/pure-style-flat-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/radiograph-x-ray-icon-pack-story.html</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.6</priority>
@@ -2566,6 +2616,16 @@
   <url>
     <loc>https://mortek.github.io/blog/shadowrealm-ranks-and-progression-guide.html</loc>
     <lastmod>2026-10-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/shine-bright-gloss-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/silver-gold-metal-icon-pack-story.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.6</priority>
   </url>
   <url>

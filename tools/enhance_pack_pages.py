@@ -8,12 +8,17 @@ import glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402
+
 HOME_LINKS = os.path.expanduser("~/Trailers/youtube_links.json")
 REPO_LINKS = "tools/pack_trailers.json"
 
 if os.path.exists(HOME_LINKS):
     src = json.load(open(HOME_LINKS, encoding="utf-8"))
     trailers = {p: v["url"].rsplit("/", 1)[-1].split("?")[0] for p, v in src.items() if v.get("url")}
+    # wave 8 videos are private on YouTube: no embed and no link until the pack is in LIVE_PACKS
+    trailers = {p: v for p, v in trailers.items() if p not in ip_common.WAVE8 or ip_common.is_live(p)}
     json.dump(trailers, open(REPO_LINKS, "w"), indent=1, sort_keys=True)
 else:
     trailers = json.load(open(REPO_LINKS))

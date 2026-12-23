@@ -139,8 +139,8 @@ def build_images(pack, force):
 
 
 def icons_txt(pack):
-    """Icon count wording: 3,200+ everywhere, 3,100+ for kawaii, 3,300+ for wave 7."""
-    if pack in ip_common.WAVE7:  # wave 7 store listings say more than 3,300
+    """Icon count wording: 3,200+ everywhere, 3,100+ for kawaii, 3,300+ for waves 7 and 8."""
+    if pack in ip_common.BIG_PACKS:  # wave 7 and 8 store listings say more than 3,300
         return "3,300+"
     return "3,100+" if pack == "kawaii" else ICONS_TXT  # kawaii has 3,184 icons, every other pack 3,219 (pack_facts.json)
 
@@ -275,7 +275,7 @@ def block(pack, title, shots, wps, full, short):
 """ if wps else ""
     feats = [
         ("&#127912;", f"{icons_txt(pack)} icons", "Every icon in one hand-made style, with a matching tile for apps that have no icon yet"),
-        ("&#127748;", "Matching wallpapers" if modern or pack in ip_common.WAVE6 or pack in ip_common.WAVE7 else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
+        ("&#127748;", "Matching wallpapers" if modern or pack in ip_common.GENERIC_WAVES else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),
         ("&#128179;", f"One-time EUR {PRICE}", "Pay once on Google Play, no subscription and no in-app purchases to unlock icons"),
@@ -303,7 +303,7 @@ def block(pack, title, shots, wps, full, short):
   <section class="fade-in ip-about">
     <h2>About this icon pack</h2>
 {render_full(full)}
-    {"" if pack in ip_common.WAVE6 or pack in ip_common.WAVE7 else BRAND_NOTE}
+    {"" if pack in ip_common.GENERIC_WAVES else BRAND_NOTE}
   </section>
 
   <section class="fade-in ip-note">
@@ -366,7 +366,7 @@ def set_robots(page, live):
 def add_to_sitemap(pack):
     p = os.path.join(SITE, "sitemap.xml")
     s, loc = rd(p), f"{DOMAIN}/{pack}-icon-pack.html"
-    date = ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else (WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE)
+    date = ip_common.WAVE8_DATE if pack in ip_common.WAVE8 else ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else (WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE)
     if loc not in s:
         wr(p, s.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{date}</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>"))
 

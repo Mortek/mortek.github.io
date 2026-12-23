@@ -40,10 +40,22 @@ WAVE7 = ["cloudfluff", "feltworld", "plasticine", "neonaura", "cyberhud", "finel
          "popcomic", "dreamsky", "candypop", "hardcandy", "coloraura", "carrara"]
 WAVE7_DATE = "2026-12-20"
 
-NEW_WAVES = WAVE4 + WAVE5 + WAVE6 + WAVE7
+# Wave 8 (December 2026): not on Google Play yet (coming soon pages), same template as wave 7. The trailers are
+# private on YouTube, so enhance_pack_pages.py embeds none until a pack is in LIVE_PACKS. A pack without a built page
+# (no screenshots or store art yet) is left out of the hub and the posts until its page exists.
+WAVE8 = ["silvergold", "crystalclear", "snowedition", "darkedition", "purestyle", "fluiddreams", "shinebright",
+         "cozyworld", "metaledge", "goldentouch", "mirrorshine", "frozenglass", "deepblack", "retrogaming",
+         "luxurycraft"]
+WAVE8_DATE = "2026-12-23"
 
-# Packs whose screenshots live in out/screenshots_v2 (waves 6 and 7 plus the two wave 6 concepts moved to wave 5).
-SHOTS_V2_PACKS = set(WAVE6) | set(WAVE7) | {"heatsignature", "wayfinder"}
+NEW_WAVES = WAVE4 + WAVE5 + WAVE6 + WAVE7 + WAVE8
+
+# Waves whose pages and posts carry no brand note (generic glyphs wording), and those with 3,300+ icons per pack.
+GENERIC_WAVES = set(WAVE6) | set(WAVE7) | set(WAVE8)
+BIG_PACKS = set(WAVE7) | set(WAVE8)
+
+# Packs whose screenshots live in out/screenshots_v2 (waves 6 to 8 plus the two wave 6 concepts moved to wave 5).
+SHOTS_V2_PACKS = GENERIC_WAVES | {"heatsignature", "wayfinder"}
 
 # Packs of NEW_WAVES that are live on Google Play. Add a pack here after it is published.
 WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", "rakedsand", "riverstone"]  # Play live 2026-12-21
@@ -52,17 +64,17 @@ LIVE_PACKS = set(WAVE4) | set(WAVE5) | set(WAVE6_LIVE) | set(WAVE6_LIVE2)  # wav
 
 # Style families (SEO pass): hub sections and "similar packs" links. Order inside a family = nearest neighbours.
 FAMILIES = {
-    "glass": ("Glass and gloss", ["liquidglass", "frosted", "stained", "terrarium", "frutiger", "opalpearl", "hologram"]),
-    "metal": ("Metal, gold and gem", ["chrome", "sterling", "platinum", "goldbullion", "gilded", "diamondcut", "gems", "circuit", "hazardgrade"]),
+    "glass": ("Glass and gloss", ["liquidglass", "frosted", "stained", "terrarium", "frutiger", "opalpearl", "hologram", "crystalclear", "frozenglass", "fluiddreams", "shinebright"]),
+    "metal": ("Metal, gold and gem", ["chrome", "sterling", "platinum", "goldbullion", "gilded", "diamondcut", "gems", "circuit", "hazardgrade", "silvergold", "goldentouch", "metaledge", "mirrorshine"]),
     "stone": ("Stone, marble and ceramic", ["carrara", "terrazzo", "rakedsand", "riverstone", "ceramic", "japandi", "obsidianember", "marquetry"]),
-    "craft": ("Clay, felt, paper and fabric", ["clay", "plasticine", "feltworld", "woolly", "leather", "origami", "papercut", "stickers", "spellbook"]),
+    "craft": ("Clay, felt, paper and fabric", ["clay", "plasticine", "feltworld", "woolly", "leather", "origami", "papercut", "stickers", "spellbook", "luxurycraft"]),
     "candy": ("Candy, sweets and food", ["gummy", "candypop", "hardcandy", "mochi", "sushi", "boba", "fruitfaces", "kitchenfriends"]),
     "sky": ("Cloud, sky and space", ["cloudpets", "cloudfluff", "dreamsky", "skyisland", "nebula", "planetatlas", "deepsea"]),
-    "neon": ("Neon, retro and tech", ["neon", "neonaura", "cyberhud", "vaporwave", "memphis80s", "atomiclounge", "pixel", "voxel", "heatsignature", "radiograph", "datum", "neumorphic", "coloraura", "overspray"]),
+    "neon": ("Neon, retro and tech", ["neon", "neonaura", "cyberhud", "vaporwave", "memphis80s", "atomiclounge", "pixel", "voxel", "heatsignature", "radiograph", "datum", "neumorphic", "coloraura", "overspray", "darkedition", "deepblack", "retrogaming"]),
     "chibi": ("Chibi and kawaii character", ["chibiastronauts", "chibiidolband", "chibiknights", "chibimecha", "chibiwitches", "kawaii", "sakura", "robots", "cactuspals"]),
     "animals": ("Cute animal and creature", ["axolotl", "capybara", "catcafe", "critters", "dinos", "dragons", "pups", "ocean", "balloon"]),
-    "ink": ("Ink, line art and print", ["inkwash", "woodblock", "watercolour", "risoprint", "tattooflash", "popcomic", "fineline", "singlestroke", "chalk", "intaglio", "decofan", "sealwax", "tangram", "ivoryinstrument", "slowmelt"]),
-    "cozy": ("Cozy world and scene", ["cozyisland", "wintervillage", "lofidesk", "darkacademia", "wayfinder"]),
+    "ink": ("Ink, line art and print", ["inkwash", "woodblock", "watercolour", "risoprint", "tattooflash", "popcomic", "fineline", "singlestroke", "chalk", "intaglio", "decofan", "sealwax", "tangram", "ivoryinstrument", "slowmelt", "purestyle"]),
+    "cozy": ("Cozy world and scene", ["cozyisland", "wintervillage", "lofidesk", "darkacademia", "wayfinder", "cozyworld", "snowedition"]),
 }
 
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.mortek.icons."
@@ -88,4 +100,4 @@ def live_pack_ids(site_dir):
     """The packs that count as live for blog extras: every pack page except the wave 5 packs (55 of 69)."""
     import glob, os
     ids = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob(os.path.join(site_dir, "*-icon-pack.html")))
-    return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7]
+    return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7 and p not in WAVE8]

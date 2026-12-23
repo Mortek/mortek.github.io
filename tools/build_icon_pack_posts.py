@@ -76,7 +76,7 @@ def pack_info(pack):
 
 
 def fig(pack, slot, name, caption):
-    if (pack in ip_common.WAVE5 or pack in ip_common.WAVE6 or pack in ip_common.WAVE7) and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
+    if (pack in ip_common.WAVE5 or pack in ip_common.GENERIC_WAVES) and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
         return ""  # wave 5 packs have no screenshots yet: no figure instead of a broken image
     b = f"../apps/icon-packs/{pack}/shots/{slot}"
     alt = f"{name}, {SHOT_ALT[slot]}"
@@ -136,8 +136,8 @@ def build_post(pack, p, posts, name, play):
     short = name.split(":")[0]
     live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
     wave = bool(p.get("wave"))
-    w6 = pack in ip_common.WAVE6 or pack in ip_common.WAVE7
-    n_icons = "3,300+" if pack in ip_common.WAVE7 else "3,200+"
+    w6 = pack in ip_common.GENERIC_WAVES
+    n_icons = "3,300+" if pack in ip_common.BIG_PACKS else "3,200+"
     live_now = is_live(pack)
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
@@ -422,8 +422,8 @@ def refresh_old_figures(skip_slugs=()):
 
 def main():
     posts = json.load(open("posts-src/icon-packs/posts.json", encoding="utf-8"))
-    # wave 7 posts wait until the pack page exists (the page title is the pack name)
-    posts = {k: v for k, v in posts.items() if not ((k in ip_common.WAVE7 or v.get("wave") == 7) and not os.path.exists(f"{k}-icon-pack.html"))}
+    # wave 7 and 8 posts wait until the pack page exists (the page title is the pack name)
+    posts = {k: v for k, v in posts.items() if not ((k in ip_common.BIG_PACKS or v.get("wave") in (7, 8)) and not os.path.exists(f"{k}-icon-pack.html"))}
     for p in posts.values():
         if p.get("modern") and UPDATE_LIVE:
             p["description"] = p["description_update"]

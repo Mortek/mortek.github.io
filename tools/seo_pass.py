@@ -104,7 +104,7 @@ def trim_desc(d, limit=160, target=155):
 
 # -------------------------------------------------------------------------------------------------------- pack pages
 def icon_count(pack):
-    if pack in ip_common.WAVE7:
+    if pack in ip_common.BIG_PACKS:
         return "3,300+"
     return "3,100+" if pack == "kawaii" else "3,200+"
 
@@ -136,8 +136,23 @@ def seo_title(head, style):
 SHORT_RE = re.compile(r"^(?:(?P<style>.*?) icon pack|Icon pack): (?P<n>[\d,]+\+) (?P<rest>.*?)(?: for Nova (?:&|and) Lawnchair)?\.?(?: No ads\.?)?$")
 
 
+# Wave 8 short texts that do not turn into a noun phrase by appending "icons".
+PHRASES = {
+    "silvergold": "gold icons on brushed silver and copper",
+    "crystalclear": "clear glass icons over bright stripes",
+    "snowedition": "white icons sculpted from snow",
+    "darkedition": "satin black icons with a tinted rim light",
+    "purestyle": "flat ink icons on warm paper",
+    "fluiddreams": "liquid drop icons on flowing colour",
+    "shinebright": "white gloss icons on candy lacquer",
+    "cozyworld": "puffy matte icons on cushion tiles",
+}
+
+
 def phrase(pack):
     """Noun phrase after the icon count, from the store short text, e.g. 'soft frosted glass icons'."""
+    if pack in PHRASES:
+        return PHRASES[pack]
     try:
         short, _ = bp.read_listing(pack)
     except Exception:
@@ -270,7 +285,7 @@ def pack_ld(pack, t, title_name, desc, live, vid, phr):
     app["inLanguage"] = LANGS
     if live and f.get("version_name"):
         app["softwareVersion"] = f["version_name"]
-    date = f.get("legacy_date") or (ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else ip_common.WAVE4_DATE)
+    date = f.get("legacy_date") or (ip_common.WAVE8_DATE if pack in ip_common.WAVE8 else ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else ip_common.WAVE4_DATE)
     app["datePublished"] = date
     offer = {"@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" if live else "https://schema.org/PreOrder"}
     if live:
@@ -280,7 +295,7 @@ def pack_ld(pack, t, title_name, desc, live, vid, phr):
     app["author"] = {"@type": "Organization", "name": "Mortek"}
     blocks = [jsonld_block(app)]
     if vid:
-        up = "2026-12-22" if pack in ip_common.WAVE7 else "2026-12-21" if pack in ip_common.WAVE6 else "2026-12-13"
+        up = ip_common.WAVE8_DATE if pack in ip_common.WAVE8 else "2026-12-22" if pack in ip_common.WAVE7 else "2026-12-21" if pack in ip_common.WAVE6 else "2026-12-13"
         blocks.append(jsonld_block({
             "@context": "https://schema.org", "@type": "VideoObject",
             "name": f"{app['name']} trailer",

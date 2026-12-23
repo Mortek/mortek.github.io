@@ -26,6 +26,10 @@ Coming soon pages are thin near-duplicates, so they carry `<meta name="robots" c
 
 `generate-sitemap.sh` takes `lastmod` from `git log -1 --format=%cs` of each file (today for a file with uncommitted changes), so run it after committing or accept today's date for pending files. `arsenal-rush.html` (Arsenal Rush, internal testing only) is noindex, has no Play link and a "Coming soon" card in games-and-apps.html: when the owner says go, remove its robots meta, swap the badge for the Play badge and link, set the JSON-LD url to the Play URL, then regenerate the sitemap.
 
+## Wave 8
+
+`WAVE8` packs are listed, but a pack gets a page only once its screenshots and store art exist. To add the missing ones: run pages with their names, then posts, hub, `build_pack_facts.py <names>`, `enhance_pack_pages.py`, `blog_card_images.py`, `seo_pass.py`, `build_style_pages.py`, `blog_archives.py`, `bash generate-sitemap.sh`, `check_site.py`, `check_unique_posts.py`, and write their `posts.json` entries first. The wave 8 videos are private, so `enhance_pack_pages.py` leaves their trailers out until the pack is in `LIVE_PACKS`.
+
 ## Update flag (December 2026 big update)
 
 `UPDATE_LIVE = False` at the top of `build_icon_pack_pages.py` and `build_icon_pack_posts.py` keeps the 14 newer packs (axolotl to robots) saying only what is live on Google Play production: 12 matching wallpapers (the icon count is 3,200+ everywhere, 3,100+ for kawaii, per `pack_facts.json`, in the pages script `icons_txt()`). After the 1.1.2 update is promoted, set both to `True` and rerun the pages script, then the posts script, then `build_icon_pack_hub.py`: the pages and posts then say 3,200+ icons, premium wallpapers, live wallpapers where `packs_update_report.md` shows a live clip, and (posts) 16 languages. The 27 older pages and posts are not covered by the flag and still need a manual pass at that point.
