@@ -1,4 +1,4 @@
-const CACHE = 'mortek-v194';
+const CACHE = 'mortek-v195';
 const PRECACHE = [
   '/',
   '/index.html',
