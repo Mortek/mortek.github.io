@@ -11,6 +11,7 @@
 - `build_style_pages.py`: the five style landing pages (`glass`, `cute`, `kawaii`, `neon`, `dark` `-icon-packs.html`), hand-written text and pack lists in the script, cards copied from `icon-packs.html`. Run after `seo_pass.py`.
 - `blog_archives.py`: type archives `blog-icon-packs.html`, `blog-games.html`, `blog-books.html` (50 cards per page, `-2`, `-3` and so on) and the "Browse by type" block in `blog.html`; run after `blog_card_images.py`.
 - `site_pass.py`: the final pass, run LAST of all builders (after `blog_archives.py`, before `generate-sitemap.sh`), idempotent. It sets the `?v=` of the CSS and JS on every page and in `sw.js` (raise `CSS_V` and `JS_V` in the script) and keeps the page fixes that a builder or a copied template would undo. Its docstring lists them.
+- `build_privacy_policy.py`: writes `privacy_policy.html` from the current Crypto Mining policy in the Mortek/privacy repo (`../privacy`) plus links to the other games. Rerun after a change there.
 - `check_site.py`: offline link, sitemap, redirect and price check, prints `SITE OK`.
 
 - `ip_common.py`: shared by the three icon pack generators: the wave lists (`WAVE4`, `WAVE5`, joined in `NEW_WAVES`) and the `LIVE_PACKS` flag. Import it with `sys.path.insert(0, <tools dir>)` because `-I` drops the script folder from the path.

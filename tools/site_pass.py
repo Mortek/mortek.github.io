@@ -5,6 +5,8 @@ whatever a builder or a copied template page writes:
 
   versions  the ?v= of style.min.css and site.min.js on every page and in the sw.js precache list (CSS_V and JS_V below).
   grids     no fade-in on the big card grids.
+  play      a Play referrer on every link to an app on Google Play, by page type (game, pack, hub, style, blog), so the
+            Play Console acquisition report shows installs from the site. The JSON-LD urls stay clean.
 No em dashes. Nothing is pushed."""
 import glob
 import os
@@ -29,8 +31,28 @@ def grids(t):
     return re.sub(r'class="(ip-grid|games-grid) fade-in"', r'class="\1"', t)
 
 
+def page_type(path):
+    if path.startswith("blog"):
+        return "blog"
+    if path.endswith("-icon-pack.html"):
+        return "pack"
+    if path in ("icon-packs.html", "games-and-apps.html"):
+        return "hub"
+    if path.endswith("-icon-packs.html"):
+        return "style"
+    if path == "index.html":
+        return "home"
+    return "game" if "/" not in path else "other"
+
+
+def play(path, t):
+    kind = page_type(path)
+    ref = f"&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3D{kind}%26utm_campaign%3Dsite_{kind}"
+    return re.sub(r'(href="https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+)(?:&(?:amp;)?referrer=[^"&]*)?(?=["&])', lambda m: m.group(1) + ref, t)
+
+
 def page(path, t):
-    return grids(versions(t))
+    return play(path, grids(versions(t)))
 
 
 def main():

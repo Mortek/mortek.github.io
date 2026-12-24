@@ -94,6 +94,9 @@ for f in sorted(pages):
     if "<title" not in txt and "refresh" not in txt and not f.startswith("google"):
         errors.append(f"{f}: no title")
 
+    if re.search(r'href="https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+"', txt):
+        errors.append(f"{f}: Play link without referrer, run tools/site_pass.py")
+
 # sitemap
 sm = open("sitemap.xml", encoding="utf-8").read()
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)
