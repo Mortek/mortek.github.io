@@ -150,11 +150,11 @@ def hub_games():
     t = re.sub(r'<p class="hub-intro">\d+ icon packs for Android launchers[^.]*\.',
                f'<p class="hub-intro">{N_LIVE} icon packs for Android launchers, all live on Google Play{more}.', t, count=1)
     if f"{NEW_LIVE[0]}-icon-pack.html" not in t:
-        a = t.index('<div class="ip-grid fade-in">\n') + len('<div class="ip-grid fade-in">\n')
+        a = t.index('<div class="ip-grid">\n') + len('<div class="ip-grid">\n')
         new = "".join(live_card(p, h="h3", style=' style="font-size:1.05em;color:#fff;margin-bottom:12px"') for p in NEW_LIVE)
         new = re.sub(r"\n[ ]+\n", "\n", new)
         t = t[:a] + new + t[a:]
-    t = add_missing_live_cards(t, '<div class="ip-grid fade-in">\n', h="h3", style=' style="font-size:1.05em;color:#fff;margin-bottom:12px"')
+    t = add_missing_live_cards(t, '<div class="ip-grid">\n', h="h3", style=' style="font-size:1.05em;color:#fff;margin-bottom:12px"')
     wr("games-and-apps.html", t)
 
 
