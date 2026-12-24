@@ -103,6 +103,36 @@ def live_pack_ids(site_dir):
     return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7 and p not in WAVE8]
 
 
+# ---- Icon pack cards (icon-packs.html, games-and-apps.html, the style pages and the home page; css: .ip-card)
+CARD_RE = r' *<article class="ip-card">\n.*?\n *</article>\n'
+
+
+def pack_card(pack, name, tagline="", ind="    "):
+    """Card of a pack; name and tagline are HTML-escaped text. The whole card links to the pack page, a live pack also
+    has a Google Play link. The price and "live" are said once per page, a card only says when a pack is coming soon."""
+    if tagline.endswith(" icon pack"):
+        tagline = tagline[: -len(" icon pack")]
+    live = is_live(pack)
+    rows = [f'<article class="ip-card{"" if live else " ip-card-soon"}">',
+            f'  <a class="ip-link" href="{pack}-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/{pack}/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>{name}</h3></a>']
+    if tagline:
+        rows.append(f"  <p>{tagline}</p>")
+    rows.append(f'  <a class="ip-play" href="{PLAY_URL}{pack}" target="_blank" rel="noopener" aria-label="Get {name} on Google Play">Google Play</a>'
+                if live else '  <span class="ip-soon">Coming soon</span>')
+    return "".join(f"{ind}{r}\n" for r in rows + ["</article>"])
+
+
+def parse_cards(page):
+    """{pack: (name, tagline)} of the live cards in a page, in page order, HTML-escaped as they are in the page."""
+    import re
+    out = {}
+    for c in re.findall(CARD_RE, page, re.S):
+        pack = re.search(r'href="([a-z0-9]+)-icon-pack\.html"', c).group(1)
+        tagline = re.search(r"<p>(.*?)</p>", c, re.S)
+        out[pack] = (re.search(r"<h[23][^>]*>(.*?)</h[23]>", c, re.S).group(1), tagline.group(1) if tagline else "")
+    return out
+
+
 # ---- YouTube click-to-load (site.js swaps the link for the player on a click; without script the link opens YouTube)
 def yt_id(embed):
     """Playlist id or video id of an embed url."""

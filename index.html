@@ -26,7 +26,7 @@
 <link rel="preload" href="fonts/space-grotesk-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>:root{--bg:#141416;--surface:#1E1E22;--border:#2A2A30;--text:#e0e0e0;--text-muted:#888890;--accent:#F7931A;--accent-hover:#FFD700;--apps-color:#D97706;--books-color:#F7931A;--music-color:#F59E0B;--font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-heading:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column}a{color:inherit;text-decoration:none}.skip-link{position:absolute;top:-100%}header{width:100%;padding:20px 32px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:24px;background:rgba(20,20,22,.85);position:sticky;top:0;z-index:100}header .logo{font-family:var(--font-heading);font-size:1.1em;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}header nav a{font-size:.9em;color:var(--text-muted)}header nav a.active{color:var(--accent)}.vis-btn{margin-left:auto;background:linear-gradient(135deg,#6c3fc5,#4a90d9);color:#fff;font-family:var(--font-heading);font-size:.8em;font-weight:600;padding:7px 16px;border-radius:8px;white-space:nowrap}h1,h2,h3{font-family:var(--font-heading)}h1{font-size:2em;font-weight:700;color:#fff;margin-bottom:12px}h1 span{color:var(--accent)}footer{width:100%;padding:28px 32px 24px;border-top:1px solid var(--border);text-align:center}.slider{position:relative;width:100%}.slider-track{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}.slider-track::-webkit-scrollbar{display:none}.testimonial-slider .testimonial{min-width:300px;flex:0 0 calc(33.333% - 14px);scroll-snap-align:start}</style>
-<link rel="stylesheet" href="style.min.css?v=91">
+<link rel="stylesheet" href="style.min.css?v=92">
 <noscript><style>.fade-in{opacity:1!important;transform:none!important;transition:none!important}</style></noscript>
 <title>Mortek | Android Icon Packs, Idle Games and Books</title>
 <script type="application/ld+json">
@@ -63,63 +63,181 @@
 <header>
   <a href="/" class="logo" aria-label="Mortek home">Mortek</a>
   <nav aria-label="Main navigation">
-    <a href="games-and-apps.html">Games and apps</a> &nbsp;&middot;&nbsp;
-    <a href="books.html">Books</a> &nbsp;&middot;&nbsp;
-    <a href="music.html">Music</a> &nbsp;&middot;&nbsp;
-    <a href="blog.html">Blog</a> &nbsp;&middot;&nbsp;
+    <a href="games-and-apps.html">Games</a>
+    <a href="icon-packs.html">Icon packs</a>
+    <a href="blog.html">Blog</a>
+    <a href="books.html">Books</a>
+    <a href="music.html">Music</a>
     <a href="about.html">About</a>
+    <a href="music_visualizer.html" class="nav-vis">Visualizer</a>
   </nav>
   <a href="music_visualizer.html" class="vis-btn">Visualizer</a>
 </header>
 
 <main id="main-content" class="home-main">
-  <h1>Games, Books &amp; Music by <span>Maurice Moret</span></h1>
-  <p class="subtitle">Build clarity. Build discipline. Build something worth sharing.</p>
+  <!-- HOME:begin -->
+  <section class="home-hero">
+    <div>
+      <h1>Android games and icon packs by <span>Mortek</span></h1>
+      <p>Eight idle and strategy games and 83 icon packs, all on Google Play. An icon pack is &euro;1.99, paid once, with no ads and no subscription.</p>
+      <div class="home-cta"><a class="btn" href="icon-packs.html">See icon packs</a><a class="btn btn--ghost" href="games-and-apps.html">See games</a></div>
+    </div>
+    <div class="launcher">
+      <ul aria-label="Some of our icon packs">
+          <li><a href="liquidglass-icon-pack.html"><img src="apps/icon-packs/liquidglass/icon.webp" alt="" width="72" height="72" decoding="async"><span>Liquid Glass</span></a></li>
+          <li><a href="sakura-icon-pack.html"><img src="apps/icon-packs/sakura/icon.webp" alt="" width="72" height="72" decoding="async"><span>Sakura Anime</span></a></li>
+          <li><a href="pixel-icon-pack.html"><img src="apps/icon-packs/pixel/icon.webp" alt="" width="72" height="72" decoding="async"><span>Pixel Pets</span></a></li>
+          <li><a href="neon-icon-pack.html"><img src="apps/icon-packs/neon/icon.webp" alt="" width="72" height="72" decoding="async"><span>Neon</span></a></li>
+          <li><a href="goldbullion-icon-pack.html"><img src="apps/icon-packs/goldbullion/icon.webp" alt="" width="72" height="72" decoding="async"><span>Gold Bullion</span></a></li>
+          <li><a href="capybara-icon-pack.html"><img src="apps/icon-packs/capybara/icon.webp" alt="" width="72" height="72" decoding="async"><span>Capybara Spa Day</span></a></li>
+          <li><a href="nebula-icon-pack.html"><img src="apps/icon-packs/nebula/icon.webp" alt="" width="72" height="72" decoding="async"><span>Nebula Galaxy</span></a></li>
+          <li><a href="stained-icon-pack.html"><img src="apps/icon-packs/stained/icon.webp" alt="" width="72" height="72" decoding="async"><span>Stained Glass</span></a></li>
+          <li><a href="vaporwave-icon-pack.html"><img src="apps/icon-packs/vaporwave/icon.webp" alt="" width="72" height="72" decoding="async"><span>Vaporwave</span></a></li>
+          <li><a href="woolly-icon-pack.html"><img src="apps/icon-packs/woolly/icon.webp" alt="" width="72" height="72" decoding="async"><span>Woolly</span></a></li>
+          <li><a href="boba-icon-pack.html"><img src="apps/icon-packs/boba/icon.webp" alt="" width="72" height="72" decoding="async"><span>Bubble Tea Buddies</span></a></li>
+          <li><a href="origami-icon-pack.html"><img src="apps/icon-packs/origami/icon.webp" alt="" width="72" height="72" decoding="async"><span>Origami</span></a></li>
+      </ul>
+      <ul class="dock" aria-label="Some of our games">
+          <li><a href="void-swarm.html"><img src="apps/void%20swarm/app_icon-160.webp" alt="" width="72" height="72" decoding="async"><span>Void Swarm</span></a></li>
+          <li><a href="capy-kingdom.html"><img src="apps/capy%20kingdom/app_icon-160.webp" alt="" width="72" height="72" decoding="async"><span>Capy Kingdom</span></a></li>
+          <li><a href="tower-defense-kingdom.html"><img src="apps/tower%20defense%20kingdom/app_icon-160.webp" alt="" width="72" height="72" decoding="async"><span>Tower Defense Kingdom</span></a></li>
+          <li><a href="tiny-legion.html"><img src="apps/tiny%20legion/app_icon-160.webp" alt="" width="72" height="72" decoding="async"><span>Tiny Legion</span></a></li>
+      </ul>
+    </div>
+  </section>
 
-  <div class="cards">
-    <a href="games-and-apps.html" class="card fade-in" aria-label="View games and apps">
-      <div class="icon" aria-hidden="true">&#127918;</div>
-      <h2>Games and Apps</h2>
-      <p>Mobile and browser games, idle incremental, dark fantasy RPG, plus 83 Android icon packs.</p>
-    </a>
-    <a href="books.html" class="card fade-in" aria-label="View books">
-      <div class="icon" aria-hidden="true">&#128218;</div>
-      <h2>Books</h2>
-      <p>Self-help books on clarity, discipline, and personal growth.</p>
-    </a>
-    <a href="music.html" class="card fade-in" aria-label="View music">
-      <div class="icon" aria-hidden="true">&#127925;</div>
-      <h2>Music</h2>
-      <p>Original music across genres, from epic anime gaming to chill lo-fi beats. New releases every week.</p>
-    </a>
+  <section class="home-sec" aria-labelledby="home-games">
+    <div class="home-head"><h2 id="home-games">Games</h2><a href="games-and-apps.html">All games</a></div>
+    <div class="home-games">
+      <article class="home-game">
+        <a class="ip-link" href="tower-defense-kingdom.html"><img src="blog/img/tower-defense-kingdom/banner-360.webp" srcset="blog/img/tower-defense-kingdom/banner-360.webp 360w, blog/img/tower-defense-kingdom/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Tower Defense Kingdom: Idle TD</h3></a>
+        <p>Defend your kingdom across 150 maps with elemental towers, fusion and relics.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.towerdefensekingdom&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Tower Defense Kingdom: Idle TD on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="capy-kingdom.html"><img src="blog/img/capy-kingdom/banner-360.webp" srcset="blog/img/capy-kingdom/banner-360.webp 360w, blog/img/capy-kingdom/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Capy Kingdom: Idle Shooter</h3></a>
+        <p>A calm capybara hero shoots on its own.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.capykingdom&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Capy Kingdom: Idle Shooter on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="tiny-legion.html"><img src="blog/img/tiny-legion/banner-360.webp" srcset="blog/img/tiny-legion/banner-360.webp 360w, blog/img/tiny-legion/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Tiny Legion: Idle Horde</h3></a>
+        <p>Tap to spawn a tiny army, march down the lane and smash the doodle horde!</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.tinylegion&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Tiny Legion: Idle Horde on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="void-swarm.html"><img src="blog/img/void-swarm/banner-360.webp" srcset="blog/img/void-swarm/banner-360.webp 360w, blog/img/void-swarm/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Void Swarm: Idle Survivor</h3></a>
+        <p>Pilot a lone drone against endless alien swarms.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.voidswarm&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Void Swarm: Idle Survivor on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="crystal-garden.html"><img src="blog/img/crystal-garden/banner-360.webp" srcset="blog/img/crystal-garden/banner-360.webp 360w, blog/img/crystal-garden/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Crystal Garden: Idle Merge</h3></a>
+        <p>Merge gems into crystals on 18 floating islands.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.crystalgarden&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Crystal Garden: Idle Merge on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="crypto-mining-tycoon.html"><img src="blog/img/crypto-mining-tycoon/banner-360.webp" srcset="blog/img/crypto-mining-tycoon/banner-360.webp 360w, blog/img/crypto-mining-tycoon/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Crypto Mining: Idle Clicker</h3></a>
+        <p>Tap to mine, buy upgrades, prestige for multipliers, and build the ultimate crypto empire.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.cryptominingtycoon&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Crypto Mining: Idle Clicker on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="stardust-quarry.html"><img src="blog/img/stardust-quarry/banner-360.webp" srcset="blog/img/stardust-quarry/banner-360.webp 360w, blog/img/stardust-quarry/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Stardust Quarry: Idle Miner</h3></a>
+        <p>Idle space miner: 100 cartoon planets, a crew, comets and forge alloys.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.stardustquarry&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Stardust Quarry: Idle Miner on Google Play">Google Play</a>
+      </article>
+      <article class="home-game">
+        <a class="ip-link" href="prism-bastion.html"><img src="blog/img/prism-bastion/banner-360.webp" srcset="blog/img/prism-bastion/banner-360.webp 360w, blog/img/prism-bastion/banner-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>Prism Bastion: Idle Defense</h3></a>
+        <p>Slide your crystal core, pick glass weapons and hold the line.</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.prismbastion&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Prism Bastion: Idle Defense on Google Play">Google Play</a>
+      </article>
+    </div>
+    <p class="home-more">Rather play in the browser? <a href="shadowrealm.html">Shadowrealm: Age of Darkness</a> is our online dark fantasy RPG.</p>
+  </section>
+
+  <section class="home-sec" aria-labelledby="home-packs">
+    <div class="home-head"><h2 id="home-packs">Icon packs</h2><a href="icon-packs.html">All 83 packs</a></div>
+    <p>For Nova, Lawnchair and other launchers that support icon packs. Every pack has 3,100+ icons, matching wallpapers and 16 languages.</p>
+    <div class="ip-grid">
+      <article class="ip-card">
+        <a class="ip-link" href="axolotl-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/axolotl/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Axolotl Bubbles Icon Pack</h3></a>
+        <p>Axolotls in soap bubbles</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.axolotl&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Axolotl Bubbles Icon Pack on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="frosted-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/frosted/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Frosted Crystal: Glass Icons</h3></a>
+        <p>Frosted glass crystal</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.frosted&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Frosted Crystal: Glass Icons on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="cozyisland-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/cozyisland/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Cozy Island Icon Pack</h3></a>
+        <p>Wooden village sign icons</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.cozyisland&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Cozy Island Icon Pack on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="platinum-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/platinum/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Platinum Noir Icon Pack</h3></a>
+        <p>Black glass, platinum lines</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.platinum&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Platinum Noir Icon Pack on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="sushi-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/sushi/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Sushi Icon Pack</h3></a>
+        <p>Nigiri and maki icons</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.sushi&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Sushi Icon Pack on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="memphis80s-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/memphis80s/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Memphis Pop Icon Pack</h3></a>
+        <p>Bold 80s confetti and squiggles</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.memphis80s&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Memphis Pop Icon Pack on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="leather-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/leather/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Stitched Leather: Icon Pack</h3></a>
+        <p>Hand-stitched leather</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.leather&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Stitched Leather: Icon Pack on Google Play">Google Play</a>
+      </article>
+      <article class="ip-card">
+        <a class="ip-link" href="inkwash-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/inkwash/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>Sumi Ink Icon Pack</h3></a>
+        <p>Brush ink and soft grey washes</p>
+        <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.inkwash&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Sumi Ink Icon Pack on Google Play">Google Play</a>
+      </article>
+    </div>
+    <nav class="chip-row chip-row--scroll" aria-label="Icon packs by style">
+      <a class="chip" href="icon-packs.html#glass">Glass and gloss</a>
+      <a class="chip" href="icon-packs.html#metal">Metal, gold and gem</a>
+      <a class="chip" href="icon-packs.html#stone">Stone, marble and ceramic</a>
+      <a class="chip" href="icon-packs.html#craft">Clay, felt, paper and fabric</a>
+      <a class="chip" href="icon-packs.html#candy">Candy, sweets and food</a>
+      <a class="chip" href="icon-packs.html#sky">Cloud, sky and space</a>
+      <a class="chip" href="icon-packs.html#neon">Neon, retro and tech</a>
+      <a class="chip" href="icon-packs.html#chibi">Chibi and kawaii character</a>
+      <a class="chip" href="icon-packs.html#animals">Cute animal and creature</a>
+      <a class="chip" href="icon-packs.html#ink">Ink, line art and print</a>
+      <a class="chip" href="icon-packs.html#cozy">Cozy world and scene</a>
+    </nav>
+  </section>
+
+  <section class="home-sec" aria-labelledby="home-guides">
+    <div class="home-head"><h2 id="home-guides">New on the blog</h2><a href="blog.html">All articles</a></div>
+    <div class="home-guides">
+      <a href="blog/vaporwave-who-the-neon-look-suits.html" class="related-card"><span class="related-badge">Icon Pack</span><h3>Is a Neon Icon Pack for You? Questions Before You Choose Vaporwave</h3></a>
+      <a href="blog/tangram-request-the-missing-pieces-explained.html" class="related-card"><span class="related-badge">Icon Pack</span><h3>Missing Pieces: Asking for an App Tangram Has Not Cut Yet</h3></a>
+      <a href="blog/tiny-legion-ads-auto-battle-free-to-play.html" class="related-card"><span class="related-badge">Game</span><h3>Tiny Legion Ads, Remove Ads and Auto-Battle: How Free to Play Works</h3></a>
+      <a href="blog/prism-bastion-backups-transfer-code-settings.html" class="related-card"><span class="related-badge">Game</span><h3>Prism Bastion New Phone Guide: Transfer Code, Daily Backups and Settings</h3></a>
+      <a href="blog/whole-health-30-day-plan-small-steps.html" class="related-card"><span class="related-badge">Book</span><h3>A Simple 30 Day Plan for Whole-Person Wellness, One Small Step a Day</h3></a>
+      <a href="blog/read-people-improve-your-body-language.html" class="related-card"><span class="related-badge">Book</span><h3>How to Improve Your Own Body Language Without Faking It</h3></a>
+    </div>
+  </section>
+
+  <div class="home-sec home-duo">
+    <section class="home-panel" aria-labelledby="home-books">
+      <h2 id="home-books">Books</h2>
+      <p>Self-help books by Maurice Moret on clarity, discipline and personal growth. <a href="books.html">See the books</a></p>
+      <div class="home-strip"><img src="books/book_banners_and_square_images/Stop%20Overthinking%201000x1000-256.webp" alt="Stop Overthinking" width="256" height="256" loading="lazy" decoding="async"><img src="books/book_banners_and_square_images/The%20Stoic%20Mind%201000x1000-256.webp" alt="The Stoic Mind" width="256" height="256" loading="lazy" decoding="async"><img src="books/book_banners_and_square_images/Dopamine%20Detox%201000x1000-256.webp" alt="Dopamine Detox" width="256" height="256" loading="lazy" decoding="async"><img src="books/book_banners_and_square_images/The%20Discipline%20Blueprint%201000x1000-256.webp" alt="The Discipline Blueprint" width="256" height="256" loading="lazy" decoding="async"></div>
+    </section>
+    <section class="home-panel" aria-labelledby="home-music">
+      <h2 id="home-music">Music</h2>
+      <p>Original music, from epic anime gaming to lo-fi beats. <a href="music.html">Listen</a> or try the <a href="music_visualizer.html">visualizer</a>.</p>
+      <div class="home-strip home-strip--music"><img src="apps/video-posters/v-PLeP3KCnW1vyjTZAIb_Bc1vK6wdTlios6D.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><img src="apps/video-posters/v-PLeP3KCnW1vygHn1YMhNqFlXHCqOJ2Thah.webp" alt="" width="640" height="360" loading="lazy" decoding="async"></div>
+    </section>
   </div>
-
-  <section class="ip-posts fade-in" aria-label="Android icon packs">
-    <h2>Android icon packs</h2>
-    <p style="max-width:680px;margin:0 auto 20px;text-align:center;line-height:1.6">83 hand-made icon packs for Nova, Lawnchair and other launchers, each with 3,100+ icons, matching wallpapers and 16 languages. One payment of EUR 1,99 per pack, no ads.</p>
-    <div class="related-grid">
-      <a href="liquidglass-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>Liquid Glass frosted icon pack</h4></a>
-      <a href="neon-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>Neon glowing tube icon pack</h4></a>
-      <a href="kawaii-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>Kawaii Friends pastel icon pack</h4></a>
-      <a href="axolotl-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>Axolotl Bubbles icon pack</h4></a>
-      <a href="sakura-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>Sakura Anime icon pack</h4></a>
-      <a href="pixel-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>Pixel Pets retro icon pack</h4></a>
-    </div>
-    <p style="text-align:center;margin-top:18px"><a href="icon-packs.html" style="color:var(--accent)">See all 83 Android icon packs &rarr;</a></p>
-  </section>
-
-  <section class="ip-posts fade-in" aria-label="Latest guides">
-    <h2>Latest guides</h2>
-    <div class="related-grid">
-      <a href="blog/axolotl-bubbles-apply-setup-step-by-step.html" class="related-card"><span class="related-badge">Guide</span><h4>How to Set Up Axolotl Bubbles: From Install to Applied Icons</h4></a>
-      <a href="blog/frosted-crystal-apply-and-first-evening-setup-guide.html" class="related-card"><span class="related-badge">Guide</span><h4>Frosted Crystal in Ten Minutes: Apply, Check and Tidy</h4></a>
-      <a href="blog/tangram-three-cuts-explained.html" class="related-card"><span class="related-badge">Explained</span><h4>Three Cuts and a Colour Sweep: How a Tangram Icon Is Made</h4></a>
-      <a href="blog/tiny-legion-beginner-tips-first-battles.html" class="related-card"><span class="related-badge">Tips</span><h4>Tiny Legion Beginner Tips: How to Win Your First Battles</h4></a>
-      <a href="blog/capy-kingdom-beginner-tips.html" class="related-card"><span class="related-badge">Tips</span><h4>Capy Kingdom: Idle Shooter Beginner Tips for Day One</h4></a>
-      <a href="blog/crystal-garden-beginner-tips-first-hour.html" class="related-card"><span class="related-badge">Tips</span><h4>Crystal Garden Beginner Tips for Your First Hour of Merging</h4></a>
-    </div>
-    <p style="text-align:center;margin-top:18px"><a href="blog.html" style="color:var(--accent)">All articles &rarr;</a></p>
-  </section>
+  <!-- HOME:end -->
 
   <section class="home-testimonials fade-in">
     <h2 class="section-heading">What People Say</h2>
@@ -179,6 +297,6 @@
   <p>&copy; 2026 Mortek</p>
 </footer>
 
-<script defer src="site.min.js?v=6"></script>
+<script defer src="site.min.js?v=7"></script>
 </body>
 </html>

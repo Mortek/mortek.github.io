@@ -49,7 +49,7 @@ for slug, pack in owner.items():
     h1 = re.search(r"<h1>(.*?)</h1>", t, re.S)
     by_pack.setdefault(pack, []).append((slug, html.unescape(h1.group(1)) if h1 else slug))
 
-BLOG = open("blog.html", encoding="utf-8").read()
+BLOG = open("posts-src/blog_cards.html", encoding="utf-8").read()
 
 
 def badge_of(slug):

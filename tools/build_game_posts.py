@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build game blog posts from posts-src/<game>/<slug>.json + <slug>.html (body fragment).
-Writes blog/<slug>.html, then rewrites the game cards between the GAME-POSTS markers in blog.html,
+Writes blog/<slug>.html, then rewrites the game cards between the GAME-POSTS markers in posts-src/blog_cards.html,
 the feed items between the GAME-POSTS markers in feed.xml. Run: python3 -I tools/build_game_posts.py"""
 import json, glob, os, re, html
 from datetime import datetime
@@ -136,16 +136,16 @@ for p in posts:
 ''' + footer
     open(f"blog/{slug}.html", "w", encoding="utf-8").write(page)
 
-# blog.html cards (newest first) between markers
+# blog cards (newest first) between markers
 cards = "".join(f'''    <a href="blog/{p["slug"]}.html" class="article-card fade-in" data-type="{"books" if GAMES[p["game"]].get("kind") == "book" else "games"}" data-game="{p["game"]}">
       <span class="article-badge">{esc(p["badge"])}</span><span class="article-type article-type--{"book" if GAMES[p["game"]].get("kind") == "book" else "game"}">{"Book" if GAMES[p["game"]].get("kind") == "book" else "Game"}</span>
       <h3>{esc(p["title"])}</h3>
       <p>{esc(p["card"])}</p>
     </a>
 ''' for p in reversed(posts))
-b = open("blog.html", encoding="utf-8").read()
+b = open("posts-src/blog_cards.html", encoding="utf-8").read()
 b = re.sub(r"(<!-- GAME-POSTS -->\n).*?(    <!-- /GAME-POSTS -->)", lambda m: m.group(1) + cards + m.group(2), b, flags=re.S)
-open("blog.html", "w", encoding="utf-8").write(b)
+open("posts-src/blog_cards.html", "w", encoding="utf-8").write(b)
 
 items = "".join(f'''  <item>
     <title>{esc(p["title"])}</title>

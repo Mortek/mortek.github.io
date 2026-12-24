@@ -4,6 +4,7 @@ generate-sitemap.sh). Idempotent, writes a file only when its text changes. It k
 whatever a builder or a copied template page writes:
 
   versions  the ?v= of style.min.css and site.min.js on every page and in the sw.js precache list (CSS_V and JS_V below).
+  menu      the header menu (MENU below), so a new menu item is one line here.
   grids     no fade-in on the big card grids.
   play      a Play referrer on every link to an app on Google Play, by page type (game, pack, hub, style, blog), so the
             Play Console acquisition report shows installs from the site. The JSON-LD urls stay clean.
@@ -22,8 +23,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
 
 # Raise after `make css` or `make js` changed the minified file, together with CACHE in sw.js.
-CSS_V = 91
-JS_V = 6
+CSS_V = 92
+JS_V = 7
 
 SKIP = ("node_modules/", "tools/", "marketing-video/", "posts-src/", "docs/", "shadowrealm-shots/")
 
@@ -31,6 +32,22 @@ SKIP = ("node_modules/", "tools/", "marketing-video/", "posts-src/", "docs/", "s
 def versions(t):
     t = re.sub(r"style\.min\.css\?v=\d+", f"style.min.css?v={CSS_V}", t)
     return re.sub(r"site\.min\.js\?v=\d+", f"site.min.js?v={JS_V}", t)
+
+
+MENU = [("games-and-apps.html", "Games"), ("icon-packs.html", "Icon packs"), ("blog.html", "Blog"), ("books.html", "Books"), ("music.html", "Music"), ("about.html", "About")]
+
+
+def menu(path, t):
+    """The header menu, the same on every page. The Visualizer is a button beside it on wide screens (.vis-btn) and the
+    last item of the menu on phones (.nav-vis)."""
+    m = re.search(r'<nav aria-label="Main navigation">.*?</nav>', t, re.S)
+    if not m:
+        return t
+    prefix = "../" * path.count("/")
+    active = re.search(r'href="(?:\.\./)*([^"]+)" class="active"', m.group(0))
+    active = "icon-packs.html" if path.endswith(("-icon-pack.html", "icon-packs.html")) and "/" not in path and not path.startswith("blog") else active and active.group(1)
+    links = "".join(f'    <a href="{prefix}{h}"{" class=" + chr(34) + "active" + chr(34) if h == active else ""}>{label}</a>\n' for h, label in MENU)
+    return t[: m.start()] + f'<nav aria-label="Main navigation">\n{links}    <a href="{prefix}music_visualizer.html" class="nav-vis">Visualizer</a>\n  </nav>' + t[m.end():]
 
 
 def grids(t):
@@ -104,7 +121,7 @@ def images(path, t):
 
 
 def page(path, t):
-    return images(path, speed(video(path, play(path, grids(versions(t))))))
+    return images(path, speed(video(path, play(path, grids(menu(path, versions(t)))))))
 
 
 def main():

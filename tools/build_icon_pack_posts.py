@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Icon pack blog posts: generate the posts that do not exist yet, refresh the screenshots in all of them,
-and rebuild the icon pack cards in blog.html, the items in feed.xml and the blog entries in sitemap.xml.
+and rebuild the icon pack cards in posts-src/blog_cards.html, the items in feed.xml and the blog entries in sitemap.xml.
 
 Run: python3 -I tools/build_icon_pack_posts.py
 
@@ -445,7 +445,7 @@ def main():
 
     # cards, feed items, sitemap for every icon pack post
     new_slugs = {p["slug"] for p in posts.values()}
-    b = rd("blog.html")
+    b = rd("posts-src/blog_cards.html")
     f = rd("feed.xml")
     keep = lambda text: any(f"blog/{s}.html" in text for s in skip_slugs)
     old_cards = re.findall(r'    <a href="blog/[^"]*icon-pack-story\.html".*?</a>\n', b, flags=re.S)
@@ -456,7 +456,7 @@ def main():
     order = sorted(posts.values(), key=lambda x: (-int(x.get("date", DATE).replace("-", "")), x["slug"]))
     new_cards = "".join(card(p["slug"], p["title"], p["description"]) for p in order)
     b = b.replace("    <!-- GAME-POSTS -->\n", "    <!-- ICON-PACK-POSTS -->\n" + new_cards + "".join(old_cards) + "    <!-- /ICON-PACK-POSTS -->\n    <!-- GAME-POSTS -->\n", 1)
-    wr("blog.html", b)
+    wr("posts-src/blog_cards.html", b)
 
     old_items = re.findall(r"  <item>\n(?:(?!</item>).)*?icon-pack-story\.html.*?</item>\n\n", f, flags=re.S)
     old_items = [i for i in old_items if not any(f"blog/{s}.html" in i for s in new_slugs) and not keep(i)]

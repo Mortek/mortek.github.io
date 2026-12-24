@@ -4,7 +4,7 @@
 Source: posts-src/icon-packs-extra/<pack>/<slug>.json + <slug>.html (body fragment, see docs/BLOG_POST_SPEC.md).
 Writes blog/<slug>.html (same page template as the game posts, banner and icon from apps/icon-packs/<pack>/,
 link to <pack>-icon-pack.html and the Google Play link), then rewrites the cards between the PACK-EXTRA-POSTS
-markers in blog.html and the items between the same markers in feed.xml (markers are inserted after the
+markers in posts-src/blog_cards.html and the items between the same markers in feed.xml (markers are inserted after the
 ICON-PACK-POSTS block when missing). The sitemap comes from generate-sitemap.sh (it scans blog/*.html).
 Idempotent. Run: python3 -I tools/build_pack_extra_posts.py   No em dashes. Nothing is pushed."""
 import glob, html, json, os, re, sys
@@ -219,7 +219,7 @@ def put(path, indent, body, after):
     open(path, "w", encoding="utf-8").write(t)
 
 
-put("blog.html", "    ", cards, "    <!-- /ICON-PACK-POSTS -->")
+put("posts-src/blog_cards.html", "    ", cards, "    <!-- /ICON-PACK-POSTS -->")
 put("feed.xml", "  ", items, "  <!-- /ICON-PACK-POSTS -->")
 
 # sitemap: stories keep their old URL, so the entry normally exists; add it when missing (generate-sitemap.sh rewrites the file anyway)

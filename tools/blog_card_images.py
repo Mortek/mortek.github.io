@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Puts the landscape banner of each post on top of its card in blog.html (idempotent).
-Run LAST after any builder that rewrites blog.html cards (build_game_posts, build_icon_pack_posts, build_pack_extra_posts,
+"""Puts the landscape banner of each post on top of its card in posts-src/blog_cards.html (idempotent).
+Run LAST after any builder that rewrites the cards (build_game_posts, build_icon_pack_posts, build_pack_extra_posts,
 build_book_posts). The image is the first <div class="article-banner"> image of the post page."""
 import html, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-b = open("blog.html", encoding="utf-8").read()
+b = open("posts-src/blog_cards.html", encoding="utf-8").read()
 b = re.sub(r'\s*<img class="article-card-img"[^>]*>', "", b)
 
 CARD = re.compile(r'(<a href="blog/([^"]+)\.html" class="article-card[^>]*>)')
@@ -41,5 +41,5 @@ def repl(m):
 
 
 b2 = CARD.sub(repl, b)
-open("blog.html", "w", encoding="utf-8").write(b2)
+open("posts-src/blog_cards.html", "w", encoding="utf-8").write(b2)
 print(f"{len(CARD.findall(b2)) - len(missing)} cards with image, {len(missing)} without: {missing[:5]}")

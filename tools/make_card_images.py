@@ -2,7 +2,7 @@
 """One unique landscape card image per blog post: blog/card/<slug>.webp (800x400).
 Left: type pill, the post title and the series name. Right: the post's own inline figure (or a crop of its banner, or the
 book cover), so no two cards look alike. Needs Pillow and DejaVu Sans Bold. Run after the post builders, before blog_card_images.py.
-Usage: make_card_images.py [slug ...]  (no argument: every card in blog.html; existing images are rebuilt)."""
+Usage: make_card_images.py [slug ...]  (no argument: every card in posts-src/blog_cards.html; existing images are rebuilt)."""
 import hashlib, html, os, re, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
@@ -12,7 +12,7 @@ W, H = 800, 400
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 OUT = "blog/card"
 os.makedirs(OUT, exist_ok=True)
-blog = open("blog.html", encoding="utf-8").read()
+blog = open("posts-src/blog_cards.html", encoding="utf-8").read()
 CARD = re.compile(r'<a href="blog/([^"]+)\.html" class="article-card[^>]*data-type="([^"]+)"[^>]*>(.*?)</a>', re.S)
 
 

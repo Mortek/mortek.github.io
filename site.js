@@ -14,6 +14,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
 
+  /* === Phone menu: bring the current page into view in the scrolling menu === */
+  const here = document.querySelector('header nav .active');
+  if (here && here.offsetLeft + here.offsetWidth > window.innerWidth - 40) here.parentElement.scrollLeft = here.offsetLeft - here.parentElement.offsetLeft - 60;
+
   /* === YouTube click-to-load: nothing is requested from YouTube before the click === */
   document.addEventListener('click', e => {
     const a = e.target.closest('.yt-lite');
@@ -131,41 +135,47 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  /* === Blog filters: type (books/games) + topic === */
-  const filters = document.querySelectorAll('.filter-btn');
-  const typeBtns = document.querySelectorAll('.type-btn');
-  if (filters.length) {
-    const cards = document.querySelectorAll('.article-card');
-    let cat = 'all', type = 'all';
-    const badgeOf = card => { const b = card.querySelector('.article-badge'); return b ? b.textContent.trim() : ''; };
+  /* === Icon pack finder (icon-packs.html): name search and style chips. Without script the chips are plain jump links. === */
+  const finder = document.getElementById('ip-q');
+  if (finder) {
+    const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/colour/g, 'color');
+    const chips = [...document.querySelectorAll('.ip-tools .chip')];
+    const status = document.querySelector('.ip-count');
+    const initial = status.textContent;
+    const sections = [...document.querySelectorAll('.ip-family, .ip-incoming')].map(el => ({
+      el,
+      cards: [...el.querySelectorAll('.ip-card')].map(c => ({ c, text: norm([...c.querySelectorAll('h3, p')].map(x => x.textContent).join(' ')) }))
+    }));
+    let style = '';
     const apply = () => {
-      /* topic buttons with no card in the chosen type are hidden; a hidden active topic falls back to All */
-      const present = new Set();
-      cards.forEach(card => { if (type === 'all' || card.dataset.type === type) present.add(badgeOf(card)); });
-      filters.forEach(b => { b.hidden = b.dataset.filter !== 'all' && !present.has(b.dataset.filter); });
-      if (cat !== 'all' && !present.has(cat)) {
-        cat = 'all';
-        filters.forEach(b => b.classList.toggle('active', b.dataset.filter === 'all'));
-      }
-      cards.forEach(card => {
-        const okCat = cat === 'all' || badgeOf(card) === cat;
-        const okType = type === 'all' || card.dataset.type === type;
-        card.classList.toggle('filter-hidden', !(okCat && okType));
+      const words = norm(finder.value).split(/\s+/).filter(Boolean);
+      let n = 0;
+      sections.forEach(s => {
+        let shown = 0;
+        s.cards.forEach(({ c, text }) => {
+          const ok = (!style || s.el.id === style) && words.every(w => text.includes(w));
+          c.hidden = !ok;
+          if (ok) shown++;
+        });
+        s.el.hidden = !shown;
+        n += shown;
       });
+      chips.forEach(a => {
+        if (a.hash.slice(1) === (style || 'all-packs')) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+      status.textContent = !style && !words.length ? initial
+        : n ? n + (n === 1 ? ' pack' : ' packs') + (words.length ? ' for "' + finder.value.trim() + '"' : '')
+        : 'No pack matches "' + finder.value.trim() + '". Try a style such as glass, neon or cute.';
     };
-    filters.forEach(btn => btn.addEventListener('click', () => {
-      filters.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      cat = btn.dataset.filter; apply();
+    chips.forEach(a => a.addEventListener('click', e => {
+      e.preventDefault();
+      style = a.hash === '#all-packs' ? '' : a.hash.slice(1);
+      finder.value = '';
+      apply();
     }));
-    typeBtns.forEach(btn => btn.addEventListener('click', () => {
-      typeBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      type = btn.dataset.type; apply();
-    }));
-    const q = new URLSearchParams(location.search).get('type') || location.hash.slice(1);
-    const pre = q && document.querySelector('.type-btn[data-type="' + q + '"]');
-    if (pre) pre.click();
+    finder.addEventListener('input', () => { style = ''; apply(); });
+    if (finder.value) apply();
   }
 
   /* === Blog post TOC === */

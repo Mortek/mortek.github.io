@@ -97,6 +97,9 @@ for f in sorted(pages):
     if re.search(r'href="https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+"', txt):
         errors.append(f"{f}: Play link without referrer, run tools/site_pass.py")
 
+    if "Main navigation" in txt and not re.search(r'href="(\.\./)?icon-packs\.html"(?: class="active")?>Icon packs</a>', txt):
+        errors.append(f"{f}: old header menu, run tools/site_pass.py")
+
     if re.search(r'<iframe[^>]*youtube|<script src="[^"]*site\.min\.js|\.fade-in\{opacity:0\}|class="article-banner">\s*<img[^>]*loading="lazy"', txt):
         errors.append(f"{f}: old video embed, blocking script, hidden fade-in or lazy banner, run tools/site_pass.py")
 
@@ -137,10 +140,20 @@ feed = open("feed.xml", encoding="utf-8").read()
 for slug in re.findall(r"<link>https://mortek\.github\.io/(blog/[^<]+)</link>", feed):
     if not os.path.exists(slug):
         errors.append(f"feed: missing {slug}")
-blog = open("blog.html", encoding="utf-8").read()
+# every post can be reached: blog.html links to the first page of each archive, each page to the next, and a card links to the post
+todo, seen = ["blog.html"], set()
+while todo:
+    f = todo.pop()
+    if f in seen or not os.path.exists(f):
+        continue
+    seen.add(f)
+    links = re.findall(r'href="(blog[a-z0-9/-]*\.html)"', open(f, encoding="utf-8").read())
+    todo += [x for x in links if x.startswith("blog-")]
+    seen |= {x for x in links if x.startswith("blog/")}
+for post in glob.glob("blog/*.html"):
+    if post not in seen:
+        errors.append(f"{post}: no link from blog.html or its archives, run tools/blog_archives.py")
 for post in glob.glob("blog/*icon-pack-story.html"):
-    if post not in blog:
-        errors.append(f"blog.html lacks a card for {post}")
     if f"{DOMAIN}/{post}" not in feed:
         errors.append(f"feed lacks {post}")
     if f"{DOMAIN}/{post}" not in sm:

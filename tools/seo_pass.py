@@ -366,7 +366,7 @@ def post_info(slug):
     return html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else slug
 
 
-BLOG = rd("blog.html")
+BLOG = rd("posts-src/blog_cards.html")
 
 
 def badge_of(slug):
@@ -502,41 +502,36 @@ def hub_pass():
     t = t.replace("<b>3,250+</b> icons per pack", "<b>3,100+</b> icons per pack").replace("3,250+ icons each", "3,100+ icons each")
     # cards -> family sections
     cards = {}
-    for m in re.finditer(r'    <article class="ip-card">\n.*?\n    </article>\n', t, re.S):
-        pk = re.search(r'href="([a-z0-9]+)-icon-pack\.html"', m.group(0)).group(1)
-        cards[pk] = m.group(0)
+    for m in re.finditer(ip_common.CARD_RE, t, re.S):
+        cards[next(iter(ip_common.parse_cards(m.group(0))))] = m.group(0)
     if cards:
         # keep the live-cards staging grid (the hub builder adds new cards there) and drop old family sections
         t = re.sub(r"\n  <!-- FAMILIES:begin -->.*?<!-- FAMILIES:end -->\n", "", t, flags=re.S)
-        t = re.sub(r'    <article class="ip-card">\n.*?\n    </article>\n', "", t, flags=re.S)
-        secs, nav = [], []
+        t = re.sub(ip_common.CARD_RE, "", t, flags=re.S)
+        secs, chips = [], ['<a class="chip" href="#all-packs" aria-current="true">All</a>']
         for key, (name, packs) in ip_common.FAMILIES.items():
-            inner = []
-            for pk in packs:
-                c = cards.get(pk)
-                if not c:
-                    continue
-                c = c.replace("<h2>", '<h3 style="font-size:1.1em;color:#fff;margin-bottom:6px">').replace("</h2>", "</h3>", 1)
-                inner.append(c)
+            inner = [cards[pk] for pk in packs if pk in cards]
             if not inner:
                 continue
-            nav.append(f'<a href="#{key}">{esc(name)}</a>')
-            secs.append(f'  <section class="ip-family" id="{key}">\n    <h2 style="text-align:center;margin:40px 0 16px">{esc(name)} icon packs</h2>\n    <div class="ip-grid">\n' + "".join(inner) + "    </div>\n  </section>\n")
-        navp = '  <p class="ip-fam-nav" style="text-align:center;line-height:2">Browse by style: ' + " &middot; ".join(nav) + "</p>\n"
-        navp += ('  <p class="ip-fam-nav" style="text-align:center;line-height:2">Style guides: '
-                 + " &middot; ".join(f'<a href="{f}">{p["nav"]} icon packs</a>' for f, p in build_style_pages.PAGES.items()) + "</p>\n")
-        block = "\n  <!-- FAMILIES:begin -->\n" + navp + "".join(secs) + "  <!-- FAMILIES:end -->\n"
+            chips.append(f'<a class="chip" href="#{key}">{esc(name)}<b>{len(inner)}</b></a>')
+            secs.append(f'  <section class="ip-family" id="{key}">\n    <h2>{esc(name)} icon packs</h2>\n    <div class="ip-grid">\n' + "".join(inner) + "    </div>\n  </section>\n")
+        soon = t.count("ip-card-soon")
+        if soon:
+            chips.append(f'<a class="chip" href="#incoming">Coming soon<b>{soon}</b></a>')
+        # search and chips: site.js filters the cards that are already in the page
+        tools = ('  <div class="ip-tools" id="all-packs">\n'
+                 f'    <div class="ip-search"><input type="search" id="ip-q" placeholder="Search {n + soon} packs by name" aria-label="Search icon packs by name" autocomplete="off" spellcheck="false"></div>\n'
+                 '    <nav class="chip-row chip-row--scroll" aria-label="Icon packs by style">\n      ' + "\n      ".join(chips) + "\n    </nav>\n"
+                 f'    <p class="ip-count" role="status">{n} packs on Google Play{f", {soon} coming soon" if soon else ""}</p>\n  </div>\n')
+        guides = ('  <nav class="ip-guides" aria-labelledby="ip-guides-h">\n    <h2 id="ip-guides-h">Style guides</h2>\n    <div class="chip-row">\n      '
+                  + "\n      ".join(f'<a class="chip" href="{f}">{p["nav"]} icon packs</a>' for f, p in build_style_pages.PAGES.items()) + "\n    </div>\n  </nav>\n")
+        block = "\n  <!-- FAMILIES:begin -->\n" + tools + "".join(secs) + "  <!-- FAMILIES:end -->\n"
         end = t.index("<!-- /LIVE-CARDS -->")
         end = t.index("</div>\n", end) + len("</div>\n")
         t = t[:end] + block + t[end:]
-    # named anchors on the cards
-    def named(m):
-        pk = m.group(1)
-        try:
-            return f'<a class="ip-details" href="{pk}-icon-pack.html">{esc(info(pk)[1])} icon pack</a>'
-        except Exception:
-            return m.group(0)
-    t = re.sub(r'<a class="ip-details" href="([a-z0-9]+)-icon-pack\.html">(?:Details|[^<]* icon pack)</a>', named, t)
+        t = re.sub(r'  <nav class="ip-guides".*?</nav>\n', "", t, flags=re.S)
+        t = t.replace("</main>", guides + "</main>", 1)
+    t = re.sub(r'<noscript><style>(?:\.ip-search\{display:none\})?', "<noscript><style>.ip-search{display:none}", t, count=1)
     save(path, o, t)
 
 
@@ -547,14 +542,11 @@ def other_pass():
     t = re.sub(r"\b\d+ icon packs", f"{n} icon packs", t)
     t = fix_count(t, "3,200+")
     save(p, o, t)
-    p = "index.html"
+    p = "posts-src/blog_cards.html"
     t = o = rd(p)
-    t = re.sub(r"\b\d+ (hand-made icon packs|Android icon packs)", lambda m: f"{n} {m.group(1)}", t)
-    t = re.sub(r"all \d+ Android icon packs", f"all {n} Android icon packs", t)
-    save(p, o, t)
+    save(p, o, fix_count(t, "3,200+"))
     p = "blog.html"
     t = o = rd(p)
-    t = fix_count(t, "3,200+")
     title = "Blog: Android Icon Pack Guides, Game Tips and Books | Mortek"
     desc = "Guides for Android icon packs and Nova or Lawnchair setup, tips for our idle games and articles on mindset and habits from the Clarity Series books."
     t = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", t, count=1)

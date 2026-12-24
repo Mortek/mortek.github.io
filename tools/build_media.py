@@ -5,7 +5,8 @@
                                         before a click (vertical videos 360x640)
   apps/<game>/app_icon-160.webp, -240   the game icon for the cards (80 px) and the game pages and posts (120 px)
   apps/<game>/screenshots/<n>-360.webp  smaller portrait screenshots, and -540 when the source is wider than that
-  books/.../<title> 1000x1000-256.webp  the cover square at the size of the post footer
+  blog/img/<game>/banner-360.webp, -720 the game banner for the cards on the home page
+  books/.../<title> 1000x1000-256.webp the cover square at the size of the post footer
   shadowrealm-shots/<n>.webp, -640      WebP instead of the PNG files
 
 Existing files are kept, --force rewrites them. Needs the network for new videos only. Nothing is pushed."""
@@ -98,6 +99,10 @@ def main():
             for size in (360, 540):
                 if size < w:
                     scaled(src, src[:-5] + f"-{size}.webp", size)
+    for src in glob.glob("blog/img/*/banner.webp"):
+        if not src.startswith(("blog/img/book-", "blog/img/shadowrealm/")):
+            for w in (360, 720):  # game cards on the home page
+                scaled(src, src[:-5] + f"-{w}.webp", w)
     for src in glob.glob("books/book_banners_and_square_images/* 1000x1000.webp"):
         scaled(src, src[:-5] + "-256.webp", 256)
     for src in glob.glob("shadowrealm-shots/*.png"):
