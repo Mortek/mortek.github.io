@@ -97,6 +97,15 @@ for f in sorted(pages):
     if re.search(r'href="https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+"', txt):
         errors.append(f"{f}: Play link without referrer, run tools/site_pass.py")
 
+    if re.search(r'<iframe[^>]*youtube|<script src="[^"]*site\.min\.js|\.fade-in\{opacity:0\}|class="article-banner">\s*<img[^>]*loading="lazy"', txt):
+        errors.append(f"{f}: old video embed, blocking script, hidden fade-in or lazy banner, run tools/site_pass.py")
+
+# versions: every page and the precache list of sw.js ask for the same css and js
+for name in ("style.min.css", "site.min.js"):
+    seen = {v for f in pages + ["sw.js"] for v in re.findall(re.escape(name) + r"\?v=(\d+)", open(f, encoding="utf-8").read())}
+    if len(seen) != 1:
+        errors.append(f"{name}: versions {sorted(seen)} in use, run tools/site_pass.py")
+
 # sitemap
 sm = open("sitemap.xml", encoding="utf-8").read()
 locs = re.findall(r"<loc>([^<]+)</loc>", sm)

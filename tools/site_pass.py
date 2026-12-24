@@ -7,17 +7,23 @@ whatever a builder or a copied template page writes:
   grids     no fade-in on the big card grids.
   play      a Play referrer on every link to an app on Google Play, by page type (game, pack, hub, style, blog), so the
             Play Console acquisition report shows installs from the site. The JSON-LD urls stay clean.
+  video     every YouTube iframe becomes a click-to-load still (ip_common.yt_lite, stills from build_media.py).
+  speed     site.min.js deferred, no inline rule that hides .fade-in content before the script runs, blog banners eager.
+  images    small WebP game icons, portrait screenshots with srcset, small book squares (files from build_media.py).
 No em dashes. Nothing is pushed."""
 import glob
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402
 
 # Raise after `make css` or `make js` changed the minified file, together with CACHE in sw.js.
-CSS_V = 90
-JS_V = 5
+CSS_V = 91
+JS_V = 6
 
 SKIP = ("node_modules/", "tools/", "marketing-video/", "posts-src/", "docs/", "shadowrealm-shots/")
 
@@ -51,8 +57,54 @@ def play(path, t):
     return re.sub(r'(href="https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+)(?:&(?:amp;)?referrer=[^"&]*)?(?=["&])', lambda m: m.group(1) + ref, t)
 
 
+def video(path, t):
+    prefix = "../" * path.count("/")
+
+    def lite(embed, title, at):
+        poster = ip_common.yt_poster(embed)
+        if not os.path.exists(poster):
+            raise SystemExit(f"{path}: {poster} is missing, run tools/build_media.py first")
+        return ip_common.yt_lite(embed, title, prefix, tall=t[:at].endswith('<div class="yt-tall">'))
+
+    # an existing block is written again too: seo_pass.py changes only the id inside data-embed
+    return re.sub(r'<iframe src="(https://www\.youtube(?:-nocookie)?\.com/embed/[^"]+)" title="([^"]*)"[^>]*></iframe>'
+                  r'|<a class="yt-lite" [^>]*?data-embed="([^"]+)" data-title="([^"]*)".*?</a>',
+                  lambda m: lite(m.group(1) or m.group(3), m.group(2) if m.group(1) else m.group(4), m.start()), t, flags=re.S)
+
+
+def speed(t):
+    t = re.sub(r'<script src="((?:\.\./|/)*site\.min\.js)', r'<script defer src="\1', t)
+    t = t.replace(".fade-in{opacity:0}", "")
+    return re.sub(r'(<div class="article-banner">(?:(?!</div>).)*?<img (?:(?!</div>)[^>])*?) loading="lazy"', r'\1 fetchpriority="high"', t, count=1, flags=re.S)
+
+
+def images(path, t):
+    icon = 160 if path == "games-and-apps.html" else 240
+
+    def tag(m):
+        s = m.group(0)
+        s = re.sub(r'(src="[^"]*/app_icon)\.png"', rf'\1-{icon}.webp"', s)
+        if icon == 160 and "app_icon" in s:
+            s = s.replace(' fetchpriority="high"', "")
+        if 'width="256"' in s:
+            s = s.replace(' 1000x1000.webp"', ' 1000x1000-256.webp"')
+        shot = re.search(r' src="(apps/[^"/]+/screenshots/\d+)\.webp"', s)
+        if shot and "srcset" not in s:
+            stem = shot.group(1)
+            w, h = (int(re.search(rf'{k}="(\d+)"', s).group(1)) for k in ("width", "height"))
+            sizes = [x for x in (360, 540) if os.path.exists(stem.replace("%20", " ") + f"-{x}.webp")]
+            if h > w and sizes:
+                full = 720 if 540 in sizes else 540
+                srcset = ", ".join([f"{stem}-{x}.webp {x}w" for x in sizes] + [f"{stem}.webp {full}w"])
+                # .screenshot-slider shows them 400 px high, 320 px on phones
+                s = s.replace(shot.group(0), f'{shot.group(0)} srcset="{srcset}" sizes="(max-width:640px) {round(320 * w / h)}px, {round(400 * w / h)}px"')
+        return s
+
+    return re.sub(r"<img [^>]*>", tag, t)
+
+
 def page(path, t):
-    return play(path, grids(versions(t)))
+    return images(path, speed(video(path, play(path, grids(versions(t))))))
 
 
 def main():

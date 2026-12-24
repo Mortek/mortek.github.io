@@ -1,11 +1,33 @@
 document.addEventListener('DOMContentLoaded', () => {
-  /* === Fade-in observer === */
+  /* === Fade-in observer ===
+     Content is visible by default. Only blocks below the first screen are hidden (fade-wait) until they scroll in;
+     blocks taller than the screen are never hidden. */
+  const seen = new WeakSet();
   const obs = new IntersectionObserver(entries => {
     entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('in-view'); obs.unobserve(e.target); }
+      const el = e.target, r = e.boundingClientRect;
+      const wait = !seen.has(el) && !e.isIntersecting && r.top >= window.innerHeight && r.height < window.innerHeight;
+      if (wait) el.classList.add('fade-wait');
+      else if (e.isIntersecting || !seen.has(el)) { el.classList.remove('fade-wait'); el.classList.add('in-view'); obs.unobserve(el); }
+      seen.add(el);
     });
   }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+  /* === YouTube click-to-load: nothing is requested from YouTube before the click === */
+  document.addEventListener('click', e => {
+    const a = e.target.closest('.yt-lite');
+    if (!a || e.button || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const f = document.createElement('iframe');
+    f.src = a.dataset.embed + (a.dataset.embed.includes('?') ? '&' : '?') + 'autoplay=1';
+    f.title = a.dataset.title;
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    a.replaceWith(f);
+    f.focus();
+  });
 
   /* === Service worker === */
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');

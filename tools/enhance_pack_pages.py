@@ -63,7 +63,7 @@ def block(pack, name):
     if vid:
         out.append(f'''  <section class="ip-trailer fade-in" aria-label="Trailer">
     <h2>Watch the trailer</h2>
-    <div class="ip-trailer-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html.escape(name, quote=True)} trailer" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="ip-trailer-frame">{ip_common.yt_lite("https://www.youtube-nocookie.com/embed/" + vid, html.escape(name, quote=True) + " trailer")}</div>
   </section>''')
     posts = sorted(by_pack.get(pack, []), key=lambda s: (not s[0].endswith("-story"), s[0]))
     if posts:
@@ -148,10 +148,10 @@ else:
     games = json.load(open("tools/game_trailers.json"))
 
 
-def embed(vid, label, h2="Watch the trailer"):
+def embed(vid, label, h2="Watch the trailer", prefix=""):
     return f'''<section class="ip-trailer fade-in" aria-label="Trailer">
     <h2>{h2}</h2>
-    <div class="ip-trailer-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html.escape(label, quote=True)} trailer" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="ip-trailer-frame">{ip_common.yt_lite("https://www.youtube-nocookie.com/embed/" + vid, html.escape(label, quote=True) + " trailer", prefix)}</div>
   </section>'''
 
 
@@ -189,7 +189,7 @@ for path in glob.glob("blog/*.html"):
     t = re.sub(r"(</article>|<!-- post-trailer:end -->)\n{3,}", r"\1\n\n", t)
     if vid and "</article>" in t:
         label = pack or slug_game.get(slug, "")
-        t = t.replace("</article>", "</article>\n\n  <!-- post-trailer:begin -->\n  " + embed(vid, label.replace("-", " ").title()) + "\n  <!-- post-trailer:end -->", 1)
+        t = t.replace("</article>", "</article>\n\n  <!-- post-trailer:begin -->\n  " + embed(vid, label.replace("-", " ").title(), prefix="../") + "\n  <!-- post-trailer:end -->", 1)
     if t != o:
         open(path, "w", encoding="utf-8").write(t); b_posts += 1
 print(f"{g_pages} game pages and {b_posts} blog posts updated with trailers")

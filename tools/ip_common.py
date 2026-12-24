@@ -101,3 +101,24 @@ def live_pack_ids(site_dir):
     import glob, os
     ids = sorted(os.path.basename(f)[: -len("-icon-pack.html")] for f in glob.glob(os.path.join(site_dir, "*-icon-pack.html")))
     return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7 and p not in WAVE8]
+
+
+# ---- YouTube click-to-load (site.js swaps the link for the player on a click; without script the link opens YouTube)
+def yt_id(embed):
+    """Playlist id or video id of an embed url."""
+    return embed.split("list=")[1].split("&")[0] if "list=" in embed else embed.split("/embed/")[1].split("?")[0]
+
+
+def yt_poster(embed):
+    """Local still (tools/build_media.py). The v- prefix matters: Jekyll drops files that start with an underscore."""
+    return f"apps/video-posters/v-{yt_id(embed)}.webp"
+
+
+def yt_lite(embed, title, prefix="", tall=False):
+    """Click-to-load block for an embed url; `title` is HTML-escaped text, `prefix` the way to the site root."""
+    embed = embed.replace("https://www.youtube.com/embed/", "https://www.youtube-nocookie.com/embed/")
+    link = ("https://www.youtube.com/playlist?list=" if "list=" in embed else "https://www.youtube.com/watch?v=") + yt_id(embed)
+    w, h = (360, 640) if tall else (640, 360)
+    return (f'<a class="yt-lite" href="{link}" data-embed="{embed}" data-title="{title}" target="_blank" rel="noopener" aria-label="Play video: {title}">'
+            f'<img src="{prefix}{yt_poster(embed)}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">'
+            '<span class="yt-lite-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></a>')

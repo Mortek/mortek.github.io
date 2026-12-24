@@ -341,7 +341,7 @@ def build_post(pack, p, posts, name, play):
     <h1>{esc(t)}</h1>
     <p class="post-subtitle">{esc(p["subtitle"])}</p>
     <p class="post-meta">By Maurice Moret &middot; {datetime.strptime(date, "%Y-%m-%d").strftime("%B %Y")} &middot; <span class="reading-time">{rt} min read</span></p>
-    <div class="article-banner"><img src="../apps/icon-packs/{pack}/banner.webp" alt="{esc(name)} icon pack key art" width="1024" height="500" loading="lazy"></div>
+    <div class="article-banner"><img src="../apps/icon-packs/{pack}/banner.webp" alt="{esc(name)} icon pack key art" width="1024" height="500" fetchpriority="high"></div>
   </div>
 
   <article class="blog-post-content">

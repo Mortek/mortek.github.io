@@ -165,7 +165,7 @@ for p in posts:
     <h1>{esc(title)}</h1>
     <p class="post-subtitle">{esc(p["subtitle"])}</p>
     <p class="post-meta">By Maurice Moret &middot; {human} &middot; <span class="reading-time">{rt} min read</span></p>
-    <div class="article-banner"><img src="{banner}" alt="{esc(name)} banner" width="{bw}" height="{bh}" loading="lazy"></div>
+    <div class="article-banner"><img src="{banner}" alt="{esc(name)} banner" width="{bw}" height="{bh}" fetchpriority="high"></div>
   </div>
 
   <article class="blog-post-content">
