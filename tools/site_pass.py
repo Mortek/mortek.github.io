@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
 
 # Raise after `make css` or `make js` changed the minified file, together with CACHE in sw.js.
-CSS_V = 93
+CSS_V = 94
 JS_V = 7
 
 SKIP = ("node_modules/", "tools/", "marketing-video/", "posts-src/", "docs/", "shadowrealm-shots/")
@@ -95,14 +95,10 @@ def speed(t):
     return re.sub(r'(<div class="article-banner">(?:(?!</div>).)*?<img (?:(?!</div>)[^>])*?) loading="lazy"', r'\1 fetchpriority="high"', t, count=1, flags=re.S)
 
 
-def images(path, t):
-    icon = 160 if path == "games-and-apps.html" else 240
-
+def images(t):
     def tag(m):
         s = m.group(0)
-        s = re.sub(r'(src="[^"]*/app_icon)\.png"', rf'\1-{icon}.webp"', s)
-        if icon == 160 and "app_icon" in s:
-            s = s.replace(' fetchpriority="high"', "")
+        s = re.sub(r'(src="[^"]*/app_icon(?:_v\d+)?)\.png"', r'\1-240.webp"', s)
         if 'width="256"' in s:
             s = s.replace(' 1000x1000.webp"', ' 1000x1000-256.webp"')
         shot = re.search(r' src="(apps/[^"/]+/screenshots/\d+)\.webp"', s)
@@ -121,7 +117,7 @@ def images(path, t):
 
 
 def page(path, t):
-    return images(path, speed(video(path, play(path, grids(menu(path, versions(t)))))))
+    return images(speed(video(path, play(path, grids(menu(path, versions(t)))))))
 
 
 def main():

@@ -11,7 +11,7 @@ only when its text changes):
           "Keep Reading" block with distinct posts of the same pack or game plus a sibling pack post.
   games   game pages: Guides block with the 10 posts, JSON-LD (VideoGame, inLanguage, BreadcrumbList, VideoObject),
           the trailer link follows tools/game_trailers.json.
-  other   terms/*/index.html noindex, blog.html head, stale counts on games-and-apps.html.
+  other   terms/*/index.html noindex, blog.html head.
 No em dashes. Nothing is pushed."""
 import glob
 import html
@@ -536,12 +536,6 @@ def hub_pass():
 
 
 def other_pass():
-    n = live_count()
-    p = "games-and-apps.html"
-    t = o = rd(p)
-    t = re.sub(r"\b\d+ icon packs", f"{n} icon packs", t)
-    t = fix_count(t, "3,200+")
-    save(p, o, t)
     p = "posts-src/blog_cards.html"
     t = o = rd(p)
     save(p, o, fix_count(t, "3,200+"))

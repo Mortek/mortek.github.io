@@ -5,9 +5,9 @@ hand-written and stays as it is.
 Run: python3 -I tools/build_home.py   (after build_icon_pack_hub.py, seo_pass.py, blog_archives.py and build_media.py,
 before site_pass.py, which adds the Play referrers). Idempotent.
 
-Everything comes from pages that exist already: the games and their texts from games-and-apps.html, the Play link from the
-game's own page, the packs from icon-packs.html, the guides from the blog cards. A game that is marked Coming Soon on
-games-and-apps.html, or has no Play link, stays off the home page. The choices are the lists below.
+Everything comes from what exists already: the games, their texts and order from build_games_page.py, the packs from
+icon-packs.html, the guides from the blog cards. A game without a Play link stays off the home page. The choices are the
+lists below.
 No em dashes. Nothing is pushed."""
 import os
 import re
@@ -15,28 +15,15 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import blog_archives  # noqa: E402  (also changes to the site root)
+import build_games_page  # noqa: E402
 import ip_common  # noqa: E402
 
-GAME_ORDER = ["tower-defense-kingdom", "capy-kingdom", "tiny-legion", "void-swarm", "crystal-garden", "crypto-mining-tycoon", "stardust-quarry", "prism-bastion"]
 LAUNCHER = ["liquidglass", "sakura", "pixel", "neon", "goldbullion", "capybara", "nebula", "stained", "vaporwave", "woolly", "boba", "origami"]
-DOCK = ["void-swarm", "capy-kingdom", "tower-defense-kingdom", "tiny-legion"]
 PACKS = ["axolotl", "frosted", "cozyisland", "platinum", "sushi", "memphis80s", "leather", "inkwash"]
 BOOKS = ["Stop Overthinking", "The Stoic Mind", "Dopamine Detox", "The Discipline Blueprint"]
 MUSIC = ["PLeP3KCnW1vyjTZAIb_Bc1vK6wdTlios6D", "PLeP3KCnW1vygHn1YMhNqFlXHCqOJ2Thah"]  # epic anime gaming, lo-fi beats
-NUMBERS = "zero one two three four five six seven eight nine ten eleven twelve".split()
 
 rd = blog_archives.rd
-
-
-def games():
-    """{slug: (name, text, icon, play)} of the games that are on Google Play."""
-    out = {}
-    for m in re.finditer(r'<a href="([a-z-]+)\.html" class="game-card".*?</a>', rd("games-and-apps.html"), re.S):
-        slug, c = m.group(1), m.group(0)
-        play = re.search(r'href="(https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+)', rd(f"{slug}.html"))
-        if play and "coming-soon-badge" not in c:
-            out[slug] = (re.search(r"<h2>(.*?)</h2>", c).group(1), re.search(r"<p>(.*?)</p>", c, re.S).group(1), re.search(r'src="([^"]+)"', c).group(1), play.group(1))
-    return {s: out[s] for s in [g for g in GAME_ORDER if g in out] + [g for g in out if g not in GAME_ORDER]}
 
 
 def short(name):
@@ -48,7 +35,7 @@ def app(href, icon, label):
 
 
 def game_card(slug, g):
-    name, text, _, play = g
+    name, text, play = g
     b = f"blog/img/{slug}/banner"
     return f"""      <article class="home-game">
         <a class="ip-link" href="{slug}.html"><img src="{b}-360.webp" srcset="{b}-360.webp 360w, {b}-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>{name}</h3></a>
@@ -59,11 +46,10 @@ def game_card(slug, g):
 
 
 def build():
-    gs, packs = games(), ip_common.parse_cards(rd("icon-packs.html"))
+    gs, packs = build_games_page.live(), ip_common.parse_cards(rd("icon-packs.html"))
     n = len(packs)
-    n_games = NUMBERS[len(gs)] if len(gs) < len(NUMBERS) else str(len(gs))
+    n_games = build_games_page.number(len(gs))
     launcher = "\n          ".join(app(f"{p}-icon-pack.html", f"apps/icon-packs/{p}/icon.webp", short(packs[p][0])) for p in LAUNCHER)
-    dock = "\n          ".join(app(f"{g}.html", gs[g][2], short(gs[g][0])) for g in DOCK)
     chips = "\n      ".join(f'<a class="chip" href="icon-packs.html#{k}">{v[0]}</a>' for k, v in ip_common.FAMILIES.items())
     guides = ""
     for typ in ("icon-packs", "games", "books"):
@@ -82,9 +68,6 @@ def build():
     <div class="launcher">
       <ul aria-label="Some of our icon packs">
           {launcher}
-      </ul>
-      <ul class="dock" aria-label="Some of our games">
-          {dock}
       </ul>
     </div>
   </section>

@@ -103,7 +103,15 @@ def live_pack_ids(site_dir):
     return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7 and p not in WAVE8]
 
 
-# ---- Icon pack cards (icon-packs.html, games-and-apps.html, the style pages and the home page; css: .ip-card)
+def game_icon(slug, width):
+    """Path of the small WebP icon of a game, "apps/void%20swarm/app_icon-160.webp". New art gets a new file name
+    (app_icon_v2.png, app_icon_v3.png, the old file goes) so no browser cache shows the old icon."""
+    import glob, os
+    src = sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "apps", slug.replace("-", " "), "app_icon*.png")))[-1]
+    return f"apps/{slug}/{os.path.basename(src)[:-4]}-{width}.webp".replace("-", "%20", slug.count("-"))
+
+
+# ---- Icon pack cards (icon-packs.html, the style pages and the home page; css: .ip-card)
 CARD_RE = r' *<article class="ip-card">\n.*?\n *</article>\n'
 
 

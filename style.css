@@ -705,19 +705,6 @@ h1 span { color: var(--accent); }
 }
 .more-apps p { color: var(--text-muted); font-size: 0.95em; }
 
-/* Roblox coming soon */
-.roblox-teaser {
-  margin-top: 64px;
-  width: 100%;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 40px 24px;
-  text-align: center;
-}
-.roblox-teaser .emoji { font-size: 3em; margin-bottom: 16px; }
-.roblox-teaser h2 { font-size: 1.3em; color: #fff; margin-bottom: 8px; }
-.roblox-teaser p { font-size: 0.95em; color: var(--text-muted); margin-bottom: 16px; }
 .coming-soon-badge {
   display: inline-block;
   font-family: var(--font-heading);
@@ -1328,6 +1315,7 @@ h1 span { color: var(--accent); }
 .timeline-item:hover .timeline-dot {
   transform: scale(1.3);
 }
+.timeline-date { display: block; margin-bottom: 2px; font-size: 0.82em; font-weight: 600; color: var(--accent); }
 .timeline-content h3 {
   font-size: 1.05em;
   color: #fff;
@@ -1342,7 +1330,7 @@ h1 span { color: var(--accent); }
 /* About links */
 .about-links {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 16px;
 }
 .about-link {
@@ -1354,7 +1342,7 @@ h1 span { color: var(--accent); }
   transition: border-color 0.2s, transform 0.25s cubic-bezier(.25,.46,.45,.94), box-shadow 0.2s;
 }
 .about-link:hover { transform: translateY(-3px); }
-.about-link[href="apps.html"]:hover {
+.about-link[href="games-and-apps.html"]:hover {
   border-color: var(--apps-color);
   box-shadow: 0 6px 20px rgba(217, 119, 6, 0.1);
 }
@@ -1953,7 +1941,7 @@ h1 span { color: var(--accent); }
 }
 @media (max-width: 700px) {
   .bio { flex-direction: column; text-align: center; gap: 20px; }
-  .about-links { grid-template-columns: 1fr; }
+  .about-links { grid-template-columns: 1fr 1fr; }
   .featured-book { flex-direction: column; }
   .featured-book > picture { width: 100%; }
   .featured-book picture img { max-height: none; }
@@ -2017,10 +2005,6 @@ h1 span { color: var(--accent); }
 /* Complete collection spans two columns */
 .playlist--wide { flex: 1 1 100%; max-width: 872px; }
 
-/* Two coming-soon teasers side by side */
-.teaser-row { margin-top: 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.teaser-row .roblox-teaser { margin: 0; }
-@media (max-width: 640px) { .teaser-row { grid-template-columns: 1fr; } }
 
 .article-type--pack { color: #f7931a; border: 1px solid rgba(247, 147, 26, 0.35); background: rgba(247, 147, 26, 0.08); }
 
@@ -2216,7 +2200,7 @@ h1 span { color: var(--accent); }
 .home-cta .btn--ghost:hover { border-color: var(--accent); box-shadow: none; }
 /* the hero picture is a phone home screen made of our own app icons, every one a link */
 .launcher {
-  padding: 28px 24px 20px;
+  padding: 32px 24px 28px;
   border: 1px solid #3a3a42;
   border-radius: 36px;
   background:
@@ -2230,7 +2214,6 @@ h1 span { color: var(--accent); }
 .launcher a:hover img { transform: translateY(-3px); }
 .launcher a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .launcher span { display: block; }
-.launcher .dock { margin-top: 20px; padding: 14px 6px 12px; border-radius: 26px; background: rgba(255, 255, 255, 0.09); }
 
 .home-sec { margin-top: 72px; }
 .home-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
@@ -2273,10 +2256,9 @@ h1 span { color: var(--accent); }
   .home-hero p { font-size: 1em; }
   .home-cta { margin-top: 18px; gap: 10px; }
   .home-cta .btn { flex: 1; padding: 13px 10px; text-align: center; font-size: 0.95em; white-space: nowrap; }
-  .launcher { padding: 20px 12px 12px; border-radius: 28px; }
+  .launcher { padding: 22px 12px 18px; border-radius: 28px; }
   .launcher ul { gap: 14px 6px; }
   .launcher img { width: 60px; height: 60px; border-radius: 15px; }
-  .launcher .dock { margin-top: 14px; padding: 12px 0 10px; border-radius: 20px; }
   .home-sec { margin-top: 52px; }
   .home-head h2 { font-size: 1.45em; }
   .home-games { gap: 12px; }
@@ -2285,6 +2267,46 @@ h1 span { color: var(--accent); }
   .home-game .ip-play { margin: auto 10px 10px; }
   .home-guides { grid-template-columns: 1fr; gap: 10px; }
   .home-panel { padding: 18px; }
+}
+
+/* === Games page (markup: tools/build_games_page.py) === */
+.games-main h1 { font-size: 2.6em; line-height: 1.1; letter-spacing: -0.02em; }
+.games-intro { max-width: 40em; margin-bottom: 32px; font-size: 1.1em; line-height: 1.6; color: #b4b4bd; }
+.game-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.game { position: relative; display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; transition: border-color 0.2s; }
+.game:hover { border-color: var(--accent); }
+.game-art { display: block; width: 100%; height: auto; background: #111; }
+.game-title { display: flex; align-items: center; gap: 14px; padding: 18px 20px 0; }
+.game-title img { flex: none; width: 56px; height: 56px; border-radius: 14px; background: #111; }
+.game h3 { font-size: 1.25em; line-height: 1.25; color: #fff; }
+.game small { display: block; margin-top: 3px; font-size: 0.88em; color: #a9a9b2; }
+.game p { padding: 12px 20px 18px; line-height: 1.55; color: #b4b4bd; }
+.game .ip-play { position: relative; z-index: 1; min-height: 48px; margin: auto 20px 20px; font-size: 1em; color: var(--bg); background: var(--accent); border-color: var(--accent); }
+.game .ip-play:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+.game-soon { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; }
+.game--soon { border-style: dashed; }
+.game--soon:not(:has(a)):hover { border-color: var(--border); }
+.game--soon > h3 { padding: 18px 20px 0; }
+.games-main .home-more { margin-top: 32px; }
+.games-main .home-more a { display: inline-block; padding: 10px 0; }
+@media (min-width: 761px) {
+  .game--wide { background: linear-gradient(90deg, #050507 58%, var(--surface) 58%); display: grid; grid-template-columns: 58% 1fr; grid-template-rows: 1fr auto auto 1fr; }
+  .game--wide .ip-link { display: contents; }
+  .game--wide .game-art { grid-column: 1; grid-row: 1 / -1; align-self: center; }
+  .game--wide .game-title { grid-column: 2; grid-row: 1; align-self: end; padding: 20px 28px 0; }
+  .game--wide p { grid-column: 2; grid-row: 2; padding: 12px 28px 18px; }
+  .game--wide .ip-play { grid-column: 2; grid-row: 3; justify-self: start; margin: 0 28px; padding: 0 26px; }
+}
+@media (max-width: 760px) {
+  .games-main h1 { font-size: 2.1em; }
+  .games-intro { margin-bottom: 22px; font-size: 1em; }
+  .game-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .game-title { gap: 12px; padding: 14px 16px 0; }
+  .game p { padding: 10px 16px 14px; }
+  .game .ip-play { margin: auto 16px 16px; }
+  .game-soon { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .game-soon > :first-child { grid-column: 1 / -1; }
+  .game--soon > h3 { padding: 16px 16px 0; font-size: 1.05em; }
 }
 
 /* === Blog hub (markup: tools/blog_archives.py): newest posts, the rest is in the archives === */

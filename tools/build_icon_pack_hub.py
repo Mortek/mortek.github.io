@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Icon pack overview: writes the pack cards of both hubs (template: ip_common.pack_card), adds the live packs that are
+"""Icon pack overview: writes the pack cards of icon-packs.html (template: ip_common.pack_card), adds the live packs that are
 missing and lists the packs that are not on Google Play yet in the 'Coming soon' section of icon-packs.html.
 
 Run: python3 -I tools/build_icon_pack_hub.py     (idempotent; run build_icon_pack_pages.py first, seo_pass.py after it)
 
 * icon-packs.html: new live cards go between the <!-- LIVE-CARDS --> markers, seo_pass.py sorts them into the style
   sections. The Coming soon section (ip-incoming) is rebuilt every run.
-* games-and-apps.html: the same cards, the counts are updated. The home page is built by build_home.py.
 * Packs of new waves that are not in LIVE_PACKS (tools/ip_common.py) get a card without a Google Play link. Packs added
   to LIVE_PACKS move to the live cards on the next run.
 No em dashes. Nothing is pushed.
@@ -101,17 +100,6 @@ def hub_icon_packs():
     wr("icon-packs.html", t)
 
 
-def hub_games():
-    t = rd("games-and-apps.html")
-    t = re.sub(r"\d+ Android icon packs", f"{N_LIVE} Android icon packs", t)
-    more = f", and {len(INCOMING)} more incoming" if INCOMING else ""
-    t = re.sub(r'<p class="hub-intro">\d+ icon packs for Android launchers[^.]*\.',
-               f'<p class="hub-intro">{N_LIVE} icon packs for Android launchers, all live on Google Play{more}.', t, count=1)
-    t = refresh_live_cards(t, '<div class="ip-grid">\n', "      ")
-    wr("games-and-apps.html", t)
-
-
 if __name__ == "__main__":
     hub_icon_packs()
-    hub_games()
-    print("hubs updated")
+    print("hub updated")
