@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
 
 # Raise after `make css` or `make js` changed the minified file, together with CACHE in sw.js.
-CSS_V = 92
+CSS_V = 93
 JS_V = 7
 
 SKIP = ("node_modules/", "tools/", "marketing-video/", "posts-src/", "docs/", "shadowrealm-shots/")

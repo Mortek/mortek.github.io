@@ -1,4 +1,4 @@
-const CACHE = 'mortek-v199';
+const CACHE = 'mortek-v200';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -14,7 +14,7 @@ const PRECACHE = [
   '/about.html',
   '/blog.html',
   '/404.html',
-  '/style.min.css?v=92',
+  '/style.min.css?v=93',
   '/site.min.js?v=7',
   '/favicon.svg',
   '/manifest.json',
