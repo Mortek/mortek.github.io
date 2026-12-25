@@ -155,6 +155,48 @@ def shot_alt(name, slot):
     return f"{name}: {NOW_ALT[slot]}"
 
 
+# The fixed-name shots/<slot>-540.webp of the SHOTS_V2 packs (the slot names are older than the pictures): what each one
+# shows, as on the pack pages, and captions that are true for it. Several captions per slot keep the posts apart.
+V2_ALT = {
+    "before-after": "rows of the pack's icons in a framed panel",
+    "preview": "a wall of the pack's icons",
+    "wallpapers": "the matching wallpapers and live wallpapers",
+}
+V2_CAPTIONS = {
+    "before-after": [
+        "{0} icons lined up in rows inside one frame.", "A framed block of {0} icons, a good check of how they mix.",
+        "Familiar apps in the {0} style, row after row.", "Side by side, the {0} tiles show how they hold together.",
+        "A panel full of {0} icons under a short headline.", "Rows of {0} tiles, close enough to compare colours.",
+        "Here the {0} set sits in neat rows.", "Several dozen {0} icons gathered in a single panel.",
+        "The {0} look repeated across a whole framed grid.", "Each tile differs a little, yet the rows read as {0}.",
+        "An orderly grid of {0} drawings.",
+    ],
+    "preview": [
+        "A slanted wall of {0} icons under the size of the set.", "The {0} collection shown as one big tilted spread.",
+        "How large {0} is, with a diagonal crowd of its icons.", "{0} tiles running at an angle below the icon count.",
+        "A sweep across many {0} icons at once.", "The count on top, a tilted field of {0} tiles underneath.",
+        "Diagonal rows give a sense of how far the {0} set goes.", "Lots of {0} symbols packed into one leaning wall.",
+        "A wider sample of {0}, tipped to fit more in.", "Tile after tile of {0}, under the headline number.",
+        "The breadth of {0} in a single angled view.", "A crowd of {0} icons leaning across the frame.",
+        "Plenty of {0} symbols at a glance.",
+    ],
+    "wallpapers": [
+        "Three of the {0} wallpapers next to each other.", "A trio of backdrops that come with {0}.",
+        "Wallpapers from {0}; the play button marks a live one.", "Three {0} backdrops, with room for your icons.",
+        "A sample of the still and live wallpapers in {0}.", "Behind the icons: three scenes from {0}.",
+        "{0} brings backdrops like these three.", "Three ways to fill the background with {0}.",
+        "Matching art from {0}, shown three at a time.",
+    ],
+}
+# every pack whose posts use these pictures, sorted, so the caption of a pack does not change between runs
+_V2_ORDER = sorted(SHOTS_V2_PACKS)
+
+
+def v2_caption(pack, slot, short):
+    pool = V2_CAPTIONS[slot]
+    return pool[_V2_ORDER.index(pack) % len(pool)].format(short)
+
+
 def pack_icon(pack):
     """Path of the current app icon of a pack: the file name changes with the art."""
     return f"apps/icon-packs/{pack}/" + pack_media(pack).get("icon", {"file": "icon.webp"})["file"]

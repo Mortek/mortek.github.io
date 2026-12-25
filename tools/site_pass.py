@@ -11,6 +11,7 @@ whatever a builder or a copied template page writes:
   video     every YouTube iframe becomes a click-to-load still (ip_common.yt_lite, stills from build_media.py).
   speed     site.min.js deferred, no inline rule that hides .fade-in content before the script runs, blog banners eager.
   images    small WebP game icons, portrait screenshots with srcset, small book squares (files from build_media.py).
+  logos     no "no company logos" wording on packs that redraw popular apps (own_drawings.py).
 No em dashes. Nothing is pushed."""
 import glob
 import hashlib
@@ -22,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
+import own_drawings  # noqa: E402
 
 
 def file_hash(path):
@@ -126,7 +128,7 @@ def images(t):
 
 
 def page(path, t):
-    return images(speed(video(path, play(path, grids(menu(path, versions(t)))))))
+    return own_drawings.apply(images(speed(video(path, play(path, grids(menu(path, versions(t))))))))
 
 
 def main():

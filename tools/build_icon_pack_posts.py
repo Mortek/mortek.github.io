@@ -92,6 +92,9 @@ def fig(pack, slot, name, caption):
         return ""  # wave 5 packs have no screenshots yet: no figure instead of a broken image
     b = f"../apps/icon-packs/{pack}/shots/{slot}"
     alt = f"{name}, {SHOT_ALT[slot]}"
+    if pack in ip_common.SHOTS_V2_PACKS and slot in ip_common.V2_ALT:
+        alt = f"{name}, {ip_common.V2_ALT[slot]}"
+        caption = ip_common.v2_caption(pack, slot, name.split(":")[0])
     return (f'<figure class="article-inline article-inline--portrait"><img src="{b}-540.webp" srcset="{b}-360.webp 360w, {b}-540.webp 540w" '
             f'sizes="300px" width="540" height="960" alt="{esc(alt, quote=True)}" loading="lazy" decoding="async"><figcaption>{esc(caption)}</figcaption></figure>')
 
@@ -156,7 +159,9 @@ def build_post(pack, p, posts, name, play):
     w6 = pack in ip_common.GENERIC_WAVES
     n_icons = "3,300+" if pack in ip_common.BIG_PACKS else "3,200+"
     live_now = is_live(pack)
-    logo_note = "Every drawing is generic and our own, with no company logos" if w6 else "The redrawn app icons are our own drawings, not official logos"
+    # a pack whose page says it redraws popular apps must not claim its art has no logos
+    redrawn = "Redrawn icons for the top 250" in rd(f"{pack}-icon-pack.html") or "redrawn icons for the top 250" in rd(f"{pack}-icon-pack.html")
+    logo_note = "Every drawing is generic and our own, with no company logos" if w6 and not redrawn else "The redrawn app icons are our own drawings, not official logos"
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
 <p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use one of the launchers above.</p>
@@ -293,7 +298,7 @@ def build_post(pack, p, posts, name, play):
 <li>An icon request screen. The missing apps start ticked, so untick any to leave out, then tap Send: the list, plus an email if you type one, goes straight to the developer. The app goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription. It is a one-time purchase of EUR {PRICE} on Google Play.</li>
 </ul>
-<p>All the symbols are generic. They are drawn by our own tools, and none of them copies a company logo, so no app is promised an exact match. Apps get a symbol that suits what they do, in a colour close to their own.</p>
+<p>All the symbols are our own drawings, not official logos, so no app is promised an exact match. Apps get a symbol that suits what they do, in a colour close to their own.</p>
 
 {fig(pack, "preview", name, "The preview tab shows the icons before you apply them.")}
 
