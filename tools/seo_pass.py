@@ -205,7 +205,7 @@ def info(pack):
     if pack not in _INFO:
         t = rd(f"{pack}-icon-pack.html")
         txt, head, style = pack_names(t)
-        phr = phrase(pack)
+        phr = re.sub(r" for compatible launchers$", "", phrase(pack) or "")  # wording of the newer store texts, the page names the launchers
         if not phr:
             m = re.search(r'name="description" content="[^"]*?: [\d,]+\+ ([^"]*?)(?: for Nova[^"]*)?"', t)
             phr = (m.group(1) if m else "hand-made icons").rstrip(".")
@@ -250,7 +250,7 @@ def ip_seo_block(pack):
     fam_name = ip_common.FAMILIES[fam_key][0]
     sibs = siblings(pack)
     cards = "\n".join(
-        f'      <a href="{p}-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>{esc(anchor(p))}</h4></a>' for p in sibs)
+        f'      <a href="{p}-icon-pack.html" class="related-card"><img class="ip-similar-icon" src="{ip_common.pack_icon(p)}" alt="" width="64" height="64" loading="lazy" decoding="async"><span class="related-badge">Icon pack</span><h4>{esc(anchor(p))}</h4></a>' for p in sibs)
     return f'''  <!-- ip-seo:begin -->
   <section class="fade-in ip-who">
     <h2>Who is {esc(head)} for?</h2>

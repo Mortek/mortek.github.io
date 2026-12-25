@@ -2,9 +2,9 @@
 """Adds to every *-icon-pack.html (idempotent, run AFTER build_icon_pack_pages.py, the posts builders and the hub):
   - the YouTube trailer (tools/pack_trailers.json, copied from ~/Trailers/youtube_links.json when that exists),
   - a "From the blog" block linking the pack's blog posts,
-  - the .ip-back class on the "All icon packs" link (spacing).
+  - the .ip-story class on the story link and the .ip-back class on the "All icon packs" link (spacing).
 Everything sits between <!-- ip-extra:begin --> and <!-- ip-extra:end --> right after <!-- ip:end -->."""
-import glob, html, json, os, re, sys
+import glob, hashlib, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -57,6 +57,16 @@ def badge_of(slug):
     return m.group(1) if m else "Blog"
 
 
+def card_img(slug, pack):
+    """The card image of the post (blog/card, make_card_images.py), else the pack banner. ?v= changes with the picture."""
+    f = f"blog/card/{slug}.webp"
+    if os.path.exists(f):
+        f += "?v=" + hashlib.sha1(open(f, "rb").read()).hexdigest()[:8]
+    else:
+        f = f"apps/icon-packs/{pack}/" + ip_common.pack_media(pack).get("banner", {"file": "banner.webp"})["file"]
+    return f'<img class="ip-post-img" src="{f}" alt="" width="800" height="400" loading="lazy" decoding="async">'
+
+
 def block(pack, name):
     out = ["  <!-- ip-extra:begin -->"]
     vid = trailers.get(pack)
@@ -67,7 +77,7 @@ def block(pack, name):
   </section>''')
     posts = sorted(by_pack.get(pack, []), key=lambda s: (not s[0].endswith("-story"), s[0]))
     if posts:
-        cards = "\n".join(f'      <a href="blog/{s}.html" class="related-card"><span class="related-badge">{html.escape(badge_of(s))}</span><h4>{html.escape(t)}</h4></a>' for s, t in posts)
+        cards = "\n".join(f'      <a href="blog/{s}.html" class="related-card">{card_img(s, pack)}<span class="related-badge">{html.escape(badge_of(s))}</span><h4>{html.escape(t)}</h4></a>' for s, t in posts)
         out.append(f'''  <section class="ip-posts fade-in" aria-label="Blog posts">
     <h2>From the blog</h2>
     <div class="related-grid">
@@ -87,39 +97,8 @@ def fix_csp(t):
     return t.replace("img-src 'self' https:;", "img-src 'self' https:; frame-src https://www.youtube-nocookie.com;", 1)
 
 
-PACKS_REPO = "/home/maurice/Projects/mortek-icon-packs/packs"
-OLD_WALL = re.compile(r'<section class="ip-wallpapers fade-in">.*?</section>', re.S)
-
-
-def fix_wallpapers(t, pack):
-    """Current apps ship 3 premium wallpapers and 3 live wallpapers: replace the old '12 matching wallpapers' wording and strip."""
-    if "12 matching wallpapers" not in t:
-        return t
-    from PIL import Image, ImageOps
-    src = f"{PACKS_REPO}/{pack}/wallpapers"
-    files = [(f"premium-{i}", f"{src}/still/thumbs/thumb_0{i}.webp", f"Premium wallpaper {i}") for i in (1, 2, 3)] + \
-            [(f"live-{i}", f"{src}/live/live_0{i}_poster.webp", f"Live wallpaper {i}") for i in (1, 2, 3)]
-    if not all(os.path.exists(p) for _, p, _ in files):
-        return t
-    os.makedirs(f"apps/icon-packs/{pack}/wp", exist_ok=True)
-    name = re.search(r"<h1>(.*?)</h1>", t, re.S)
-    title = html.unescape(re.sub(r"<[^>]+>", "", name.group(1))).strip() if name else pack
-    imgs = []
-    for key, p, alt in files:
-        out = f"apps/icon-packs/{pack}/wp/{key}.webp"
-        if not os.path.exists(out):
-            ImageOps.fit(Image.open(p).convert("RGB"), (180, 400), Image.LANCZOS).save(out, quality=80)
-        imgs.append(f'      <img src="{out}" alt="{html.escape(title, quote=True)} {alt.lower()}" width="180" height="400" loading="lazy" decoding="async">')
-    section = ('<section class="ip-wallpapers fade-in">\n    <h2>3 premium and 3 live wallpapers</h2>\n'
-               '    <p>Premium wallpapers and live wallpapers that move, all made to go with the icons. Set one for the home screen, the lock screen or both, straight from the app.</p>\n'
-               '    <div class="ip-wall-strip">\n' + "\n".join(imgs) + '\n    </div>\n  </section>')
-    t = OLD_WALL.sub(lambda m: section, t, count=1)
-    t = t.replace("<strong>12 matching wallpapers</strong>\n      <p>Set a wallpaper for the home screen, the lock screen or both from inside the app</p>",
-                  "<strong>3 premium and 3 live wallpapers</strong>\n      <p>Premium and live wallpapers made to go with the icons: set one for the home screen, the lock screen or both from inside the app</p>")
-    return t
-
-
 BACK_OLD = '<p><a href="icon-packs.html" style="color:var(--accent)">&larr; All icon packs</a></p>'
+STORY = re.compile(r'<p>(<a href="blog/[^"]+" style="color:var\(--accent\)">Read the story behind this pack</a></p>)')
 BACK_NEW = '<p class="ip-back"><a href="icon-packs.html" style="color:var(--accent)">&larr; All icon packs</a></p>'
 n = 0
 for page in sorted(glob.glob("*-icon-pack.html")):
@@ -131,8 +110,8 @@ for page in sorted(glob.glob("*-icon-pack.html")):
     name = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else pack
     t = t.replace("<!-- ip:end -->\n", "<!-- ip:end -->\n" + block(pack, name) + "\n", 1)
     t = t.replace(BACK_OLD, BACK_NEW)
+    t = STORY.sub(r'<p class="ip-story">\1', t)
     t = fix_csp(t)
-    t = fix_wallpapers(t, pack)
     if t != o:
         open(page, "w", encoding="utf-8").write(t)
         n += 1
