@@ -26,7 +26,7 @@
 <link rel="preload" href="fonts/space-grotesk-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>:root{--bg:#141416;--surface:#1E1E22;--border:#2A2A30;--text:#e0e0e0;--text-muted:#888890;--accent:#F7931A;--accent-hover:#FFD700;--apps-color:#D97706;--books-color:#F7931A;--music-color:#F59E0B;--font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-heading:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column}a{color:inherit;text-decoration:none}.skip-link{position:absolute;top:-100%}header{width:100%;padding:20px 32px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:24px;background:rgba(20,20,22,.85);position:sticky;top:0;z-index:100}header .logo{font-family:var(--font-heading);font-size:1.1em;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}header nav a{font-size:.9em;color:var(--text-muted)}header nav a.active{color:var(--accent)}.vis-btn{margin-left:auto;background:linear-gradient(135deg,#6c3fc5,#4a90d9);color:#fff;font-family:var(--font-heading);font-size:.8em;font-weight:600;padding:7px 16px;border-radius:8px;white-space:nowrap}h1,h2,h3{font-family:var(--font-heading)}h1{font-size:2em;font-weight:700;color:#fff;margin-bottom:12px}h1 span{color:var(--accent)}footer{width:100%;padding:28px 32px 24px;border-top:1px solid var(--border);text-align:center}.streaming-links{text-align:center;margin-bottom:40px}.streaming-links h2{font-size:1.3em;color:#fff;margin-bottom:16px}.streaming-badges{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.streaming-badge{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 18px;font-family:var(--font-heading);font-size:.9em;font-weight:600;color:var(--text);transition:border-color .2s,transform .2s}.streaming-badge:hover{transform:translateY(-2px)}.streaming-badge--spotify:hover{border-color:#1db954;color:#1db954}.streaming-badge--apple:hover{border-color:#fc3c44;color:#fc3c44}.streaming-badge--amazon:hover{border-color:#00A8E1;color:#00A8E1}</style>
-<link rel="stylesheet" href="style.min.css?v=7d5fce44">
+<link rel="stylesheet" href="style.min.css?v=5637efa1">
 <noscript><style>.fade-in{opacity:1!important;transform:none!important;transition:none!important}</style></noscript>
 <title>Music | Original Anime Gaming & Lo-Fi Beats by Maurice Moret</title>
 <script type="application/ld+json">
@@ -160,8 +160,14 @@
     <p>All 10 albums, on the streaming service you use.</p>
     <ul class="album-list">
       <li class="album">
-        <h3>Concrete Kingdom</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/concrete-kingdom-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/concrete-kingdom.webp" alt="Concrete Kingdom album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Concrete Kingdom</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/0MLmufe5SjWdStPrAAuosI" target="_blank" rel="noopener" aria-label="Concrete Kingdom on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/concrete-kingdom/6831130860" target="_blank" rel="noopener" aria-label="Concrete Kingdom on Apple Music">Apple Music</a>
@@ -171,8 +177,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Sol Y Luna</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/sol-y-luna-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/sol-y-luna.webp" alt="Sol Y Luna album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Sol Y Luna</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/42iZGx6fdXqy9n61XdGq1g" target="_blank" rel="noopener" aria-label="Sol Y Luna on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/sol-y-luna/6808645167" target="_blank" rel="noopener" aria-label="Sol Y Luna on Apple Music">Apple Music</a>
@@ -182,8 +194,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Celtic Dreams Music</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/celtic-dreams-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/celtic-dreams-music.webp" alt="Celtic Dreams Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Celtic Dreams Music</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/5rBTFtjv4gVSyoSZDKH2gc" target="_blank" rel="noopener" aria-label="Celtic Dreams Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/celtic-dreams-music/6797718953" target="_blank" rel="noopener" aria-label="Celtic Dreams Music on Apple Music">Apple Music</a>
@@ -192,8 +210,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Endless Summer Music</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/endless-summer-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/endless-summer-music.webp" alt="Endless Summer Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Endless Summer Music</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/6OVgS7qcMaVheqSFDhOu6Z" target="_blank" rel="noopener" aria-label="Endless Summer Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/endless-summer-music/6784123146" target="_blank" rel="noopener" aria-label="Endless Summer Music on Apple Music">Apple Music</a>
@@ -203,8 +227,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Epic Dark Fantasy Music</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/epic-dark-fantasy-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/epic-dark-fantasy-music.webp" alt="Epic Dark Fantasy Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Epic Dark Fantasy Music</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/0e0iNftCAokY1zckYIQpg2" target="_blank" rel="noopener" aria-label="Epic Dark Fantasy Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/epic-dark-fantasy-music/6781901908" target="_blank" rel="noopener" aria-label="Epic Dark Fantasy Music on Apple Music">Apple Music</a>
@@ -214,8 +244,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Epic Viking Warrior Music</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/epic-viking-warrior-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/epic-viking-warrior-music.webp" alt="Epic Viking Warrior Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Epic Viking Warrior Music</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/699ni65zU8Q152DLyCWyFa" target="_blank" rel="noopener" aria-label="Epic Viking Warrior Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/epic-viking-warrior-music/6774738328" target="_blank" rel="noopener" aria-label="Epic Viking Warrior Music on Apple Music">Apple Music</a>
@@ -225,8 +261,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Epic Gaming Music</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/epic-gaming-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/epic-gaming-music.webp" alt="Epic Gaming Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Epic Gaming Music</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/4GC52vaIMHWmV0Hr1ZOLPC" target="_blank" rel="noopener" aria-label="Epic Gaming Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/epic-gaming-music/6773983464" target="_blank" rel="noopener" aria-label="Epic Gaming Music on Apple Music">Apple Music</a>
@@ -236,8 +278,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Epic Anime Gaming Music</h3>
-        <p class="album-meta">30 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/epic-anime-gaming-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/epic-anime-gaming-music.webp" alt="Epic Anime Gaming Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Epic Anime Gaming Music</h3>
+            <p class="album-meta">30 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/3kq7WZALjuj0G57OU9GuwX" target="_blank" rel="noopener" aria-label="Epic Anime Gaming Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/epic-anime-gaming-music/1895108949" target="_blank" rel="noopener" aria-label="Epic Anime Gaming Music on Apple Music">Apple Music</a>
@@ -247,8 +295,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Chill Anime Gaming Music</h3>
-        <p class="album-meta">10 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/chill-anime-gaming-music-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/chill-anime-gaming-music.webp" alt="Chill Anime Gaming Music album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Chill Anime Gaming Music</h3>
+            <p class="album-meta">10 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/4vihHtDvX0X1gMfqUk02SQ" target="_blank" rel="noopener" aria-label="Chill Anime Gaming Music on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/chill-anime-gaming-music/1894574657" target="_blank" rel="noopener" aria-label="Chill Anime Gaming Music on Apple Music">Apple Music</a>
@@ -259,8 +313,14 @@
         </div>
       </li>
       <li class="album">
-        <h3>Lo-Fi Chill Collection</h3>
-        <p class="album-meta">10 tracks &middot; 2026</p>
+        <div class="album-banner">
+          <img class="album-bg" src="apps/albums/lo-fi-chill-collection-bg.webp" alt="" width="480" height="256" loading="lazy" decoding="async">
+          <img class="album-cover" src="apps/albums/lo-fi-chill-collection.webp" alt="Lo-Fi Chill Collection album cover" width="480" height="480" loading="lazy" decoding="async">
+          <div class="album-title">
+            <h3>Lo-Fi Chill Collection</h3>
+            <p class="album-meta">10 tracks &middot; 2026</p>
+          </div>
+        </div>
         <div class="album-links">
           <a href="https://open.spotify.com/album/65YbxzCtlyb2Y3DMW3oOIK" target="_blank" rel="noopener" aria-label="Lo-Fi Chill Collection on Spotify">Spotify</a>
           <a href="https://music.apple.com/nl/album/lo-fi-chill-collection/1895033818" target="_blank" rel="noopener" aria-label="Lo-Fi Chill Collection on Apple Music">Apple Music</a>

@@ -26,7 +26,7 @@
 <link rel="preload" href="fonts/space-grotesk-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>:root{--bg:#141416;--surface:#1E1E22;--border:#2A2A30;--text:#e0e0e0;--text-muted:#888890;--accent:#F7931A;--accent-hover:#FFD700;--apps-color:#D97706;--books-color:#F7931A;--music-color:#F59E0B;--font-body:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--font-heading:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-body);background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column}a{color:inherit;text-decoration:none}.skip-link{position:absolute;top:-100%}header{width:100%;padding:20px 32px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:24px;background:rgba(20,20,22,.85);position:sticky;top:0;z-index:100}header .logo{font-family:var(--font-heading);font-size:1.1em;font-weight:700;color:var(--accent);letter-spacing:.05em;text-transform:uppercase}header nav a{font-size:.9em;color:var(--text-muted)}header nav a.active{color:var(--accent)}.vis-btn{margin-left:auto;background:linear-gradient(135deg,#6c3fc5,#4a90d9);color:#fff;font-family:var(--font-heading);font-size:.8em;font-weight:600;padding:7px 16px;border-radius:8px;white-space:nowrap}h1,h2,h3{font-family:var(--font-heading)}h1{font-size:2em;font-weight:700;color:#fff;margin-bottom:12px}h1 span{color:var(--accent)}footer{width:100%;padding:28px 32px 24px;border-top:1px solid var(--border);text-align:center}.slider{position:relative;width:100%}.slider-track{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}.slider-track::-webkit-scrollbar{display:none}.testimonial-slider .testimonial{min-width:300px;flex:0 0 calc(33.333% - 14px);scroll-snap-align:start}</style>
-<link rel="stylesheet" href="style.min.css?v=7d5fce44">
+<link rel="stylesheet" href="style.min.css?v=5637efa1">
 <noscript><style>.fade-in{opacity:1!important;transform:none!important;transition:none!important}</style></noscript>
 <title>Mortek | Android Icon Packs, Idle Games and Books</title>
 <script type="application/ld+json">
@@ -149,8 +149,9 @@
 
   <section class="home-sec" aria-labelledby="home-realmkeep">
     <div class="home-head"><h2 id="home-realmkeep">Realmkeep</h2><a href="https://realmkeep.gg/" target="_blank" rel="noopener">realmkeep.gg</a></div>
-    <div class="home-panel">
-      <img src="apps/realmkeep-mark.webp" alt="" width="72" height="72" loading="lazy" decoding="async">
+    <div class="home-realm">
+      <a class="home-realm-banner" href="https://realmkeep.gg/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(max-width:640px)" srcset="apps/realmkeep-banner-800-tall.webp" width="800" height="685"><img src="apps/realmkeep-banner-1200.webp" srcset="apps/realmkeep-banner-1200.webp 1200w, apps/realmkeep-banner-2400.webp 2400w" sizes="(max-width:1200px) 96vw, 1160px" alt="" width="1200" height="336" loading="lazy" decoding="async"></picture></a>
+      <img class="home-realm-mark" src="apps/realmkeep-mark.webp" alt="" width="72" height="72" loading="lazy" decoding="async">
       <p>Our monthly toplist of browser and online games, ranked by player votes. The race starts fresh on the first of every month, and you can list your own game for free.</p>
       <a class="btn" href="https://realmkeep.gg/" target="_blank" rel="noopener">Visit Realmkeep</a>
     </div>
@@ -201,19 +202,6 @@
         <a class="ip-play" href="https://play.google.com/store/apps/details?id=com.mortek.icons.inkwash&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3Dhome%26utm_campaign%3Dsite_home" target="_blank" rel="noopener" aria-label="Get Sumi Ink Icon Pack on Google Play">Google Play</a>
       </article>
     </div>
-    <nav class="chip-row chip-row--scroll" aria-label="Icon packs by style">
-      <a class="chip" href="icon-packs.html#glass">Glass and gloss</a>
-      <a class="chip" href="icon-packs.html#metal">Metal, gold and gem</a>
-      <a class="chip" href="icon-packs.html#stone">Stone, marble and ceramic</a>
-      <a class="chip" href="icon-packs.html#craft">Clay, felt, paper and fabric</a>
-      <a class="chip" href="icon-packs.html#candy">Candy, sweets and food</a>
-      <a class="chip" href="icon-packs.html#sky">Cloud, sky and space</a>
-      <a class="chip" href="icon-packs.html#neon">Neon, retro and tech</a>
-      <a class="chip" href="icon-packs.html#chibi">Chibi and kawaii character</a>
-      <a class="chip" href="icon-packs.html#animals">Cute animal and creature</a>
-      <a class="chip" href="icon-packs.html#ink">Ink, line art and print</a>
-      <a class="chip" href="icon-packs.html#cozy">Cozy world and scene</a>
-    </nav>
   </section>
 
   <section class="home-sec" aria-labelledby="home-guides">

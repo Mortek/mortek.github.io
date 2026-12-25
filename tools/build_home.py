@@ -50,7 +50,6 @@ def build():
     n = len(packs)
     n_games = build_games_page.number(len(gs))
     launcher = "\n          ".join(app(f"{p}-icon-pack.html", f"apps/icon-packs/{p}/icon.webp", short(packs[p][0])) for p in LAUNCHER)
-    chips = "\n      ".join(f'<a class="chip" href="icon-packs.html#{k}">{v[0]}</a>' for k, v in ip_common.FAMILIES.items())
     guides = ""
     for typ in ("icon-packs", "games", "books"):
         for c in blog_archives.newest(typ, 2):
@@ -83,8 +82,9 @@ def build():
 
   <section class="home-sec" aria-labelledby="home-realmkeep">
     <div class="home-head"><h2 id="home-realmkeep">Realmkeep</h2><a href="https://realmkeep.gg/" target="_blank" rel="noopener">realmkeep.gg</a></div>
-    <div class="home-panel">
-      <img src="apps/realmkeep-mark.webp" alt="" width="72" height="72" loading="lazy" decoding="async">
+    <div class="home-realm">
+      <a class="home-realm-banner" href="https://realmkeep.gg/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source media="(max-width:640px)" srcset="apps/realmkeep-banner-800-tall.webp" width="800" height="685"><img src="apps/realmkeep-banner-1200.webp" srcset="apps/realmkeep-banner-1200.webp 1200w, apps/realmkeep-banner-2400.webp 2400w" sizes="(max-width:1200px) 96vw, 1160px" alt="" width="1200" height="336" loading="lazy" decoding="async"></picture></a>
+      <img class="home-realm-mark" src="apps/realmkeep-mark.webp" alt="" width="72" height="72" loading="lazy" decoding="async">
       <p>Our monthly toplist of browser and online games, ranked by player votes. The race starts fresh on the first of every month, and you can list your own game for free.</p>
       <a class="btn" href="https://realmkeep.gg/" target="_blank" rel="noopener">Visit Realmkeep</a>
     </div>
@@ -95,9 +95,6 @@ def build():
     <p>For Nova, Lawnchair and other launchers that support icon packs. Every pack has 3,100+ icons, matching wallpapers and 16 languages.</p>
     <div class="ip-grid">
 {"".join(ip_common.pack_card(p, *packs[p], ind="      ") for p in PACKS)}    </div>
-    <nav class="chip-row chip-row--scroll" aria-label="Icon packs by style">
-      {chips}
-    </nav>
   </section>
 
   <section class="home-sec" aria-labelledby="home-guides">

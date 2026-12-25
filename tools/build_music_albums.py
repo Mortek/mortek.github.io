@@ -1,13 +1,20 @@
 #!/usr/bin/env python3
 """Writes the album list of music.html, between the albums:begin and albums:end markers.
 
+Run: python3 -I tools/build_music_albums.py   (add --covers to fetch every cover again)
+The card banner is the real cover, whole, on a blurred copy of itself: apps/albums/<slug>.webp and <slug>-bg.webp. A missing
+one is made from the 1000 px cover that the public Deezer API gives for the Deezer link below (needs Pillow and network).
+
 Every URL was read from the service itself or from album.link on 2026-12-25 and matched on artist, album title and track
 count. Never type or guess one: an album without a verified link on a service simply has no button for it.
 No em dashes."""
 import html
+import io
+import json
 import os
 import re
 import sys
+import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -29,20 +36,57 @@ ALBUMS = [
 ]
 
 
+COVERS = "apps/albums"
+COVER, BG = 480, (480, 256)  # the cover is shown at about 200 px, the backdrop is blurred so it can stay small
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def fetch(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+        return r.read()
+
+
+def make_cover(name, links, force):
+    """The two pictures of an album, from the cover on Deezer. Stops when the album there has another title."""
+    cover, bg = f"{COVERS}/{slug(name)}.webp", f"{COVERS}/{slug(name)}-bg.webp"
+    if os.path.exists(cover) and os.path.exists(bg) and not force:
+        return 0
+    from PIL import Image, ImageEnhance, ImageFilter
+    album = json.loads(fetch("https://api.deezer.com/album/" + links["Deezer"].rsplit("/", 1)[1]))
+    if album.get("title") != name:
+        sys.exit(f"{name}: Deezer answers {album.get('title')!r}, no cover made")
+    im = Image.open(io.BytesIO(fetch(album["cover_xl"]))).convert("RGB")
+    os.makedirs(COVERS, exist_ok=True)
+    im.resize((COVER, COVER), Image.LANCZOS).save(cover, quality=82, method=6)
+    h = round(im.width * BG[1] / BG[0])
+    top = (im.height - h) // 2
+    back = im.crop((0, top, im.width, top + h)).resize(BG, Image.LANCZOS).filter(ImageFilter.GaussianBlur(16))
+    ImageEnhance.Brightness(ImageEnhance.Color(back).enhance(1.25)).enhance(0.5).save(bg, quality=70, method=6)
+    return 1
+
+
 def item(name, date, tracks, links):
+    pic = f"{COVERS}/{slug(name)}"
     buttons = "\n".join(f'          <a href="{url}" target="_blank" rel="noopener" aria-label="{html.escape(name)} on {s}">{s}</a>'
                         for s, url in links.items())
-    return (f'      <li class="album">\n        <h3>{html.escape(name)}</h3>\n'
-            f'        <p class="album-meta">{tracks} tracks &middot; {date[:4]}</p>\n'
+    return (f'      <li class="album">\n        <div class="album-banner">\n'
+            f'          <img class="album-bg" src="{pic}-bg.webp" alt="" width="{BG[0]}" height="{BG[1]}" loading="lazy" decoding="async">\n'
+            f'          <img class="album-cover" src="{pic}.webp" alt="{html.escape(name)} album cover" width="{COVER}" height="{COVER}" loading="lazy" decoding="async">\n'
+            f'          <div class="album-title">\n            <h3>{html.escape(name)}</h3>\n'
+            f'            <p class="album-meta">{tracks} tracks &middot; {date[:4]}</p>\n          </div>\n        </div>\n'
             f'        <div class="album-links">\n{buttons}\n        </div>\n      </li>\n')
 
 
 def main():
+    made = sum(make_cover(name, links, "--covers" in sys.argv) for name, _, _, links in ALBUMS)
     block = ('<!-- albums:begin -->\n  <section class="albums" aria-labelledby="albums-title">\n'
              f'    <h2 id="albums-title">Albums</h2>\n    <p>All {len(ALBUMS)} albums, on the streaming service you use.</p>\n'
              '    <ul class="album-list">\n' + "".join(item(*a) for a in ALBUMS) + '    </ul>\n  </section>\n  <!-- albums:end -->')
     page = re.sub(r"<!-- albums:begin -->.*?<!-- albums:end -->", lambda m: block, rd("music.html"), flags=re.S)
-    print(f"albums: {save('music.html', page)} files written")
+    print(f"albums: {save('music.html', page)} files written, {made} covers made")
 
 
 if __name__ == "__main__":
