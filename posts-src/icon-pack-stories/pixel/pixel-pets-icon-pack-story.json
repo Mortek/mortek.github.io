@@ -11,7 +11,7 @@
   "modified": "2026-12-11",
   "faq": [
     {"q": "Why do Pixel Pets icons stay sharp on a small dock?", "a": "Every icon is built from whole pixels on a 24 by 24 grid with a one pixel outline, so there are no soft edges to blur when the icon is shown small."},
-    {"q": "Do Pixel Pets icons use famous game characters?", "a": "No. The pixel critters are invented for this pack and no game characters or company logos appear in it."},
+    {"q": "Do Pixel Pets icons use famous game characters?", "a": "No. The pixel critters are invented for this pack, no game characters appear, and popular apps are our own drawings, not official logos."},
     {"q": "Which launchers work with Pixel Pets?", "a": "It is built for launchers that support icon packs, including Nova, Lawnchair, Smart, Apex, ADW and Action Launcher. Open the app and use the Apply tab."}
   ]
 }

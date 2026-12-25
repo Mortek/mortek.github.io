@@ -1,7 +1,15 @@
 {
- "_note": "src values are relative to blog/. Game images: figure class article-inline (landscape) or article-inline--portrait. Pack shots are 540x960 portrait.",
+ "_note": "src values are relative to blog/. Game images: figure class article-inline (landscape) or article-inline--portrait. Pack shots are portrait, 480x853 or 540x960: use the size of the file.",
  "games": {
   "void-swarm": {
+   "banner-360.webp": {
+    "src": "img/void-swarm/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/void-swarm/banner-720.webp",
+    "size": "720x352"
+   },
    "boss.webp": {
     "src": "img/void-swarm/boss.webp",
     "size": "540x960"
@@ -36,6 +44,14 @@
    }
   },
   "capy-kingdom": {
+   "banner-360.webp": {
+    "src": "img/capy-kingdom/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/capy-kingdom/banner-720.webp",
+    "size": "720x352"
+   },
    "boss.webp": {
     "src": "img/capy-kingdom/boss.webp",
     "size": "540x960"
@@ -70,6 +86,14 @@
    }
   },
   "crypto-mining-tycoon": {
+   "banner-360.webp": {
+    "src": "img/crypto-mining-tycoon/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/crypto-mining-tycoon/banner-720.webp",
+    "size": "720x352"
+   },
    "screenshot-1.webp": {
     "src": "img/crypto-mining-tycoon/screenshot-1.webp",
     "size": "540x1206"
@@ -104,6 +128,14 @@
    }
   },
   "tower-defense-kingdom": {
+   "banner-360.webp": {
+    "src": "img/tower-defense-kingdom/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/tower-defense-kingdom/banner-720.webp",
+    "size": "720x352"
+   },
    "battle.webp": {
     "src": "img/tower-defense-kingdom/battle.webp",
     "size": "960x540"
@@ -138,6 +170,14 @@
    }
   },
   "crystal-garden": {
+   "banner-360.webp": {
+    "src": "img/crystal-garden/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/crystal-garden/banner-720.webp",
+    "size": "720x352"
+   },
    "goals.webp": {
     "src": "img/crystal-garden/goals.webp",
     "size": "540x960"
@@ -160,6 +200,14 @@
    }
   },
   "stardust-quarry": {
+   "banner-360.webp": {
+    "src": "img/stardust-quarry/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/stardust-quarry/banner-720.webp",
+    "size": "720x352"
+   },
    "forge.webp": {
     "src": "img/stardust-quarry/forge.webp",
     "size": "540x960"
@@ -170,6 +218,14 @@
    }
   },
   "prism-bastion": {
+   "banner-360.webp": {
+    "src": "img/prism-bastion/banner-360.webp",
+    "size": "360x176"
+   },
+   "banner-720.webp": {
+    "src": "img/prism-bastion/banner-720.webp",
+    "size": "720x352"
+   },
    "pick.webp": {
     "src": "img/prism-bastion/pick.webp",
     "size": "540x960"
@@ -184,14 +240,15 @@
   "axolotl": {
    "page": "axolotl-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/axolotl/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/axolotl/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/axolotl/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/axolotl/shots/folder-540.webp",
-    "home": "../apps/icon-packs/axolotl/shots/home-540.webp",
-    "preview": "../apps/icon-packs/axolotl/shots/preview-540.webp",
-    "request": "../apps/icon-packs/axolotl/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/axolotl/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/axolotl/shots/hero-b9db6014.webp",
+    "wall": "../apps/icon-packs/axolotl/shots/wall-71d71716.webp",
+    "screen": "../apps/icon-packs/axolotl/shots/screen-edaf251a.webp",
+    "craft": "../apps/icon-packs/axolotl/shots/craft-4ae3860d.webp",
+    "colours": "../apps/icon-packs/axolotl/shots/colours-bf6cd78f.webp",
+    "wallpapers": "../apps/icon-packs/axolotl/shots/wallpapers-b03b92f6.webp",
+    "search": "../apps/icon-packs/axolotl/shots/search-f8f95dbe.webp",
+    "request": "../apps/icon-packs/axolotl/shots/request-1c5bb280.webp",
+    "apply": "../apps/icon-packs/axolotl/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/axolotl/wp/01.webp",
@@ -205,21 +262,25 @@
     "../apps/icon-packs/axolotl/wp/09.webp",
     "../apps/icon-packs/axolotl/wp/10.webp",
     "../apps/icon-packs/axolotl/wp/11.webp",
-    "../apps/icon-packs/axolotl/wp/12.webp"
+    "../apps/icon-packs/axolotl/wp/12.webp",
+    "../apps/icon-packs/axolotl/wp/live-1-d2c93502.webp",
+    "../apps/icon-packs/axolotl/wp/live-2-90aa729a.webp",
+    "../apps/icon-packs/axolotl/wp/live-3-e2affe73.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "balloon": {
    "page": "balloon-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/balloon/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/balloon/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/balloon/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/balloon/shots/folder-540.webp",
-    "home": "../apps/icon-packs/balloon/shots/home-540.webp",
-    "preview": "../apps/icon-packs/balloon/shots/preview-540.webp",
-    "request": "../apps/icon-packs/balloon/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/balloon/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/balloon/shots/hero-45752d77.webp",
+    "wall": "../apps/icon-packs/balloon/shots/wall-67253a2a.webp",
+    "screen": "../apps/icon-packs/balloon/shots/screen-b8fb9920.webp",
+    "craft": "../apps/icon-packs/balloon/shots/craft-cb82b2bf.webp",
+    "colours": "../apps/icon-packs/balloon/shots/colours-c22c3b6c.webp",
+    "wallpapers": "../apps/icon-packs/balloon/shots/wallpapers-879fd24c.webp",
+    "search": "../apps/icon-packs/balloon/shots/search-d1035ee6.webp",
+    "request": "../apps/icon-packs/balloon/shots/request-9f0fc187.webp",
+    "apply": "../apps/icon-packs/balloon/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/balloon/wp/01.webp",
@@ -233,21 +294,25 @@
     "../apps/icon-packs/balloon/wp/09.webp",
     "../apps/icon-packs/balloon/wp/10.webp",
     "../apps/icon-packs/balloon/wp/11.webp",
-    "../apps/icon-packs/balloon/wp/12.webp"
+    "../apps/icon-packs/balloon/wp/12.webp",
+    "../apps/icon-packs/balloon/wp/live-1-2693c533.webp",
+    "../apps/icon-packs/balloon/wp/live-2-cfdf9ad0.webp",
+    "../apps/icon-packs/balloon/wp/live-3-36187c42.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "boba": {
    "page": "boba-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/boba/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/boba/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/boba/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/boba/shots/folder-540.webp",
-    "home": "../apps/icon-packs/boba/shots/home-540.webp",
-    "preview": "../apps/icon-packs/boba/shots/preview-540.webp",
-    "request": "../apps/icon-packs/boba/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/boba/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/boba/shots/hero-8597d06a.webp",
+    "wall": "../apps/icon-packs/boba/shots/wall-a682117f.webp",
+    "screen": "../apps/icon-packs/boba/shots/screen-6d9ce58b.webp",
+    "craft": "../apps/icon-packs/boba/shots/craft-91ce9fde.webp",
+    "colours": "../apps/icon-packs/boba/shots/colours-14976d03.webp",
+    "wallpapers": "../apps/icon-packs/boba/shots/wallpapers-8f9f2cd3.webp",
+    "search": "../apps/icon-packs/boba/shots/search-479080ac.webp",
+    "request": "../apps/icon-packs/boba/shots/request-31929b59.webp",
+    "apply": "../apps/icon-packs/boba/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/boba/wp/01.webp",
@@ -261,21 +326,25 @@
     "../apps/icon-packs/boba/wp/09.webp",
     "../apps/icon-packs/boba/wp/10.webp",
     "../apps/icon-packs/boba/wp/11.webp",
-    "../apps/icon-packs/boba/wp/12.webp"
+    "../apps/icon-packs/boba/wp/12.webp",
+    "../apps/icon-packs/boba/wp/live-1-ce5805da.webp",
+    "../apps/icon-packs/boba/wp/live-2-22e680d6.webp",
+    "../apps/icon-packs/boba/wp/live-3-4c31f672.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "capybara": {
    "page": "capybara-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/capybara/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/capybara/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/capybara/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/capybara/shots/folder-540.webp",
-    "home": "../apps/icon-packs/capybara/shots/home-540.webp",
-    "preview": "../apps/icon-packs/capybara/shots/preview-540.webp",
-    "request": "../apps/icon-packs/capybara/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/capybara/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/capybara/shots/hero-3a5b7736.webp",
+    "wall": "../apps/icon-packs/capybara/shots/wall-07efaacb.webp",
+    "screen": "../apps/icon-packs/capybara/shots/screen-a06ff937.webp",
+    "craft": "../apps/icon-packs/capybara/shots/craft-3214a1e6.webp",
+    "colours": "../apps/icon-packs/capybara/shots/colours-49225ae6.webp",
+    "wallpapers": "../apps/icon-packs/capybara/shots/wallpapers-8eb66bf5.webp",
+    "search": "../apps/icon-packs/capybara/shots/search-ba858689.webp",
+    "request": "../apps/icon-packs/capybara/shots/request-6d058c82.webp",
+    "apply": "../apps/icon-packs/capybara/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/capybara/wp/01.webp",
@@ -289,21 +358,25 @@
     "../apps/icon-packs/capybara/wp/09.webp",
     "../apps/icon-packs/capybara/wp/10.webp",
     "../apps/icon-packs/capybara/wp/11.webp",
-    "../apps/icon-packs/capybara/wp/12.webp"
+    "../apps/icon-packs/capybara/wp/12.webp",
+    "../apps/icon-packs/capybara/wp/live-1-b2671827.webp",
+    "../apps/icon-packs/capybara/wp/live-2-8f204a72.webp",
+    "../apps/icon-packs/capybara/wp/live-3-47da3c2a.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "catcafe": {
    "page": "catcafe-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/catcafe/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/catcafe/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/catcafe/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/catcafe/shots/folder-540.webp",
-    "home": "../apps/icon-packs/catcafe/shots/home-540.webp",
-    "preview": "../apps/icon-packs/catcafe/shots/preview-540.webp",
-    "request": "../apps/icon-packs/catcafe/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/catcafe/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/catcafe/shots/hero-a42f0512.webp",
+    "wall": "../apps/icon-packs/catcafe/shots/wall-fec211ab.webp",
+    "screen": "../apps/icon-packs/catcafe/shots/screen-48cec5b4.webp",
+    "craft": "../apps/icon-packs/catcafe/shots/craft-1f7e092b.webp",
+    "colours": "../apps/icon-packs/catcafe/shots/colours-f518374e.webp",
+    "wallpapers": "../apps/icon-packs/catcafe/shots/wallpapers-5db8539d.webp",
+    "search": "../apps/icon-packs/catcafe/shots/search-81a2e1f9.webp",
+    "request": "../apps/icon-packs/catcafe/shots/request-ed1cc8b3.webp",
+    "apply": "../apps/icon-packs/catcafe/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/catcafe/wp/01.webp",
@@ -317,21 +390,25 @@
     "../apps/icon-packs/catcafe/wp/09.webp",
     "../apps/icon-packs/catcafe/wp/10.webp",
     "../apps/icon-packs/catcafe/wp/11.webp",
-    "../apps/icon-packs/catcafe/wp/12.webp"
+    "../apps/icon-packs/catcafe/wp/12.webp",
+    "../apps/icon-packs/catcafe/wp/live-1-55166cc7.webp",
+    "../apps/icon-packs/catcafe/wp/live-2-7a59d0a9.webp",
+    "../apps/icon-packs/catcafe/wp/live-3-a1321f5f.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "ceramic": {
    "page": "ceramic-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/ceramic/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/ceramic/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/ceramic/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/ceramic/shots/folder-540.webp",
-    "home": "../apps/icon-packs/ceramic/shots/home-540.webp",
-    "preview": "../apps/icon-packs/ceramic/shots/preview-540.webp",
-    "request": "../apps/icon-packs/ceramic/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/ceramic/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/ceramic/shots/hero-1743b25c.webp",
+    "wall": "../apps/icon-packs/ceramic/shots/wall-5a75cda1.webp",
+    "screen": "../apps/icon-packs/ceramic/shots/screen-106127f3.webp",
+    "craft": "../apps/icon-packs/ceramic/shots/craft-58c67889.webp",
+    "colours": "../apps/icon-packs/ceramic/shots/colours-61f329a4.webp",
+    "wallpapers": "../apps/icon-packs/ceramic/shots/wallpapers-cbb31000.webp",
+    "search": "../apps/icon-packs/ceramic/shots/search-da0a3519.webp",
+    "request": "../apps/icon-packs/ceramic/shots/request-e81a1f24.webp",
+    "apply": "../apps/icon-packs/ceramic/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/ceramic/wp/01.webp",
@@ -345,21 +422,25 @@
     "../apps/icon-packs/ceramic/wp/09.webp",
     "../apps/icon-packs/ceramic/wp/10.webp",
     "../apps/icon-packs/ceramic/wp/11.webp",
-    "../apps/icon-packs/ceramic/wp/12.webp"
+    "../apps/icon-packs/ceramic/wp/12.webp",
+    "../apps/icon-packs/ceramic/wp/live-1-0b85fb83.webp",
+    "../apps/icon-packs/ceramic/wp/live-2-1d28b1e4.webp",
+    "../apps/icon-packs/ceramic/wp/live-3-7b9c61e1.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "chalk": {
    "page": "chalk-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/chalk/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/chalk/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/chalk/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/chalk/shots/folder-540.webp",
-    "home": "../apps/icon-packs/chalk/shots/home-540.webp",
-    "preview": "../apps/icon-packs/chalk/shots/preview-540.webp",
-    "request": "../apps/icon-packs/chalk/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/chalk/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/chalk/shots/hero-6b9979c9.webp",
+    "wall": "../apps/icon-packs/chalk/shots/wall-d131f3e2.webp",
+    "screen": "../apps/icon-packs/chalk/shots/screen-e70042aa.webp",
+    "craft": "../apps/icon-packs/chalk/shots/craft-2803c5b7.webp",
+    "colours": "../apps/icon-packs/chalk/shots/colours-a9fedbc8.webp",
+    "wallpapers": "../apps/icon-packs/chalk/shots/wallpapers-e7f9c229.webp",
+    "search": "../apps/icon-packs/chalk/shots/search-1cec47aa.webp",
+    "request": "../apps/icon-packs/chalk/shots/request-c6a4f755.webp",
+    "apply": "../apps/icon-packs/chalk/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/chalk/wp/01.webp",
@@ -373,21 +454,25 @@
     "../apps/icon-packs/chalk/wp/09.webp",
     "../apps/icon-packs/chalk/wp/10.webp",
     "../apps/icon-packs/chalk/wp/11.webp",
-    "../apps/icon-packs/chalk/wp/12.webp"
+    "../apps/icon-packs/chalk/wp/12.webp",
+    "../apps/icon-packs/chalk/wp/live-1-0f7be4b6.webp",
+    "../apps/icon-packs/chalk/wp/live-2-bdc172b8.webp",
+    "../apps/icon-packs/chalk/wp/live-3-9c413fc8.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "chibimecha": {
    "page": "chibimecha-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/chibimecha/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/chibimecha/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/chibimecha/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/chibimecha/shots/folder-540.webp",
-    "home": "../apps/icon-packs/chibimecha/shots/home-540.webp",
-    "preview": "../apps/icon-packs/chibimecha/shots/preview-540.webp",
-    "request": "../apps/icon-packs/chibimecha/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/chibimecha/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/chibimecha/shots/hero-e35a94c9.webp",
+    "wall": "../apps/icon-packs/chibimecha/shots/wall-86db2429.webp",
+    "screen": "../apps/icon-packs/chibimecha/shots/screen-4d2e171f.webp",
+    "craft": "../apps/icon-packs/chibimecha/shots/craft-65527993.webp",
+    "colours": "../apps/icon-packs/chibimecha/shots/colours-104cf0f7.webp",
+    "wallpapers": "../apps/icon-packs/chibimecha/shots/wallpapers-ac995e60.webp",
+    "search": "../apps/icon-packs/chibimecha/shots/search-48bc8fbc.webp",
+    "request": "../apps/icon-packs/chibimecha/shots/request-500409f6.webp",
+    "apply": "../apps/icon-packs/chibimecha/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/chibimecha/wp/01.webp",
@@ -401,21 +486,31 @@
     "../apps/icon-packs/chibimecha/wp/09.webp",
     "../apps/icon-packs/chibimecha/wp/10.webp",
     "../apps/icon-packs/chibimecha/wp/11.webp",
-    "../apps/icon-packs/chibimecha/wp/12.webp"
+    "../apps/icon-packs/chibimecha/wp/12.webp",
+    "../apps/icon-packs/chibimecha/wp/live-1-9f4a672c.webp",
+    "../apps/icon-packs/chibimecha/wp/live-1.webp",
+    "../apps/icon-packs/chibimecha/wp/live-2-96d0ac64.webp",
+    "../apps/icon-packs/chibimecha/wp/live-2.webp",
+    "../apps/icon-packs/chibimecha/wp/live-3-2eefdf31.webp",
+    "../apps/icon-packs/chibimecha/wp/live-3.webp",
+    "../apps/icon-packs/chibimecha/wp/premium-1.webp",
+    "../apps/icon-packs/chibimecha/wp/premium-2.webp",
+    "../apps/icon-packs/chibimecha/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "chrome": {
    "page": "chrome-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/chrome/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/chrome/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/chrome/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/chrome/shots/folder-540.webp",
-    "home": "../apps/icon-packs/chrome/shots/home-540.webp",
-    "preview": "../apps/icon-packs/chrome/shots/preview-540.webp",
-    "request": "../apps/icon-packs/chrome/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/chrome/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/chrome/shots/hero-4687335e.webp",
+    "wall": "../apps/icon-packs/chrome/shots/wall-50245192.webp",
+    "screen": "../apps/icon-packs/chrome/shots/screen-c11cfd20.webp",
+    "craft": "../apps/icon-packs/chrome/shots/craft-3b0fb062.webp",
+    "colours": "../apps/icon-packs/chrome/shots/colours-60268162.webp",
+    "wallpapers": "../apps/icon-packs/chrome/shots/wallpapers-96e2ddf7.webp",
+    "search": "../apps/icon-packs/chrome/shots/search-061fa3a2.webp",
+    "request": "../apps/icon-packs/chrome/shots/request-4c03e151.webp",
+    "apply": "../apps/icon-packs/chrome/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/chrome/wp/01.webp",
@@ -429,21 +524,25 @@
     "../apps/icon-packs/chrome/wp/09.webp",
     "../apps/icon-packs/chrome/wp/10.webp",
     "../apps/icon-packs/chrome/wp/11.webp",
-    "../apps/icon-packs/chrome/wp/12.webp"
+    "../apps/icon-packs/chrome/wp/12.webp",
+    "../apps/icon-packs/chrome/wp/live-1-ba055e07.webp",
+    "../apps/icon-packs/chrome/wp/live-2-091b9a80.webp",
+    "../apps/icon-packs/chrome/wp/live-3-e1ffd5f1.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "circuit": {
    "page": "circuit-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/circuit/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/circuit/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/circuit/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/circuit/shots/folder-540.webp",
-    "home": "../apps/icon-packs/circuit/shots/home-540.webp",
-    "preview": "../apps/icon-packs/circuit/shots/preview-540.webp",
-    "request": "../apps/icon-packs/circuit/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/circuit/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/circuit/shots/hero-53189341.webp",
+    "wall": "../apps/icon-packs/circuit/shots/wall-5ec8373c.webp",
+    "screen": "../apps/icon-packs/circuit/shots/screen-14a95704.webp",
+    "craft": "../apps/icon-packs/circuit/shots/craft-726eea7b.webp",
+    "colours": "../apps/icon-packs/circuit/shots/colours-26dbc344.webp",
+    "wallpapers": "../apps/icon-packs/circuit/shots/wallpapers-15523bf7.webp",
+    "search": "../apps/icon-packs/circuit/shots/search-9d371e50.webp",
+    "request": "../apps/icon-packs/circuit/shots/request-2d32d8dc.webp",
+    "apply": "../apps/icon-packs/circuit/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/circuit/wp/01.webp",
@@ -457,21 +556,25 @@
     "../apps/icon-packs/circuit/wp/09.webp",
     "../apps/icon-packs/circuit/wp/10.webp",
     "../apps/icon-packs/circuit/wp/11.webp",
-    "../apps/icon-packs/circuit/wp/12.webp"
+    "../apps/icon-packs/circuit/wp/12.webp",
+    "../apps/icon-packs/circuit/wp/live-1-93e04d95.webp",
+    "../apps/icon-packs/circuit/wp/live-2-7c63271a.webp",
+    "../apps/icon-packs/circuit/wp/live-3-3d0d3fc6.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "clay": {
    "page": "clay-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/clay/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/clay/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/clay/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/clay/shots/folder-540.webp",
-    "home": "../apps/icon-packs/clay/shots/home-540.webp",
-    "preview": "../apps/icon-packs/clay/shots/preview-540.webp",
-    "request": "../apps/icon-packs/clay/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/clay/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/clay/shots/hero-03ab1b2c.webp",
+    "wall": "../apps/icon-packs/clay/shots/wall-a4743f00.webp",
+    "screen": "../apps/icon-packs/clay/shots/screen-d173e913.webp",
+    "craft": "../apps/icon-packs/clay/shots/craft-f96a7bfe.webp",
+    "colours": "../apps/icon-packs/clay/shots/colours-988f95b7.webp",
+    "wallpapers": "../apps/icon-packs/clay/shots/wallpapers-f46c474a.webp",
+    "search": "../apps/icon-packs/clay/shots/search-66821043.webp",
+    "request": "../apps/icon-packs/clay/shots/request-447eb82e.webp",
+    "apply": "../apps/icon-packs/clay/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/clay/wp/01.webp",
@@ -485,21 +588,25 @@
     "../apps/icon-packs/clay/wp/09.webp",
     "../apps/icon-packs/clay/wp/10.webp",
     "../apps/icon-packs/clay/wp/11.webp",
-    "../apps/icon-packs/clay/wp/12.webp"
+    "../apps/icon-packs/clay/wp/12.webp",
+    "../apps/icon-packs/clay/wp/live-1-5d5ef444.webp",
+    "../apps/icon-packs/clay/wp/live-2-3acd240d.webp",
+    "../apps/icon-packs/clay/wp/live-3-f86b6a48.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "cloudpets": {
    "page": "cloudpets-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/cloudpets/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/cloudpets/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/cloudpets/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/cloudpets/shots/folder-540.webp",
-    "home": "../apps/icon-packs/cloudpets/shots/home-540.webp",
-    "preview": "../apps/icon-packs/cloudpets/shots/preview-540.webp",
-    "request": "../apps/icon-packs/cloudpets/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/cloudpets/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/cloudpets/shots/hero-bbe75c6f.webp",
+    "wall": "../apps/icon-packs/cloudpets/shots/wall-e91f9293.webp",
+    "screen": "../apps/icon-packs/cloudpets/shots/screen-fe14bbeb.webp",
+    "craft": "../apps/icon-packs/cloudpets/shots/craft-ccda8267.webp",
+    "colours": "../apps/icon-packs/cloudpets/shots/colours-a6d511aa.webp",
+    "wallpapers": "../apps/icon-packs/cloudpets/shots/wallpapers-f4c255ea.webp",
+    "search": "../apps/icon-packs/cloudpets/shots/search-6cf2395b.webp",
+    "request": "../apps/icon-packs/cloudpets/shots/request-58028165.webp",
+    "apply": "../apps/icon-packs/cloudpets/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/cloudpets/wp/01.webp",
@@ -513,21 +620,25 @@
     "../apps/icon-packs/cloudpets/wp/09.webp",
     "../apps/icon-packs/cloudpets/wp/10.webp",
     "../apps/icon-packs/cloudpets/wp/11.webp",
-    "../apps/icon-packs/cloudpets/wp/12.webp"
+    "../apps/icon-packs/cloudpets/wp/12.webp",
+    "../apps/icon-packs/cloudpets/wp/live-1-92138082.webp",
+    "../apps/icon-packs/cloudpets/wp/live-2-a80af461.webp",
+    "../apps/icon-packs/cloudpets/wp/live-3-91163fd2.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "cozyisland": {
    "page": "cozyisland-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/cozyisland/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/cozyisland/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/cozyisland/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/cozyisland/shots/folder-540.webp",
-    "home": "../apps/icon-packs/cozyisland/shots/home-540.webp",
-    "preview": "../apps/icon-packs/cozyisland/shots/preview-540.webp",
-    "request": "../apps/icon-packs/cozyisland/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/cozyisland/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/cozyisland/shots/hero-651128d8.webp",
+    "wall": "../apps/icon-packs/cozyisland/shots/wall-ee514fe5.webp",
+    "screen": "../apps/icon-packs/cozyisland/shots/screen-64404f7a.webp",
+    "craft": "../apps/icon-packs/cozyisland/shots/craft-7bf05d65.webp",
+    "colours": "../apps/icon-packs/cozyisland/shots/colours-6ecb1dd8.webp",
+    "wallpapers": "../apps/icon-packs/cozyisland/shots/wallpapers-44612c8b.webp",
+    "search": "../apps/icon-packs/cozyisland/shots/search-bf803773.webp",
+    "request": "../apps/icon-packs/cozyisland/shots/request-16253ef1.webp",
+    "apply": "../apps/icon-packs/cozyisland/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/cozyisland/wp/01.webp",
@@ -541,21 +652,25 @@
     "../apps/icon-packs/cozyisland/wp/09.webp",
     "../apps/icon-packs/cozyisland/wp/10.webp",
     "../apps/icon-packs/cozyisland/wp/11.webp",
-    "../apps/icon-packs/cozyisland/wp/12.webp"
+    "../apps/icon-packs/cozyisland/wp/12.webp",
+    "../apps/icon-packs/cozyisland/wp/live-1-f71135c8.webp",
+    "../apps/icon-packs/cozyisland/wp/live-2-78c22f6b.webp",
+    "../apps/icon-packs/cozyisland/wp/live-3-22d89768.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "critters": {
    "page": "critters-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/critters/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/critters/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/critters/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/critters/shots/folder-540.webp",
-    "home": "../apps/icon-packs/critters/shots/home-540.webp",
-    "preview": "../apps/icon-packs/critters/shots/preview-540.webp",
-    "request": "../apps/icon-packs/critters/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/critters/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/critters/shots/hero-0291f74c.webp",
+    "wall": "../apps/icon-packs/critters/shots/wall-0b03bcef.webp",
+    "screen": "../apps/icon-packs/critters/shots/screen-9e947cbd.webp",
+    "craft": "../apps/icon-packs/critters/shots/craft-daea02cd.webp",
+    "colours": "../apps/icon-packs/critters/shots/colours-4156b3fb.webp",
+    "wallpapers": "../apps/icon-packs/critters/shots/wallpapers-3dcaebb5.webp",
+    "search": "../apps/icon-packs/critters/shots/search-84f8a1fa.webp",
+    "request": "../apps/icon-packs/critters/shots/request-700d3137.webp",
+    "apply": "../apps/icon-packs/critters/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/critters/wp/01.webp",
@@ -569,21 +684,25 @@
     "../apps/icon-packs/critters/wp/09.webp",
     "../apps/icon-packs/critters/wp/10.webp",
     "../apps/icon-packs/critters/wp/11.webp",
-    "../apps/icon-packs/critters/wp/12.webp"
+    "../apps/icon-packs/critters/wp/12.webp",
+    "../apps/icon-packs/critters/wp/live-1-cf3bab81.webp",
+    "../apps/icon-packs/critters/wp/live-2-6fae61ca.webp",
+    "../apps/icon-packs/critters/wp/live-3-0253f1c3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "darkacademia": {
    "page": "darkacademia-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/darkacademia/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/darkacademia/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/darkacademia/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/darkacademia/shots/folder-540.webp",
-    "home": "../apps/icon-packs/darkacademia/shots/home-540.webp",
-    "preview": "../apps/icon-packs/darkacademia/shots/preview-540.webp",
-    "request": "../apps/icon-packs/darkacademia/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/darkacademia/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/darkacademia/shots/hero-d5a481e8.webp",
+    "wall": "../apps/icon-packs/darkacademia/shots/wall-3014db4b.webp",
+    "screen": "../apps/icon-packs/darkacademia/shots/screen-fb23132c.webp",
+    "craft": "../apps/icon-packs/darkacademia/shots/craft-f5b52128.webp",
+    "colours": "../apps/icon-packs/darkacademia/shots/colours-6e3f298d.webp",
+    "wallpapers": "../apps/icon-packs/darkacademia/shots/wallpapers-a7618c20.webp",
+    "search": "../apps/icon-packs/darkacademia/shots/search-76c83f3e.webp",
+    "request": "../apps/icon-packs/darkacademia/shots/request-95856e65.webp",
+    "apply": "../apps/icon-packs/darkacademia/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/darkacademia/wp/01.webp",
@@ -597,21 +716,31 @@
     "../apps/icon-packs/darkacademia/wp/09.webp",
     "../apps/icon-packs/darkacademia/wp/10.webp",
     "../apps/icon-packs/darkacademia/wp/11.webp",
-    "../apps/icon-packs/darkacademia/wp/12.webp"
+    "../apps/icon-packs/darkacademia/wp/12.webp",
+    "../apps/icon-packs/darkacademia/wp/live-1-9e659078.webp",
+    "../apps/icon-packs/darkacademia/wp/live-1.webp",
+    "../apps/icon-packs/darkacademia/wp/live-2-86ea7d03.webp",
+    "../apps/icon-packs/darkacademia/wp/live-2.webp",
+    "../apps/icon-packs/darkacademia/wp/live-3-13c47b29.webp",
+    "../apps/icon-packs/darkacademia/wp/live-3.webp",
+    "../apps/icon-packs/darkacademia/wp/premium-1.webp",
+    "../apps/icon-packs/darkacademia/wp/premium-2.webp",
+    "../apps/icon-packs/darkacademia/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "deepsea": {
    "page": "deepsea-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/deepsea/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/deepsea/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/deepsea/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/deepsea/shots/folder-540.webp",
-    "home": "../apps/icon-packs/deepsea/shots/home-540.webp",
-    "preview": "../apps/icon-packs/deepsea/shots/preview-540.webp",
-    "request": "../apps/icon-packs/deepsea/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/deepsea/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/deepsea/shots/hero-e02a179d.webp",
+    "wall": "../apps/icon-packs/deepsea/shots/wall-476e5fa3.webp",
+    "screen": "../apps/icon-packs/deepsea/shots/screen-b1b055c4.webp",
+    "craft": "../apps/icon-packs/deepsea/shots/craft-90246988.webp",
+    "colours": "../apps/icon-packs/deepsea/shots/colours-89ff165d.webp",
+    "wallpapers": "../apps/icon-packs/deepsea/shots/wallpapers-17e12b4f.webp",
+    "search": "../apps/icon-packs/deepsea/shots/search-a7b5a895.webp",
+    "request": "../apps/icon-packs/deepsea/shots/request-46f27758.webp",
+    "apply": "../apps/icon-packs/deepsea/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/deepsea/wp/01.webp",
@@ -625,21 +754,31 @@
     "../apps/icon-packs/deepsea/wp/09.webp",
     "../apps/icon-packs/deepsea/wp/10.webp",
     "../apps/icon-packs/deepsea/wp/11.webp",
-    "../apps/icon-packs/deepsea/wp/12.webp"
+    "../apps/icon-packs/deepsea/wp/12.webp",
+    "../apps/icon-packs/deepsea/wp/live-1-c44adf15.webp",
+    "../apps/icon-packs/deepsea/wp/live-1.webp",
+    "../apps/icon-packs/deepsea/wp/live-2-aa63c87c.webp",
+    "../apps/icon-packs/deepsea/wp/live-2.webp",
+    "../apps/icon-packs/deepsea/wp/live-3-3b650743.webp",
+    "../apps/icon-packs/deepsea/wp/live-3.webp",
+    "../apps/icon-packs/deepsea/wp/premium-1.webp",
+    "../apps/icon-packs/deepsea/wp/premium-2.webp",
+    "../apps/icon-packs/deepsea/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "diamondcut": {
    "page": "diamondcut-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/diamondcut/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/diamondcut/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/diamondcut/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/diamondcut/shots/folder-540.webp",
-    "home": "../apps/icon-packs/diamondcut/shots/home-540.webp",
-    "preview": "../apps/icon-packs/diamondcut/shots/preview-540.webp",
-    "request": "../apps/icon-packs/diamondcut/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/diamondcut/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/diamondcut/shots/hero-205c85c9.webp",
+    "wall": "../apps/icon-packs/diamondcut/shots/wall-cdeddf6b.webp",
+    "screen": "../apps/icon-packs/diamondcut/shots/screen-c9927b69.webp",
+    "craft": "../apps/icon-packs/diamondcut/shots/craft-1ba1f761.webp",
+    "colours": "../apps/icon-packs/diamondcut/shots/colours-7a0325f8.webp",
+    "wallpapers": "../apps/icon-packs/diamondcut/shots/wallpapers-593721cd.webp",
+    "search": "../apps/icon-packs/diamondcut/shots/search-7edead57.webp",
+    "request": "../apps/icon-packs/diamondcut/shots/request-a937acc5.webp",
+    "apply": "../apps/icon-packs/diamondcut/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/diamondcut/wp/01.webp",
@@ -653,21 +792,31 @@
     "../apps/icon-packs/diamondcut/wp/09.webp",
     "../apps/icon-packs/diamondcut/wp/10.webp",
     "../apps/icon-packs/diamondcut/wp/11.webp",
-    "../apps/icon-packs/diamondcut/wp/12.webp"
+    "../apps/icon-packs/diamondcut/wp/12.webp",
+    "../apps/icon-packs/diamondcut/wp/live-1-e5cc441b.webp",
+    "../apps/icon-packs/diamondcut/wp/live-1.webp",
+    "../apps/icon-packs/diamondcut/wp/live-2-518557dc.webp",
+    "../apps/icon-packs/diamondcut/wp/live-2.webp",
+    "../apps/icon-packs/diamondcut/wp/live-3-ad00a013.webp",
+    "../apps/icon-packs/diamondcut/wp/live-3.webp",
+    "../apps/icon-packs/diamondcut/wp/premium-1.webp",
+    "../apps/icon-packs/diamondcut/wp/premium-2.webp",
+    "../apps/icon-packs/diamondcut/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "dinos": {
    "page": "dinos-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/dinos/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/dinos/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/dinos/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/dinos/shots/folder-540.webp",
-    "home": "../apps/icon-packs/dinos/shots/home-540.webp",
-    "preview": "../apps/icon-packs/dinos/shots/preview-540.webp",
-    "request": "../apps/icon-packs/dinos/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/dinos/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/dinos/shots/hero-f2011d9d.webp",
+    "wall": "../apps/icon-packs/dinos/shots/wall-73064f34.webp",
+    "screen": "../apps/icon-packs/dinos/shots/screen-a939e76b.webp",
+    "craft": "../apps/icon-packs/dinos/shots/craft-aaebc281.webp",
+    "colours": "../apps/icon-packs/dinos/shots/colours-bdabf76b.webp",
+    "wallpapers": "../apps/icon-packs/dinos/shots/wallpapers-bcbad9bf.webp",
+    "search": "../apps/icon-packs/dinos/shots/search-0badd467.webp",
+    "request": "../apps/icon-packs/dinos/shots/request-fb85b4bf.webp",
+    "apply": "../apps/icon-packs/dinos/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/dinos/wp/01.webp",
@@ -681,21 +830,25 @@
     "../apps/icon-packs/dinos/wp/09.webp",
     "../apps/icon-packs/dinos/wp/10.webp",
     "../apps/icon-packs/dinos/wp/11.webp",
-    "../apps/icon-packs/dinos/wp/12.webp"
+    "../apps/icon-packs/dinos/wp/12.webp",
+    "../apps/icon-packs/dinos/wp/live-1-a0b502dc.webp",
+    "../apps/icon-packs/dinos/wp/live-2-13757c5c.webp",
+    "../apps/icon-packs/dinos/wp/live-3-6f6a6ae5.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "dragons": {
    "page": "dragons-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/dragons/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/dragons/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/dragons/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/dragons/shots/folder-540.webp",
-    "home": "../apps/icon-packs/dragons/shots/home-540.webp",
-    "preview": "../apps/icon-packs/dragons/shots/preview-540.webp",
-    "request": "../apps/icon-packs/dragons/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/dragons/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/dragons/shots/hero-8ace2d04.webp",
+    "wall": "../apps/icon-packs/dragons/shots/wall-01e522a7.webp",
+    "screen": "../apps/icon-packs/dragons/shots/screen-50f6397e.webp",
+    "craft": "../apps/icon-packs/dragons/shots/craft-4145dce9.webp",
+    "colours": "../apps/icon-packs/dragons/shots/colours-8d7e985b.webp",
+    "wallpapers": "../apps/icon-packs/dragons/shots/wallpapers-7af2912b.webp",
+    "search": "../apps/icon-packs/dragons/shots/search-bb1128b2.webp",
+    "request": "../apps/icon-packs/dragons/shots/request-5a9c9d1d.webp",
+    "apply": "../apps/icon-packs/dragons/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/dragons/wp/01.webp",
@@ -709,21 +862,25 @@
     "../apps/icon-packs/dragons/wp/09.webp",
     "../apps/icon-packs/dragons/wp/10.webp",
     "../apps/icon-packs/dragons/wp/11.webp",
-    "../apps/icon-packs/dragons/wp/12.webp"
+    "../apps/icon-packs/dragons/wp/12.webp",
+    "../apps/icon-packs/dragons/wp/live-1-61bb6216.webp",
+    "../apps/icon-packs/dragons/wp/live-2-287e6341.webp",
+    "../apps/icon-packs/dragons/wp/live-3-170f6d4f.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "frosted": {
    "page": "frosted-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/frosted/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/frosted/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/frosted/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/frosted/shots/folder-540.webp",
-    "home": "../apps/icon-packs/frosted/shots/home-540.webp",
-    "preview": "../apps/icon-packs/frosted/shots/preview-540.webp",
-    "request": "../apps/icon-packs/frosted/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/frosted/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/frosted/shots/hero-791d761e.webp",
+    "wall": "../apps/icon-packs/frosted/shots/wall-d2dc093d.webp",
+    "screen": "../apps/icon-packs/frosted/shots/screen-62cbd54d.webp",
+    "craft": "../apps/icon-packs/frosted/shots/craft-84b1d9f9.webp",
+    "colours": "../apps/icon-packs/frosted/shots/colours-d6e89431.webp",
+    "wallpapers": "../apps/icon-packs/frosted/shots/wallpapers-28655cb4.webp",
+    "search": "../apps/icon-packs/frosted/shots/search-f19b2e1a.webp",
+    "request": "../apps/icon-packs/frosted/shots/request-c2d24bfd.webp",
+    "apply": "../apps/icon-packs/frosted/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/frosted/wp/01.webp",
@@ -737,21 +894,25 @@
     "../apps/icon-packs/frosted/wp/09.webp",
     "../apps/icon-packs/frosted/wp/10.webp",
     "../apps/icon-packs/frosted/wp/11.webp",
-    "../apps/icon-packs/frosted/wp/12.webp"
+    "../apps/icon-packs/frosted/wp/12.webp",
+    "../apps/icon-packs/frosted/wp/live-1-9a41b25c.webp",
+    "../apps/icon-packs/frosted/wp/live-2-d1163391.webp",
+    "../apps/icon-packs/frosted/wp/live-3-b6e72bf9.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "frutiger": {
    "page": "frutiger-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/frutiger/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/frutiger/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/frutiger/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/frutiger/shots/folder-540.webp",
-    "home": "../apps/icon-packs/frutiger/shots/home-540.webp",
-    "preview": "../apps/icon-packs/frutiger/shots/preview-540.webp",
-    "request": "../apps/icon-packs/frutiger/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/frutiger/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/frutiger/shots/hero-a8566e43.webp",
+    "wall": "../apps/icon-packs/frutiger/shots/wall-2b196933.webp",
+    "screen": "../apps/icon-packs/frutiger/shots/screen-4ac05916.webp",
+    "craft": "../apps/icon-packs/frutiger/shots/craft-f0ad82e7.webp",
+    "colours": "../apps/icon-packs/frutiger/shots/colours-f1a96db2.webp",
+    "wallpapers": "../apps/icon-packs/frutiger/shots/wallpapers-fd789555.webp",
+    "search": "../apps/icon-packs/frutiger/shots/search-c525a889.webp",
+    "request": "../apps/icon-packs/frutiger/shots/request-0ff5545e.webp",
+    "apply": "../apps/icon-packs/frutiger/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/frutiger/wp/01.webp",
@@ -765,21 +926,31 @@
     "../apps/icon-packs/frutiger/wp/09.webp",
     "../apps/icon-packs/frutiger/wp/10.webp",
     "../apps/icon-packs/frutiger/wp/11.webp",
-    "../apps/icon-packs/frutiger/wp/12.webp"
+    "../apps/icon-packs/frutiger/wp/12.webp",
+    "../apps/icon-packs/frutiger/wp/live-1-ea8067a1.webp",
+    "../apps/icon-packs/frutiger/wp/live-1.webp",
+    "../apps/icon-packs/frutiger/wp/live-2-2d5acec9.webp",
+    "../apps/icon-packs/frutiger/wp/live-2.webp",
+    "../apps/icon-packs/frutiger/wp/live-3-ed4811a2.webp",
+    "../apps/icon-packs/frutiger/wp/live-3.webp",
+    "../apps/icon-packs/frutiger/wp/premium-1.webp",
+    "../apps/icon-packs/frutiger/wp/premium-2.webp",
+    "../apps/icon-packs/frutiger/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "gems": {
    "page": "gems-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/gems/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/gems/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/gems/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/gems/shots/folder-540.webp",
-    "home": "../apps/icon-packs/gems/shots/home-540.webp",
-    "preview": "../apps/icon-packs/gems/shots/preview-540.webp",
-    "request": "../apps/icon-packs/gems/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/gems/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/gems/shots/hero-cb5f02f1.webp",
+    "wall": "../apps/icon-packs/gems/shots/wall-3fb51fb5.webp",
+    "screen": "../apps/icon-packs/gems/shots/screen-9d92dc59.webp",
+    "craft": "../apps/icon-packs/gems/shots/craft-1e291d7f.webp",
+    "colours": "../apps/icon-packs/gems/shots/colours-ba2230bc.webp",
+    "wallpapers": "../apps/icon-packs/gems/shots/wallpapers-824f5ceb.webp",
+    "search": "../apps/icon-packs/gems/shots/search-828148e5.webp",
+    "request": "../apps/icon-packs/gems/shots/request-00eb4599.webp",
+    "apply": "../apps/icon-packs/gems/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/gems/wp/01.webp",
@@ -793,21 +964,25 @@
     "../apps/icon-packs/gems/wp/09.webp",
     "../apps/icon-packs/gems/wp/10.webp",
     "../apps/icon-packs/gems/wp/11.webp",
-    "../apps/icon-packs/gems/wp/12.webp"
+    "../apps/icon-packs/gems/wp/12.webp",
+    "../apps/icon-packs/gems/wp/live-1-529594d9.webp",
+    "../apps/icon-packs/gems/wp/live-2-900404e2.webp",
+    "../apps/icon-packs/gems/wp/live-3-629a600e.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "gilded": {
    "page": "gilded-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/gilded/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/gilded/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/gilded/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/gilded/shots/folder-540.webp",
-    "home": "../apps/icon-packs/gilded/shots/home-540.webp",
-    "preview": "../apps/icon-packs/gilded/shots/preview-540.webp",
-    "request": "../apps/icon-packs/gilded/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/gilded/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/gilded/shots/hero-867ac300.webp",
+    "wall": "../apps/icon-packs/gilded/shots/wall-b9229823.webp",
+    "screen": "../apps/icon-packs/gilded/shots/screen-3ef7473f.webp",
+    "craft": "../apps/icon-packs/gilded/shots/craft-588663b4.webp",
+    "colours": "../apps/icon-packs/gilded/shots/colours-7b6aeca7.webp",
+    "wallpapers": "../apps/icon-packs/gilded/shots/wallpapers-101667a7.webp",
+    "search": "../apps/icon-packs/gilded/shots/search-d759c6c0.webp",
+    "request": "../apps/icon-packs/gilded/shots/request-f6eea605.webp",
+    "apply": "../apps/icon-packs/gilded/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/gilded/wp/01.webp",
@@ -821,21 +996,25 @@
     "../apps/icon-packs/gilded/wp/09.webp",
     "../apps/icon-packs/gilded/wp/10.webp",
     "../apps/icon-packs/gilded/wp/11.webp",
-    "../apps/icon-packs/gilded/wp/12.webp"
+    "../apps/icon-packs/gilded/wp/12.webp",
+    "../apps/icon-packs/gilded/wp/live-1-bff3b6a3.webp",
+    "../apps/icon-packs/gilded/wp/live-2-544d765c.webp",
+    "../apps/icon-packs/gilded/wp/live-3-c48abf18.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "goldbullion": {
    "page": "goldbullion-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/goldbullion/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/goldbullion/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/goldbullion/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/goldbullion/shots/folder-540.webp",
-    "home": "../apps/icon-packs/goldbullion/shots/home-540.webp",
-    "preview": "../apps/icon-packs/goldbullion/shots/preview-540.webp",
-    "request": "../apps/icon-packs/goldbullion/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/goldbullion/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/goldbullion/shots/hero-cbb88c8f.webp",
+    "wall": "../apps/icon-packs/goldbullion/shots/wall-9797f676.webp",
+    "screen": "../apps/icon-packs/goldbullion/shots/screen-f1c417d4.webp",
+    "craft": "../apps/icon-packs/goldbullion/shots/craft-0216c6cb.webp",
+    "colours": "../apps/icon-packs/goldbullion/shots/colours-ffca00da.webp",
+    "wallpapers": "../apps/icon-packs/goldbullion/shots/wallpapers-938568ce.webp",
+    "search": "../apps/icon-packs/goldbullion/shots/search-12279330.webp",
+    "request": "../apps/icon-packs/goldbullion/shots/request-7ccbf7d3.webp",
+    "apply": "../apps/icon-packs/goldbullion/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/goldbullion/wp/01.webp",
@@ -849,21 +1028,31 @@
     "../apps/icon-packs/goldbullion/wp/09.webp",
     "../apps/icon-packs/goldbullion/wp/10.webp",
     "../apps/icon-packs/goldbullion/wp/11.webp",
-    "../apps/icon-packs/goldbullion/wp/12.webp"
+    "../apps/icon-packs/goldbullion/wp/12.webp",
+    "../apps/icon-packs/goldbullion/wp/live-1-b8d93933.webp",
+    "../apps/icon-packs/goldbullion/wp/live-1.webp",
+    "../apps/icon-packs/goldbullion/wp/live-2-52d5c829.webp",
+    "../apps/icon-packs/goldbullion/wp/live-2.webp",
+    "../apps/icon-packs/goldbullion/wp/live-3-41af41ca.webp",
+    "../apps/icon-packs/goldbullion/wp/live-3.webp",
+    "../apps/icon-packs/goldbullion/wp/premium-1.webp",
+    "../apps/icon-packs/goldbullion/wp/premium-2.webp",
+    "../apps/icon-packs/goldbullion/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "gummy": {
    "page": "gummy-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/gummy/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/gummy/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/gummy/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/gummy/shots/folder-540.webp",
-    "home": "../apps/icon-packs/gummy/shots/home-540.webp",
-    "preview": "../apps/icon-packs/gummy/shots/preview-540.webp",
-    "request": "../apps/icon-packs/gummy/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/gummy/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/gummy/shots/hero-0596a639.webp",
+    "wall": "../apps/icon-packs/gummy/shots/wall-c1d5cbe9.webp",
+    "screen": "../apps/icon-packs/gummy/shots/screen-7359a79c.webp",
+    "craft": "../apps/icon-packs/gummy/shots/craft-005df503.webp",
+    "colours": "../apps/icon-packs/gummy/shots/colours-c55ab4b8.webp",
+    "wallpapers": "../apps/icon-packs/gummy/shots/wallpapers-f7894923.webp",
+    "search": "../apps/icon-packs/gummy/shots/search-52af3e63.webp",
+    "request": "../apps/icon-packs/gummy/shots/request-51db7e6d.webp",
+    "apply": "../apps/icon-packs/gummy/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/gummy/wp/01.webp",
@@ -877,21 +1066,25 @@
     "../apps/icon-packs/gummy/wp/09.webp",
     "../apps/icon-packs/gummy/wp/10.webp",
     "../apps/icon-packs/gummy/wp/11.webp",
-    "../apps/icon-packs/gummy/wp/12.webp"
+    "../apps/icon-packs/gummy/wp/12.webp",
+    "../apps/icon-packs/gummy/wp/live-1-9d6df347.webp",
+    "../apps/icon-packs/gummy/wp/live-2-b434909b.webp",
+    "../apps/icon-packs/gummy/wp/live-3-f25301c5.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "hologram": {
    "page": "hologram-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/hologram/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/hologram/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/hologram/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/hologram/shots/folder-540.webp",
-    "home": "../apps/icon-packs/hologram/shots/home-540.webp",
-    "preview": "../apps/icon-packs/hologram/shots/preview-540.webp",
-    "request": "../apps/icon-packs/hologram/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/hologram/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/hologram/shots/hero-a40cfba6.webp",
+    "wall": "../apps/icon-packs/hologram/shots/wall-0be8818b.webp",
+    "screen": "../apps/icon-packs/hologram/shots/screen-0cb1c588.webp",
+    "craft": "../apps/icon-packs/hologram/shots/craft-8279d7a3.webp",
+    "colours": "../apps/icon-packs/hologram/shots/colours-72b82a8f.webp",
+    "wallpapers": "../apps/icon-packs/hologram/shots/wallpapers-cf2a5c88.webp",
+    "search": "../apps/icon-packs/hologram/shots/search-bf8acc10.webp",
+    "request": "../apps/icon-packs/hologram/shots/request-be6ee73e.webp",
+    "apply": "../apps/icon-packs/hologram/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/hologram/wp/01.webp",
@@ -905,21 +1098,25 @@
     "../apps/icon-packs/hologram/wp/09.webp",
     "../apps/icon-packs/hologram/wp/10.webp",
     "../apps/icon-packs/hologram/wp/11.webp",
-    "../apps/icon-packs/hologram/wp/12.webp"
+    "../apps/icon-packs/hologram/wp/12.webp",
+    "../apps/icon-packs/hologram/wp/live-1-54a7581f.webp",
+    "../apps/icon-packs/hologram/wp/live-2-36e26483.webp",
+    "../apps/icon-packs/hologram/wp/live-3-ecc42e0c.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "japandi": {
    "page": "japandi-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/japandi/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/japandi/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/japandi/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/japandi/shots/folder-540.webp",
-    "home": "../apps/icon-packs/japandi/shots/home-540.webp",
-    "preview": "../apps/icon-packs/japandi/shots/preview-540.webp",
-    "request": "../apps/icon-packs/japandi/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/japandi/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/japandi/shots/hero-52493fe1.webp",
+    "wall": "../apps/icon-packs/japandi/shots/wall-81ef8f06.webp",
+    "screen": "../apps/icon-packs/japandi/shots/screen-dcc4169d.webp",
+    "craft": "../apps/icon-packs/japandi/shots/craft-be82caf2.webp",
+    "colours": "../apps/icon-packs/japandi/shots/colours-e5468327.webp",
+    "wallpapers": "../apps/icon-packs/japandi/shots/wallpapers-b24dd710.webp",
+    "search": "../apps/icon-packs/japandi/shots/search-68a1aad1.webp",
+    "request": "../apps/icon-packs/japandi/shots/request-41c4174a.webp",
+    "apply": "../apps/icon-packs/japandi/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/japandi/wp/01.webp",
@@ -933,21 +1130,25 @@
     "../apps/icon-packs/japandi/wp/09.webp",
     "../apps/icon-packs/japandi/wp/10.webp",
     "../apps/icon-packs/japandi/wp/11.webp",
-    "../apps/icon-packs/japandi/wp/12.webp"
+    "../apps/icon-packs/japandi/wp/12.webp",
+    "../apps/icon-packs/japandi/wp/live-1-b51da0ad.webp",
+    "../apps/icon-packs/japandi/wp/live-2-17bb3edf.webp",
+    "../apps/icon-packs/japandi/wp/live-3-6dec8cfc.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "kawaii": {
    "page": "kawaii-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/kawaii/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/kawaii/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/kawaii/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/kawaii/shots/folder-540.webp",
-    "home": "../apps/icon-packs/kawaii/shots/home-540.webp",
-    "preview": "../apps/icon-packs/kawaii/shots/preview-540.webp",
-    "request": "../apps/icon-packs/kawaii/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/kawaii/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/kawaii/shots/hero-496e38ed.webp",
+    "wall": "../apps/icon-packs/kawaii/shots/wall-a9617edc.webp",
+    "screen": "../apps/icon-packs/kawaii/shots/screen-1b5a491b.webp",
+    "craft": "../apps/icon-packs/kawaii/shots/craft-34cbd049.webp",
+    "colours": "../apps/icon-packs/kawaii/shots/colours-cf2104c2.webp",
+    "wallpapers": "../apps/icon-packs/kawaii/shots/wallpapers-3adc679d.webp",
+    "search": "../apps/icon-packs/kawaii/shots/search-a45e54b2.webp",
+    "request": "../apps/icon-packs/kawaii/shots/request-0c57fb7e.webp",
+    "apply": "../apps/icon-packs/kawaii/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/kawaii/wp/01.webp",
@@ -961,21 +1162,25 @@
     "../apps/icon-packs/kawaii/wp/09.webp",
     "../apps/icon-packs/kawaii/wp/10.webp",
     "../apps/icon-packs/kawaii/wp/11.webp",
-    "../apps/icon-packs/kawaii/wp/12.webp"
+    "../apps/icon-packs/kawaii/wp/12.webp",
+    "../apps/icon-packs/kawaii/wp/live-1-ca50eb33.webp",
+    "../apps/icon-packs/kawaii/wp/live-2-58c8f52d.webp",
+    "../apps/icon-packs/kawaii/wp/live-3-ab4ca75a.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "leather": {
    "page": "leather-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/leather/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/leather/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/leather/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/leather/shots/folder-540.webp",
-    "home": "../apps/icon-packs/leather/shots/home-540.webp",
-    "preview": "../apps/icon-packs/leather/shots/preview-540.webp",
-    "request": "../apps/icon-packs/leather/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/leather/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/leather/shots/hero-e5612f08.webp",
+    "wall": "../apps/icon-packs/leather/shots/wall-5876b890.webp",
+    "screen": "../apps/icon-packs/leather/shots/screen-06201ea9.webp",
+    "craft": "../apps/icon-packs/leather/shots/craft-60b62466.webp",
+    "colours": "../apps/icon-packs/leather/shots/colours-8f3051d9.webp",
+    "wallpapers": "../apps/icon-packs/leather/shots/wallpapers-31de6c58.webp",
+    "search": "../apps/icon-packs/leather/shots/search-47846c5b.webp",
+    "request": "../apps/icon-packs/leather/shots/request-41c8b438.webp",
+    "apply": "../apps/icon-packs/leather/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/leather/wp/01.webp",
@@ -989,21 +1194,25 @@
     "../apps/icon-packs/leather/wp/09.webp",
     "../apps/icon-packs/leather/wp/10.webp",
     "../apps/icon-packs/leather/wp/11.webp",
-    "../apps/icon-packs/leather/wp/12.webp"
+    "../apps/icon-packs/leather/wp/12.webp",
+    "../apps/icon-packs/leather/wp/live-1-243f6f57.webp",
+    "../apps/icon-packs/leather/wp/live-2-33ba7ad4.webp",
+    "../apps/icon-packs/leather/wp/live-3-1e9afbf0.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "lofidesk": {
    "page": "lofidesk-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/lofidesk/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/lofidesk/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/lofidesk/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/lofidesk/shots/folder-540.webp",
-    "home": "../apps/icon-packs/lofidesk/shots/home-540.webp",
-    "preview": "../apps/icon-packs/lofidesk/shots/preview-540.webp",
-    "request": "../apps/icon-packs/lofidesk/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/lofidesk/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/lofidesk/shots/hero-8c9dc5c1.webp",
+    "wall": "../apps/icon-packs/lofidesk/shots/wall-da377163.webp",
+    "screen": "../apps/icon-packs/lofidesk/shots/screen-0c6b1cee.webp",
+    "craft": "../apps/icon-packs/lofidesk/shots/craft-7c6d9687.webp",
+    "colours": "../apps/icon-packs/lofidesk/shots/colours-6301b6ba.webp",
+    "wallpapers": "../apps/icon-packs/lofidesk/shots/wallpapers-dbb8bc3f.webp",
+    "search": "../apps/icon-packs/lofidesk/shots/search-3db49378.webp",
+    "request": "../apps/icon-packs/lofidesk/shots/request-7f0ee578.webp",
+    "apply": "../apps/icon-packs/lofidesk/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/lofidesk/wp/01.webp",
@@ -1017,21 +1226,31 @@
     "../apps/icon-packs/lofidesk/wp/09.webp",
     "../apps/icon-packs/lofidesk/wp/10.webp",
     "../apps/icon-packs/lofidesk/wp/11.webp",
-    "../apps/icon-packs/lofidesk/wp/12.webp"
+    "../apps/icon-packs/lofidesk/wp/12.webp",
+    "../apps/icon-packs/lofidesk/wp/live-1-79d5b480.webp",
+    "../apps/icon-packs/lofidesk/wp/live-1.webp",
+    "../apps/icon-packs/lofidesk/wp/live-2-c070b14e.webp",
+    "../apps/icon-packs/lofidesk/wp/live-2.webp",
+    "../apps/icon-packs/lofidesk/wp/live-3-09d8d25f.webp",
+    "../apps/icon-packs/lofidesk/wp/live-3.webp",
+    "../apps/icon-packs/lofidesk/wp/premium-1.webp",
+    "../apps/icon-packs/lofidesk/wp/premium-2.webp",
+    "../apps/icon-packs/lofidesk/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "marquetry": {
    "page": "marquetry-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/marquetry/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/marquetry/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/marquetry/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/marquetry/shots/folder-540.webp",
-    "home": "../apps/icon-packs/marquetry/shots/home-540.webp",
-    "preview": "../apps/icon-packs/marquetry/shots/preview-540.webp",
-    "request": "../apps/icon-packs/marquetry/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/marquetry/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/marquetry/shots/hero-5f3d06c5.webp",
+    "wall": "../apps/icon-packs/marquetry/shots/wall-095e7b60.webp",
+    "screen": "../apps/icon-packs/marquetry/shots/screen-92484e06.webp",
+    "craft": "../apps/icon-packs/marquetry/shots/craft-79ab946b.webp",
+    "colours": "../apps/icon-packs/marquetry/shots/colours-1af21de2.webp",
+    "wallpapers": "../apps/icon-packs/marquetry/shots/wallpapers-1df93fb9.webp",
+    "search": "../apps/icon-packs/marquetry/shots/search-b3d9f6d2.webp",
+    "request": "../apps/icon-packs/marquetry/shots/request-a786a4af.webp",
+    "apply": "../apps/icon-packs/marquetry/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/marquetry/wp/01.webp",
@@ -1045,21 +1264,25 @@
     "../apps/icon-packs/marquetry/wp/09.webp",
     "../apps/icon-packs/marquetry/wp/10.webp",
     "../apps/icon-packs/marquetry/wp/11.webp",
-    "../apps/icon-packs/marquetry/wp/12.webp"
+    "../apps/icon-packs/marquetry/wp/12.webp",
+    "../apps/icon-packs/marquetry/wp/live-1-ed2f23be.webp",
+    "../apps/icon-packs/marquetry/wp/live-2-8c4007d8.webp",
+    "../apps/icon-packs/marquetry/wp/live-3-012a3053.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "mochi": {
    "page": "mochi-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/mochi/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/mochi/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/mochi/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/mochi/shots/folder-540.webp",
-    "home": "../apps/icon-packs/mochi/shots/home-540.webp",
-    "preview": "../apps/icon-packs/mochi/shots/preview-540.webp",
-    "request": "../apps/icon-packs/mochi/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/mochi/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/mochi/shots/hero-cfe7e36e.webp",
+    "wall": "../apps/icon-packs/mochi/shots/wall-7225567c.webp",
+    "screen": "../apps/icon-packs/mochi/shots/screen-4261d8d6.webp",
+    "craft": "../apps/icon-packs/mochi/shots/craft-62299e80.webp",
+    "colours": "../apps/icon-packs/mochi/shots/colours-589b843b.webp",
+    "wallpapers": "../apps/icon-packs/mochi/shots/wallpapers-cffcb9ad.webp",
+    "search": "../apps/icon-packs/mochi/shots/search-4b0620bf.webp",
+    "request": "../apps/icon-packs/mochi/shots/request-3332fd03.webp",
+    "apply": "../apps/icon-packs/mochi/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/mochi/wp/01.webp",
@@ -1073,21 +1296,25 @@
     "../apps/icon-packs/mochi/wp/09.webp",
     "../apps/icon-packs/mochi/wp/10.webp",
     "../apps/icon-packs/mochi/wp/11.webp",
-    "../apps/icon-packs/mochi/wp/12.webp"
+    "../apps/icon-packs/mochi/wp/12.webp",
+    "../apps/icon-packs/mochi/wp/live-1-395f8df6.webp",
+    "../apps/icon-packs/mochi/wp/live-2-690ba628.webp",
+    "../apps/icon-packs/mochi/wp/live-3-e8377755.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "nebula": {
    "page": "nebula-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/nebula/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/nebula/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/nebula/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/nebula/shots/folder-540.webp",
-    "home": "../apps/icon-packs/nebula/shots/home-540.webp",
-    "preview": "../apps/icon-packs/nebula/shots/preview-540.webp",
-    "request": "../apps/icon-packs/nebula/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/nebula/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/nebula/shots/hero-8a23da95.webp",
+    "wall": "../apps/icon-packs/nebula/shots/wall-9357ed80.webp",
+    "screen": "../apps/icon-packs/nebula/shots/screen-3b2ad314.webp",
+    "craft": "../apps/icon-packs/nebula/shots/craft-b034c166.webp",
+    "colours": "../apps/icon-packs/nebula/shots/colours-affd6a72.webp",
+    "wallpapers": "../apps/icon-packs/nebula/shots/wallpapers-316d55ad.webp",
+    "search": "../apps/icon-packs/nebula/shots/search-2b6419b9.webp",
+    "request": "../apps/icon-packs/nebula/shots/request-482ae5de.webp",
+    "apply": "../apps/icon-packs/nebula/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/nebula/wp/01.webp",
@@ -1101,21 +1328,31 @@
     "../apps/icon-packs/nebula/wp/09.webp",
     "../apps/icon-packs/nebula/wp/10.webp",
     "../apps/icon-packs/nebula/wp/11.webp",
-    "../apps/icon-packs/nebula/wp/12.webp"
+    "../apps/icon-packs/nebula/wp/12.webp",
+    "../apps/icon-packs/nebula/wp/live-1-a723cf1b.webp",
+    "../apps/icon-packs/nebula/wp/live-1.webp",
+    "../apps/icon-packs/nebula/wp/live-2-e1cd5afa.webp",
+    "../apps/icon-packs/nebula/wp/live-2.webp",
+    "../apps/icon-packs/nebula/wp/live-3-800885db.webp",
+    "../apps/icon-packs/nebula/wp/live-3.webp",
+    "../apps/icon-packs/nebula/wp/premium-1.webp",
+    "../apps/icon-packs/nebula/wp/premium-2.webp",
+    "../apps/icon-packs/nebula/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "neon": {
    "page": "neon-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/neon/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/neon/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/neon/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/neon/shots/folder-540.webp",
-    "home": "../apps/icon-packs/neon/shots/home-540.webp",
-    "preview": "../apps/icon-packs/neon/shots/preview-540.webp",
-    "request": "../apps/icon-packs/neon/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/neon/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/neon/shots/hero-fb85f722.webp",
+    "wall": "../apps/icon-packs/neon/shots/wall-0f6e0190.webp",
+    "screen": "../apps/icon-packs/neon/shots/screen-b4003adf.webp",
+    "craft": "../apps/icon-packs/neon/shots/craft-03bef79a.webp",
+    "colours": "../apps/icon-packs/neon/shots/colours-4bfc0b42.webp",
+    "wallpapers": "../apps/icon-packs/neon/shots/wallpapers-121f90b2.webp",
+    "search": "../apps/icon-packs/neon/shots/search-4c441cb7.webp",
+    "request": "../apps/icon-packs/neon/shots/request-b29206d3.webp",
+    "apply": "../apps/icon-packs/neon/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/neon/wp/01.webp",
@@ -1129,21 +1366,25 @@
     "../apps/icon-packs/neon/wp/09.webp",
     "../apps/icon-packs/neon/wp/10.webp",
     "../apps/icon-packs/neon/wp/11.webp",
-    "../apps/icon-packs/neon/wp/12.webp"
+    "../apps/icon-packs/neon/wp/12.webp",
+    "../apps/icon-packs/neon/wp/live-1-5f611c5b.webp",
+    "../apps/icon-packs/neon/wp/live-2-865d4b99.webp",
+    "../apps/icon-packs/neon/wp/live-3-cf01587c.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "ocean": {
    "page": "ocean-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/ocean/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/ocean/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/ocean/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/ocean/shots/folder-540.webp",
-    "home": "../apps/icon-packs/ocean/shots/home-540.webp",
-    "preview": "../apps/icon-packs/ocean/shots/preview-540.webp",
-    "request": "../apps/icon-packs/ocean/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/ocean/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/ocean/shots/hero-5bd34b0c.webp",
+    "wall": "../apps/icon-packs/ocean/shots/wall-f7a1176f.webp",
+    "screen": "../apps/icon-packs/ocean/shots/screen-d0eeb03d.webp",
+    "craft": "../apps/icon-packs/ocean/shots/craft-fc11c6a8.webp",
+    "colours": "../apps/icon-packs/ocean/shots/colours-a9afcc46.webp",
+    "wallpapers": "../apps/icon-packs/ocean/shots/wallpapers-aff0dae7.webp",
+    "search": "../apps/icon-packs/ocean/shots/search-1a0a680f.webp",
+    "request": "../apps/icon-packs/ocean/shots/request-9a31d982.webp",
+    "apply": "../apps/icon-packs/ocean/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/ocean/wp/01.webp",
@@ -1157,21 +1398,25 @@
     "../apps/icon-packs/ocean/wp/09.webp",
     "../apps/icon-packs/ocean/wp/10.webp",
     "../apps/icon-packs/ocean/wp/11.webp",
-    "../apps/icon-packs/ocean/wp/12.webp"
+    "../apps/icon-packs/ocean/wp/12.webp",
+    "../apps/icon-packs/ocean/wp/live-1-c10f90cb.webp",
+    "../apps/icon-packs/ocean/wp/live-2-688f176c.webp",
+    "../apps/icon-packs/ocean/wp/live-3-520a85c4.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "origami": {
    "page": "origami-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/origami/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/origami/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/origami/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/origami/shots/folder-540.webp",
-    "home": "../apps/icon-packs/origami/shots/home-540.webp",
-    "preview": "../apps/icon-packs/origami/shots/preview-540.webp",
-    "request": "../apps/icon-packs/origami/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/origami/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/origami/shots/hero-2228b023.webp",
+    "wall": "../apps/icon-packs/origami/shots/wall-d1330bef.webp",
+    "screen": "../apps/icon-packs/origami/shots/screen-96ba4159.webp",
+    "craft": "../apps/icon-packs/origami/shots/craft-97d24436.webp",
+    "colours": "../apps/icon-packs/origami/shots/colours-2bd2cb57.webp",
+    "wallpapers": "../apps/icon-packs/origami/shots/wallpapers-f903e1fc.webp",
+    "search": "../apps/icon-packs/origami/shots/search-1c0955b6.webp",
+    "request": "../apps/icon-packs/origami/shots/request-edfb2e41.webp",
+    "apply": "../apps/icon-packs/origami/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/origami/wp/01.webp",
@@ -1185,21 +1430,25 @@
     "../apps/icon-packs/origami/wp/09.webp",
     "../apps/icon-packs/origami/wp/10.webp",
     "../apps/icon-packs/origami/wp/11.webp",
-    "../apps/icon-packs/origami/wp/12.webp"
+    "../apps/icon-packs/origami/wp/12.webp",
+    "../apps/icon-packs/origami/wp/live-1-9c94fe62.webp",
+    "../apps/icon-packs/origami/wp/live-2-aa851cde.webp",
+    "../apps/icon-packs/origami/wp/live-3-7972c798.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "papercut": {
    "page": "papercut-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/papercut/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/papercut/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/papercut/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/papercut/shots/folder-540.webp",
-    "home": "../apps/icon-packs/papercut/shots/home-540.webp",
-    "preview": "../apps/icon-packs/papercut/shots/preview-540.webp",
-    "request": "../apps/icon-packs/papercut/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/papercut/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/papercut/shots/hero-38f5d7a8.webp",
+    "wall": "../apps/icon-packs/papercut/shots/wall-7af77749.webp",
+    "screen": "../apps/icon-packs/papercut/shots/screen-810225f0.webp",
+    "craft": "../apps/icon-packs/papercut/shots/craft-f07f6dae.webp",
+    "colours": "../apps/icon-packs/papercut/shots/colours-e2886aa6.webp",
+    "wallpapers": "../apps/icon-packs/papercut/shots/wallpapers-40059586.webp",
+    "search": "../apps/icon-packs/papercut/shots/search-81308295.webp",
+    "request": "../apps/icon-packs/papercut/shots/request-e3d141e9.webp",
+    "apply": "../apps/icon-packs/papercut/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/papercut/wp/01.webp",
@@ -1213,21 +1462,25 @@
     "../apps/icon-packs/papercut/wp/09.webp",
     "../apps/icon-packs/papercut/wp/10.webp",
     "../apps/icon-packs/papercut/wp/11.webp",
-    "../apps/icon-packs/papercut/wp/12.webp"
+    "../apps/icon-packs/papercut/wp/12.webp",
+    "../apps/icon-packs/papercut/wp/live-1-cd8845de.webp",
+    "../apps/icon-packs/papercut/wp/live-2-0720e472.webp",
+    "../apps/icon-packs/papercut/wp/live-3-748999a0.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "pixel": {
    "page": "pixel-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/pixel/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/pixel/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/pixel/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/pixel/shots/folder-540.webp",
-    "home": "../apps/icon-packs/pixel/shots/home-540.webp",
-    "preview": "../apps/icon-packs/pixel/shots/preview-540.webp",
-    "request": "../apps/icon-packs/pixel/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/pixel/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/pixel/shots/hero-de2093b3.webp",
+    "wall": "../apps/icon-packs/pixel/shots/wall-09ca0c29.webp",
+    "screen": "../apps/icon-packs/pixel/shots/screen-9cea01ff.webp",
+    "craft": "../apps/icon-packs/pixel/shots/craft-0bce7a66.webp",
+    "colours": "../apps/icon-packs/pixel/shots/colours-00969094.webp",
+    "wallpapers": "../apps/icon-packs/pixel/shots/wallpapers-7ae2379c.webp",
+    "search": "../apps/icon-packs/pixel/shots/search-793a03cf.webp",
+    "request": "../apps/icon-packs/pixel/shots/request-2ad52870.webp",
+    "apply": "../apps/icon-packs/pixel/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/pixel/wp/01.webp",
@@ -1241,21 +1494,25 @@
     "../apps/icon-packs/pixel/wp/09.webp",
     "../apps/icon-packs/pixel/wp/10.webp",
     "../apps/icon-packs/pixel/wp/11.webp",
-    "../apps/icon-packs/pixel/wp/12.webp"
+    "../apps/icon-packs/pixel/wp/12.webp",
+    "../apps/icon-packs/pixel/wp/live-1-a9ee1363.webp",
+    "../apps/icon-packs/pixel/wp/live-2-6f17c298.webp",
+    "../apps/icon-packs/pixel/wp/live-3-5bcec6ff.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "planetatlas": {
    "page": "planetatlas-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/planetatlas/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/planetatlas/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/planetatlas/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/planetatlas/shots/folder-540.webp",
-    "home": "../apps/icon-packs/planetatlas/shots/home-540.webp",
-    "preview": "../apps/icon-packs/planetatlas/shots/preview-540.webp",
-    "request": "../apps/icon-packs/planetatlas/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/planetatlas/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/planetatlas/shots/hero-e998cca4.webp",
+    "wall": "../apps/icon-packs/planetatlas/shots/wall-9a1a50c2.webp",
+    "screen": "../apps/icon-packs/planetatlas/shots/screen-de4bb822.webp",
+    "craft": "../apps/icon-packs/planetatlas/shots/craft-bcf5894d.webp",
+    "colours": "../apps/icon-packs/planetatlas/shots/colours-adcbb47c.webp",
+    "wallpapers": "../apps/icon-packs/planetatlas/shots/wallpapers-dc30e1c5.webp",
+    "search": "../apps/icon-packs/planetatlas/shots/search-f81b2411.webp",
+    "request": "../apps/icon-packs/planetatlas/shots/request-d1de9b55.webp",
+    "apply": "../apps/icon-packs/planetatlas/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/planetatlas/wp/01.webp",
@@ -1269,21 +1526,31 @@
     "../apps/icon-packs/planetatlas/wp/09.webp",
     "../apps/icon-packs/planetatlas/wp/10.webp",
     "../apps/icon-packs/planetatlas/wp/11.webp",
-    "../apps/icon-packs/planetatlas/wp/12.webp"
+    "../apps/icon-packs/planetatlas/wp/12.webp",
+    "../apps/icon-packs/planetatlas/wp/live-1-cae2dab0.webp",
+    "../apps/icon-packs/planetatlas/wp/live-1.webp",
+    "../apps/icon-packs/planetatlas/wp/live-2-b5f04cc1.webp",
+    "../apps/icon-packs/planetatlas/wp/live-2.webp",
+    "../apps/icon-packs/planetatlas/wp/live-3-35f9b2fc.webp",
+    "../apps/icon-packs/planetatlas/wp/live-3.webp",
+    "../apps/icon-packs/planetatlas/wp/premium-1.webp",
+    "../apps/icon-packs/planetatlas/wp/premium-2.webp",
+    "../apps/icon-packs/planetatlas/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "platinum": {
    "page": "platinum-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/platinum/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/platinum/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/platinum/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/platinum/shots/folder-540.webp",
-    "home": "../apps/icon-packs/platinum/shots/home-540.webp",
-    "preview": "../apps/icon-packs/platinum/shots/preview-540.webp",
-    "request": "../apps/icon-packs/platinum/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/platinum/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/platinum/shots/hero-00a4f049.webp",
+    "wall": "../apps/icon-packs/platinum/shots/wall-d6949c15.webp",
+    "screen": "../apps/icon-packs/platinum/shots/screen-4a3f4c22.webp",
+    "craft": "../apps/icon-packs/platinum/shots/craft-4fd5b883.webp",
+    "colours": "../apps/icon-packs/platinum/shots/colours-3b1c9890.webp",
+    "wallpapers": "../apps/icon-packs/platinum/shots/wallpapers-dece95a0.webp",
+    "search": "../apps/icon-packs/platinum/shots/search-0b525e6c.webp",
+    "request": "../apps/icon-packs/platinum/shots/request-0dc1a106.webp",
+    "apply": "../apps/icon-packs/platinum/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/platinum/wp/01.webp",
@@ -1297,21 +1564,31 @@
     "../apps/icon-packs/platinum/wp/09.webp",
     "../apps/icon-packs/platinum/wp/10.webp",
     "../apps/icon-packs/platinum/wp/11.webp",
-    "../apps/icon-packs/platinum/wp/12.webp"
+    "../apps/icon-packs/platinum/wp/12.webp",
+    "../apps/icon-packs/platinum/wp/live-1-1850a838.webp",
+    "../apps/icon-packs/platinum/wp/live-1.webp",
+    "../apps/icon-packs/platinum/wp/live-2-35e95672.webp",
+    "../apps/icon-packs/platinum/wp/live-2.webp",
+    "../apps/icon-packs/platinum/wp/live-3-83e9c583.webp",
+    "../apps/icon-packs/platinum/wp/live-3.webp",
+    "../apps/icon-packs/platinum/wp/premium-1.webp",
+    "../apps/icon-packs/platinum/wp/premium-2.webp",
+    "../apps/icon-packs/platinum/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "pups": {
    "page": "pups-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/pups/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/pups/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/pups/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/pups/shots/folder-540.webp",
-    "home": "../apps/icon-packs/pups/shots/home-540.webp",
-    "preview": "../apps/icon-packs/pups/shots/preview-540.webp",
-    "request": "../apps/icon-packs/pups/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/pups/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/pups/shots/hero-43d17672.webp",
+    "wall": "../apps/icon-packs/pups/shots/wall-01eda082.webp",
+    "screen": "../apps/icon-packs/pups/shots/screen-97ae655f.webp",
+    "craft": "../apps/icon-packs/pups/shots/craft-74c559f5.webp",
+    "colours": "../apps/icon-packs/pups/shots/colours-ec12aea2.webp",
+    "wallpapers": "../apps/icon-packs/pups/shots/wallpapers-6793d0e6.webp",
+    "search": "../apps/icon-packs/pups/shots/search-6641f939.webp",
+    "request": "../apps/icon-packs/pups/shots/request-9d51f3c2.webp",
+    "apply": "../apps/icon-packs/pups/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/pups/wp/01.webp",
@@ -1325,21 +1602,25 @@
     "../apps/icon-packs/pups/wp/09.webp",
     "../apps/icon-packs/pups/wp/10.webp",
     "../apps/icon-packs/pups/wp/11.webp",
-    "../apps/icon-packs/pups/wp/12.webp"
+    "../apps/icon-packs/pups/wp/12.webp",
+    "../apps/icon-packs/pups/wp/live-1-802652df.webp",
+    "../apps/icon-packs/pups/wp/live-2-1de74464.webp",
+    "../apps/icon-packs/pups/wp/live-3-f0b123d7.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "robots": {
    "page": "robots-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/robots/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/robots/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/robots/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/robots/shots/folder-540.webp",
-    "home": "../apps/icon-packs/robots/shots/home-540.webp",
-    "preview": "../apps/icon-packs/robots/shots/preview-540.webp",
-    "request": "../apps/icon-packs/robots/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/robots/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/robots/shots/hero-410e4b29.webp",
+    "wall": "../apps/icon-packs/robots/shots/wall-d9af2b3f.webp",
+    "screen": "../apps/icon-packs/robots/shots/screen-7c83dd37.webp",
+    "craft": "../apps/icon-packs/robots/shots/craft-e265fd20.webp",
+    "colours": "../apps/icon-packs/robots/shots/colours-d7171df2.webp",
+    "wallpapers": "../apps/icon-packs/robots/shots/wallpapers-061613c6.webp",
+    "search": "../apps/icon-packs/robots/shots/search-3e143568.webp",
+    "request": "../apps/icon-packs/robots/shots/request-18c8c1fe.webp",
+    "apply": "../apps/icon-packs/robots/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/robots/wp/01.webp",
@@ -1353,21 +1634,25 @@
     "../apps/icon-packs/robots/wp/09.webp",
     "../apps/icon-packs/robots/wp/10.webp",
     "../apps/icon-packs/robots/wp/11.webp",
-    "../apps/icon-packs/robots/wp/12.webp"
+    "../apps/icon-packs/robots/wp/12.webp",
+    "../apps/icon-packs/robots/wp/live-1-934f7427.webp",
+    "../apps/icon-packs/robots/wp/live-2-5114bc3d.webp",
+    "../apps/icon-packs/robots/wp/live-3-5da8dd09.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "sakura": {
    "page": "sakura-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/sakura/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/sakura/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/sakura/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/sakura/shots/folder-540.webp",
-    "home": "../apps/icon-packs/sakura/shots/home-540.webp",
-    "preview": "../apps/icon-packs/sakura/shots/preview-540.webp",
-    "request": "../apps/icon-packs/sakura/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/sakura/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/sakura/shots/hero-4ea872a1.webp",
+    "wall": "../apps/icon-packs/sakura/shots/wall-6816e2a0.webp",
+    "screen": "../apps/icon-packs/sakura/shots/screen-571ab95c.webp",
+    "craft": "../apps/icon-packs/sakura/shots/craft-40f15c6d.webp",
+    "colours": "../apps/icon-packs/sakura/shots/colours-592789cf.webp",
+    "wallpapers": "../apps/icon-packs/sakura/shots/wallpapers-3dc75a2e.webp",
+    "search": "../apps/icon-packs/sakura/shots/search-55c34d4d.webp",
+    "request": "../apps/icon-packs/sakura/shots/request-6cf06dcc.webp",
+    "apply": "../apps/icon-packs/sakura/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/sakura/wp/01.webp",
@@ -1381,21 +1666,31 @@
     "../apps/icon-packs/sakura/wp/09.webp",
     "../apps/icon-packs/sakura/wp/10.webp",
     "../apps/icon-packs/sakura/wp/11.webp",
-    "../apps/icon-packs/sakura/wp/12.webp"
+    "../apps/icon-packs/sakura/wp/12.webp",
+    "../apps/icon-packs/sakura/wp/live-1-99f4cecf.webp",
+    "../apps/icon-packs/sakura/wp/live-1.webp",
+    "../apps/icon-packs/sakura/wp/live-2-c6f92cc0.webp",
+    "../apps/icon-packs/sakura/wp/live-2.webp",
+    "../apps/icon-packs/sakura/wp/live-3-e2dc6267.webp",
+    "../apps/icon-packs/sakura/wp/live-3.webp",
+    "../apps/icon-packs/sakura/wp/premium-1.webp",
+    "../apps/icon-packs/sakura/wp/premium-2.webp",
+    "../apps/icon-packs/sakura/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "spellbook": {
    "page": "spellbook-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/spellbook/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/spellbook/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/spellbook/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/spellbook/shots/folder-540.webp",
-    "home": "../apps/icon-packs/spellbook/shots/home-540.webp",
-    "preview": "../apps/icon-packs/spellbook/shots/preview-540.webp",
-    "request": "../apps/icon-packs/spellbook/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/spellbook/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/spellbook/shots/hero-a7db50ef.webp",
+    "wall": "../apps/icon-packs/spellbook/shots/wall-a4b2efe5.webp",
+    "screen": "../apps/icon-packs/spellbook/shots/screen-afe76e22.webp",
+    "craft": "../apps/icon-packs/spellbook/shots/craft-aadabc4a.webp",
+    "colours": "../apps/icon-packs/spellbook/shots/colours-f5643b09.webp",
+    "wallpapers": "../apps/icon-packs/spellbook/shots/wallpapers-5304aecb.webp",
+    "search": "../apps/icon-packs/spellbook/shots/search-e91ffdd2.webp",
+    "request": "../apps/icon-packs/spellbook/shots/request-c92fc5e3.webp",
+    "apply": "../apps/icon-packs/spellbook/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/spellbook/wp/01.webp",
@@ -1409,21 +1704,25 @@
     "../apps/icon-packs/spellbook/wp/09.webp",
     "../apps/icon-packs/spellbook/wp/10.webp",
     "../apps/icon-packs/spellbook/wp/11.webp",
-    "../apps/icon-packs/spellbook/wp/12.webp"
+    "../apps/icon-packs/spellbook/wp/12.webp",
+    "../apps/icon-packs/spellbook/wp/live-1-be2a1ed2.webp",
+    "../apps/icon-packs/spellbook/wp/live-2-0aa7a31a.webp",
+    "../apps/icon-packs/spellbook/wp/live-3-b86a8d3d.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "stained": {
    "page": "stained-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/stained/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/stained/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/stained/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/stained/shots/folder-540.webp",
-    "home": "../apps/icon-packs/stained/shots/home-540.webp",
-    "preview": "../apps/icon-packs/stained/shots/preview-540.webp",
-    "request": "../apps/icon-packs/stained/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/stained/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/stained/shots/hero-7cd070e0.webp",
+    "wall": "../apps/icon-packs/stained/shots/wall-e8427075.webp",
+    "screen": "../apps/icon-packs/stained/shots/screen-52d5e2b8.webp",
+    "craft": "../apps/icon-packs/stained/shots/craft-5ec30a58.webp",
+    "colours": "../apps/icon-packs/stained/shots/colours-2a5e4792.webp",
+    "wallpapers": "../apps/icon-packs/stained/shots/wallpapers-f8ebbe17.webp",
+    "search": "../apps/icon-packs/stained/shots/search-3c3c4263.webp",
+    "request": "../apps/icon-packs/stained/shots/request-fffb1b92.webp",
+    "apply": "../apps/icon-packs/stained/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/stained/wp/01.webp",
@@ -1437,21 +1736,25 @@
     "../apps/icon-packs/stained/wp/09.webp",
     "../apps/icon-packs/stained/wp/10.webp",
     "../apps/icon-packs/stained/wp/11.webp",
-    "../apps/icon-packs/stained/wp/12.webp"
+    "../apps/icon-packs/stained/wp/12.webp",
+    "../apps/icon-packs/stained/wp/live-1-370b2478.webp",
+    "../apps/icon-packs/stained/wp/live-2-8f0c0d05.webp",
+    "../apps/icon-packs/stained/wp/live-3-0549535f.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "sterling": {
    "page": "sterling-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/sterling/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/sterling/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/sterling/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/sterling/shots/folder-540.webp",
-    "home": "../apps/icon-packs/sterling/shots/home-540.webp",
-    "preview": "../apps/icon-packs/sterling/shots/preview-540.webp",
-    "request": "../apps/icon-packs/sterling/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/sterling/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/sterling/shots/hero-3a7eaaa9.webp",
+    "wall": "../apps/icon-packs/sterling/shots/wall-42082fb3.webp",
+    "screen": "../apps/icon-packs/sterling/shots/screen-648766ff.webp",
+    "craft": "../apps/icon-packs/sterling/shots/craft-5048a23e.webp",
+    "colours": "../apps/icon-packs/sterling/shots/colours-f3a7c8d6.webp",
+    "wallpapers": "../apps/icon-packs/sterling/shots/wallpapers-8e02fc26.webp",
+    "search": "../apps/icon-packs/sterling/shots/search-e14d6a7a.webp",
+    "request": "../apps/icon-packs/sterling/shots/request-f13f1989.webp",
+    "apply": "../apps/icon-packs/sterling/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/sterling/wp/01.webp",
@@ -1465,21 +1768,31 @@
     "../apps/icon-packs/sterling/wp/09.webp",
     "../apps/icon-packs/sterling/wp/10.webp",
     "../apps/icon-packs/sterling/wp/11.webp",
-    "../apps/icon-packs/sterling/wp/12.webp"
+    "../apps/icon-packs/sterling/wp/12.webp",
+    "../apps/icon-packs/sterling/wp/live-1-5f90a61e.webp",
+    "../apps/icon-packs/sterling/wp/live-1.webp",
+    "../apps/icon-packs/sterling/wp/live-2-85bd446a.webp",
+    "../apps/icon-packs/sterling/wp/live-2.webp",
+    "../apps/icon-packs/sterling/wp/live-3-384f01f2.webp",
+    "../apps/icon-packs/sterling/wp/live-3.webp",
+    "../apps/icon-packs/sterling/wp/premium-1.webp",
+    "../apps/icon-packs/sterling/wp/premium-2.webp",
+    "../apps/icon-packs/sterling/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "stickers": {
    "page": "stickers-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/stickers/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/stickers/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/stickers/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/stickers/shots/folder-540.webp",
-    "home": "../apps/icon-packs/stickers/shots/home-540.webp",
-    "preview": "../apps/icon-packs/stickers/shots/preview-540.webp",
-    "request": "../apps/icon-packs/stickers/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/stickers/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/stickers/shots/hero-d6081609.webp",
+    "wall": "../apps/icon-packs/stickers/shots/wall-902f1145.webp",
+    "screen": "../apps/icon-packs/stickers/shots/screen-2910f5c1.webp",
+    "craft": "../apps/icon-packs/stickers/shots/craft-1b94ed51.webp",
+    "colours": "../apps/icon-packs/stickers/shots/colours-3e962250.webp",
+    "wallpapers": "../apps/icon-packs/stickers/shots/wallpapers-806d9dff.webp",
+    "search": "../apps/icon-packs/stickers/shots/search-3e64455c.webp",
+    "request": "../apps/icon-packs/stickers/shots/request-e1fb07de.webp",
+    "apply": "../apps/icon-packs/stickers/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/stickers/wp/01.webp",
@@ -1493,21 +1806,25 @@
     "../apps/icon-packs/stickers/wp/09.webp",
     "../apps/icon-packs/stickers/wp/10.webp",
     "../apps/icon-packs/stickers/wp/11.webp",
-    "../apps/icon-packs/stickers/wp/12.webp"
+    "../apps/icon-packs/stickers/wp/12.webp",
+    "../apps/icon-packs/stickers/wp/live-1-3e43696e.webp",
+    "../apps/icon-packs/stickers/wp/live-2-fccfb527.webp",
+    "../apps/icon-packs/stickers/wp/live-3-bf63713b.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "sushi": {
    "page": "sushi-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/sushi/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/sushi/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/sushi/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/sushi/shots/folder-540.webp",
-    "home": "../apps/icon-packs/sushi/shots/home-540.webp",
-    "preview": "../apps/icon-packs/sushi/shots/preview-540.webp",
-    "request": "../apps/icon-packs/sushi/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/sushi/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/sushi/shots/hero-74c10f1d.webp",
+    "wall": "../apps/icon-packs/sushi/shots/wall-ac030cc5.webp",
+    "screen": "../apps/icon-packs/sushi/shots/screen-48476132.webp",
+    "craft": "../apps/icon-packs/sushi/shots/craft-1ad718cc.webp",
+    "colours": "../apps/icon-packs/sushi/shots/colours-d2bc9a20.webp",
+    "wallpapers": "../apps/icon-packs/sushi/shots/wallpapers-8be589f3.webp",
+    "search": "../apps/icon-packs/sushi/shots/search-09bce365.webp",
+    "request": "../apps/icon-packs/sushi/shots/request-6d1e59b5.webp",
+    "apply": "../apps/icon-packs/sushi/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/sushi/wp/01.webp",
@@ -1521,21 +1838,25 @@
     "../apps/icon-packs/sushi/wp/09.webp",
     "../apps/icon-packs/sushi/wp/10.webp",
     "../apps/icon-packs/sushi/wp/11.webp",
-    "../apps/icon-packs/sushi/wp/12.webp"
+    "../apps/icon-packs/sushi/wp/12.webp",
+    "../apps/icon-packs/sushi/wp/live-1-4c6b7ec5.webp",
+    "../apps/icon-packs/sushi/wp/live-2-2de020af.webp",
+    "../apps/icon-packs/sushi/wp/live-3-5cabfd68.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "terrarium": {
    "page": "terrarium-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/terrarium/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/terrarium/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/terrarium/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/terrarium/shots/folder-540.webp",
-    "home": "../apps/icon-packs/terrarium/shots/home-540.webp",
-    "preview": "../apps/icon-packs/terrarium/shots/preview-540.webp",
-    "request": "../apps/icon-packs/terrarium/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/terrarium/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/terrarium/shots/hero-d59dfbb0.webp",
+    "wall": "../apps/icon-packs/terrarium/shots/wall-8529ef98.webp",
+    "screen": "../apps/icon-packs/terrarium/shots/screen-e8591ce0.webp",
+    "craft": "../apps/icon-packs/terrarium/shots/craft-9115be88.webp",
+    "colours": "../apps/icon-packs/terrarium/shots/colours-54a02a38.webp",
+    "wallpapers": "../apps/icon-packs/terrarium/shots/wallpapers-a72baa94.webp",
+    "search": "../apps/icon-packs/terrarium/shots/search-5e1e7f2f.webp",
+    "request": "../apps/icon-packs/terrarium/shots/request-51f9dcc9.webp",
+    "apply": "../apps/icon-packs/terrarium/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/terrarium/wp/01.webp",
@@ -1549,21 +1870,31 @@
     "../apps/icon-packs/terrarium/wp/09.webp",
     "../apps/icon-packs/terrarium/wp/10.webp",
     "../apps/icon-packs/terrarium/wp/11.webp",
-    "../apps/icon-packs/terrarium/wp/12.webp"
+    "../apps/icon-packs/terrarium/wp/12.webp",
+    "../apps/icon-packs/terrarium/wp/live-1-8728e6b6.webp",
+    "../apps/icon-packs/terrarium/wp/live-1.webp",
+    "../apps/icon-packs/terrarium/wp/live-2-bc9399a3.webp",
+    "../apps/icon-packs/terrarium/wp/live-2.webp",
+    "../apps/icon-packs/terrarium/wp/live-3-89a4c419.webp",
+    "../apps/icon-packs/terrarium/wp/live-3.webp",
+    "../apps/icon-packs/terrarium/wp/premium-1.webp",
+    "../apps/icon-packs/terrarium/wp/premium-2.webp",
+    "../apps/icon-packs/terrarium/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "terrazzo": {
    "page": "terrazzo-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/terrazzo/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/terrazzo/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/terrazzo/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/terrazzo/shots/folder-540.webp",
-    "home": "../apps/icon-packs/terrazzo/shots/home-540.webp",
-    "preview": "../apps/icon-packs/terrazzo/shots/preview-540.webp",
-    "request": "../apps/icon-packs/terrazzo/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/terrazzo/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/terrazzo/shots/hero-43d312cd.webp",
+    "wall": "../apps/icon-packs/terrazzo/shots/wall-39d64b79.webp",
+    "screen": "../apps/icon-packs/terrazzo/shots/screen-88286111.webp",
+    "craft": "../apps/icon-packs/terrazzo/shots/craft-50d04838.webp",
+    "colours": "../apps/icon-packs/terrazzo/shots/colours-a1894c12.webp",
+    "wallpapers": "../apps/icon-packs/terrazzo/shots/wallpapers-49f568dd.webp",
+    "search": "../apps/icon-packs/terrazzo/shots/search-c65f360a.webp",
+    "request": "../apps/icon-packs/terrazzo/shots/request-970aacce.webp",
+    "apply": "../apps/icon-packs/terrazzo/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/terrazzo/wp/01.webp",
@@ -1577,21 +1908,25 @@
     "../apps/icon-packs/terrazzo/wp/09.webp",
     "../apps/icon-packs/terrazzo/wp/10.webp",
     "../apps/icon-packs/terrazzo/wp/11.webp",
-    "../apps/icon-packs/terrazzo/wp/12.webp"
+    "../apps/icon-packs/terrazzo/wp/12.webp",
+    "../apps/icon-packs/terrazzo/wp/live-1-7fb545fa.webp",
+    "../apps/icon-packs/terrazzo/wp/live-2-5d21881c.webp",
+    "../apps/icon-packs/terrazzo/wp/live-3-716d728c.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "voxel": {
    "page": "voxel-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/voxel/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/voxel/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/voxel/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/voxel/shots/folder-540.webp",
-    "home": "../apps/icon-packs/voxel/shots/home-540.webp",
-    "preview": "../apps/icon-packs/voxel/shots/preview-540.webp",
-    "request": "../apps/icon-packs/voxel/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/voxel/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/voxel/shots/hero-d9922746.webp",
+    "wall": "../apps/icon-packs/voxel/shots/wall-35ebc24c.webp",
+    "screen": "../apps/icon-packs/voxel/shots/screen-dd42543b.webp",
+    "craft": "../apps/icon-packs/voxel/shots/craft-58146984.webp",
+    "colours": "../apps/icon-packs/voxel/shots/colours-3ff2e752.webp",
+    "wallpapers": "../apps/icon-packs/voxel/shots/wallpapers-0021f5d1.webp",
+    "search": "../apps/icon-packs/voxel/shots/search-a359ae84.webp",
+    "request": "../apps/icon-packs/voxel/shots/request-cdcf4086.webp",
+    "apply": "../apps/icon-packs/voxel/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/voxel/wp/01.webp",
@@ -1605,21 +1940,25 @@
     "../apps/icon-packs/voxel/wp/09.webp",
     "../apps/icon-packs/voxel/wp/10.webp",
     "../apps/icon-packs/voxel/wp/11.webp",
-    "../apps/icon-packs/voxel/wp/12.webp"
+    "../apps/icon-packs/voxel/wp/12.webp",
+    "../apps/icon-packs/voxel/wp/live-1-5ec5038b.webp",
+    "../apps/icon-packs/voxel/wp/live-2-1bc1abc6.webp",
+    "../apps/icon-packs/voxel/wp/live-3-5b427645.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "watercolour": {
    "page": "watercolour-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/watercolour/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/watercolour/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/watercolour/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/watercolour/shots/folder-540.webp",
-    "home": "../apps/icon-packs/watercolour/shots/home-540.webp",
-    "preview": "../apps/icon-packs/watercolour/shots/preview-540.webp",
-    "request": "../apps/icon-packs/watercolour/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/watercolour/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/watercolour/shots/hero-ece03a42.webp",
+    "wall": "../apps/icon-packs/watercolour/shots/wall-97aafb6a.webp",
+    "screen": "../apps/icon-packs/watercolour/shots/screen-30b07392.webp",
+    "craft": "../apps/icon-packs/watercolour/shots/craft-9d889430.webp",
+    "colours": "../apps/icon-packs/watercolour/shots/colours-3204dda1.webp",
+    "wallpapers": "../apps/icon-packs/watercolour/shots/wallpapers-6f2b2147.webp",
+    "search": "../apps/icon-packs/watercolour/shots/search-0f0ced65.webp",
+    "request": "../apps/icon-packs/watercolour/shots/request-7d46320e.webp",
+    "apply": "../apps/icon-packs/watercolour/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/watercolour/wp/01.webp",
@@ -1633,21 +1972,25 @@
     "../apps/icon-packs/watercolour/wp/09.webp",
     "../apps/icon-packs/watercolour/wp/10.webp",
     "../apps/icon-packs/watercolour/wp/11.webp",
-    "../apps/icon-packs/watercolour/wp/12.webp"
+    "../apps/icon-packs/watercolour/wp/12.webp",
+    "../apps/icon-packs/watercolour/wp/live-1-5f661ee0.webp",
+    "../apps/icon-packs/watercolour/wp/live-2-776292f1.webp",
+    "../apps/icon-packs/watercolour/wp/live-3-8f2fc750.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "wintervillage": {
    "page": "wintervillage-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/wintervillage/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/wintervillage/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/wintervillage/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/wintervillage/shots/folder-540.webp",
-    "home": "../apps/icon-packs/wintervillage/shots/home-540.webp",
-    "preview": "../apps/icon-packs/wintervillage/shots/preview-540.webp",
-    "request": "../apps/icon-packs/wintervillage/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/wintervillage/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/wintervillage/shots/hero-57f5b957.webp",
+    "wall": "../apps/icon-packs/wintervillage/shots/wall-fa7bd3ec.webp",
+    "screen": "../apps/icon-packs/wintervillage/shots/screen-489bba2b.webp",
+    "craft": "../apps/icon-packs/wintervillage/shots/craft-97bd2d75.webp",
+    "colours": "../apps/icon-packs/wintervillage/shots/colours-8c65effd.webp",
+    "wallpapers": "../apps/icon-packs/wintervillage/shots/wallpapers-dc30f400.webp",
+    "search": "../apps/icon-packs/wintervillage/shots/search-3114df84.webp",
+    "request": "../apps/icon-packs/wintervillage/shots/request-1678d9fb.webp",
+    "apply": "../apps/icon-packs/wintervillage/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/wintervillage/wp/01.webp",
@@ -1661,21 +2004,31 @@
     "../apps/icon-packs/wintervillage/wp/09.webp",
     "../apps/icon-packs/wintervillage/wp/10.webp",
     "../apps/icon-packs/wintervillage/wp/11.webp",
-    "../apps/icon-packs/wintervillage/wp/12.webp"
+    "../apps/icon-packs/wintervillage/wp/12.webp",
+    "../apps/icon-packs/wintervillage/wp/live-1-816caa6e.webp",
+    "../apps/icon-packs/wintervillage/wp/live-1.webp",
+    "../apps/icon-packs/wintervillage/wp/live-2-d1a22090.webp",
+    "../apps/icon-packs/wintervillage/wp/live-2.webp",
+    "../apps/icon-packs/wintervillage/wp/live-3-8174d68e.webp",
+    "../apps/icon-packs/wintervillage/wp/live-3.webp",
+    "../apps/icon-packs/wintervillage/wp/premium-1.webp",
+    "../apps/icon-packs/wintervillage/wp/premium-2.webp",
+    "../apps/icon-packs/wintervillage/wp/premium-3.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "woodblock": {
    "page": "woodblock-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/woodblock/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/woodblock/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/woodblock/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/woodblock/shots/folder-540.webp",
-    "home": "../apps/icon-packs/woodblock/shots/home-540.webp",
-    "preview": "../apps/icon-packs/woodblock/shots/preview-540.webp",
-    "request": "../apps/icon-packs/woodblock/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/woodblock/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/woodblock/shots/hero-0fd6883e.webp",
+    "wall": "../apps/icon-packs/woodblock/shots/wall-d81f59f9.webp",
+    "screen": "../apps/icon-packs/woodblock/shots/screen-f0308772.webp",
+    "craft": "../apps/icon-packs/woodblock/shots/craft-a79cedbd.webp",
+    "colours": "../apps/icon-packs/woodblock/shots/colours-04615f22.webp",
+    "wallpapers": "../apps/icon-packs/woodblock/shots/wallpapers-b87cef1c.webp",
+    "search": "../apps/icon-packs/woodblock/shots/search-8eade3ea.webp",
+    "request": "../apps/icon-packs/woodblock/shots/request-381ebd37.webp",
+    "apply": "../apps/icon-packs/woodblock/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/woodblock/wp/01.webp",
@@ -1689,21 +2042,25 @@
     "../apps/icon-packs/woodblock/wp/09.webp",
     "../apps/icon-packs/woodblock/wp/10.webp",
     "../apps/icon-packs/woodblock/wp/11.webp",
-    "../apps/icon-packs/woodblock/wp/12.webp"
+    "../apps/icon-packs/woodblock/wp/12.webp",
+    "../apps/icon-packs/woodblock/wp/live-1-118be57f.webp",
+    "../apps/icon-packs/woodblock/wp/live-2-0be7fe4d.webp",
+    "../apps/icon-packs/woodblock/wp/live-3-07aa27e2.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   },
   "woolly": {
    "page": "woolly-icon-pack.html",
    "shots": {
-    "apply": "../apps/icon-packs/woolly/shots/apply-540.webp",
-    "before-after": "../apps/icon-packs/woolly/shots/before-after-540.webp",
-    "drawer": "../apps/icon-packs/woolly/shots/drawer-540.webp",
-    "folder": "../apps/icon-packs/woolly/shots/folder-540.webp",
-    "home": "../apps/icon-packs/woolly/shots/home-540.webp",
-    "preview": "../apps/icon-packs/woolly/shots/preview-540.webp",
-    "request": "../apps/icon-packs/woolly/shots/request-540.webp",
-    "wallpapers": "../apps/icon-packs/woolly/shots/wallpapers-540.webp"
+    "hero": "../apps/icon-packs/woolly/shots/hero-1824b229.webp",
+    "wall": "../apps/icon-packs/woolly/shots/wall-ee2ee97a.webp",
+    "screen": "../apps/icon-packs/woolly/shots/screen-ae481441.webp",
+    "craft": "../apps/icon-packs/woolly/shots/craft-622e50fe.webp",
+    "colours": "../apps/icon-packs/woolly/shots/colours-15315ded.webp",
+    "wallpapers": "../apps/icon-packs/woolly/shots/wallpapers-3defe634.webp",
+    "search": "../apps/icon-packs/woolly/shots/search-5fc178bc.webp",
+    "request": "../apps/icon-packs/woolly/shots/request-04b018d3.webp",
+    "apply": "../apps/icon-packs/woolly/shots/apply-540.webp"
    },
    "wallpapers": [
     "../apps/icon-packs/woolly/wp/01.webp",
@@ -1717,7 +2074,10 @@
     "../apps/icon-packs/woolly/wp/09.webp",
     "../apps/icon-packs/woolly/wp/10.webp",
     "../apps/icon-packs/woolly/wp/11.webp",
-    "../apps/icon-packs/woolly/wp/12.webp"
+    "../apps/icon-packs/woolly/wp/12.webp",
+    "../apps/icon-packs/woolly/wp/live-1-322bd997.webp",
+    "../apps/icon-packs/woolly/wp/live-2-f84ac7ea.webp",
+    "../apps/icon-packs/woolly/wp/live-3-682266a5.webp"
    ],
    "note": "banner and icon are added by the builder, do not repeat them in the body"
   }

@@ -39,9 +39,9 @@ WALL_W, WALL_H = 288, 622
 
 # slot, source, alt text part, name of the same shot in the older file set
 SHOTS = [
-    ("hero", "01_hero", "the pack's icons around the app icon", "home"),
+    ("hero", "01_hero", "the pack name over a scatter of its icons", "home"),
     ("wall", "02_icon_wall", "a wall of the pack's icons", "preview"),
-    ("screen", "03_every_app", "the pack's icons on a themed home screen", "before-after"),
+    ("screen", "03_every_app", "rows of the pack's icons in a framed panel", "before-after"),
     ("craft", "04_craft", "a close look at how the icons are drawn", "drawer"),
     ("colours", "05_colours", "the colour variants of the pack", "folder"),
     ("wallpapers", "08_wallpapers", "the matching wallpapers and live wallpapers", "wallpapers"),

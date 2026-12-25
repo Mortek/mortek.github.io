@@ -129,6 +129,32 @@ def pack_media(pack):
     return _media.get(pack, {})
 
 
+# Current store screenshots of the older packs (not SHOTS_V2_PACKS): their fixed-name shots/<slot>-540.webp files are
+# outdated ("2,900+" in the picture), pack_media.json lists the current ones. There is no newer Apply tab shot.
+NOW_ALT = {
+    "hero": "the pack name over a scatter of its icons",
+    "wall": "a tilted wall of its icons under the icon count",
+    "screen": "rows of its icons in a framed panel under a short headline",
+    "craft": "one icon up close with a magnified detail",
+    "colours": "folder icons in different tile colours above a row of colour dots",
+    "wallpapers": "three of its wallpapers side by side",
+    "search": "the search box and colour filters above rows of icons, with larger icons around them",
+    "request": "the Icon request screen beside a home screen, with larger icons around them",
+}
+
+
+def shot_now(pack, slot):
+    """(path, width, height) of the current screenshot `slot` (a NOW_ALT key) of an older pack, else None."""
+    f = pack_media(pack).get(f"shot-{slot}")
+    if pack in SHOTS_V2_PACKS or not f or f["file"].endswith("-540.webp"):
+        return None
+    return f"apps/icon-packs/{pack}/{f['file']}", 480, 853
+
+
+def shot_alt(name, slot):
+    return f"{name}: {NOW_ALT[slot]}"
+
+
 def pack_icon(pack):
     """Path of the current app icon of a pack: the file name changes with the art."""
     return f"apps/icon-packs/{pack}/" + pack_media(pack).get("icon", {"file": "icon.webp"})["file"]

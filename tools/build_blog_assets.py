@@ -18,7 +18,16 @@ def size(p):
     return f"{w}x{h}"
 
 
-out = {"_note": "src values are relative to blog/. Game images: figure class article-inline (landscape) or article-inline--portrait. Pack shots are 540x960 portrait.", "games": {}, "packs": {}}
+def current_shots(p):
+    """Older packs: the current screenshots, plus the old Apply tab shot (it has no newer version)."""
+    now = {k: ip_common.shot_now(p, k) for k in ip_common.NOW_ALT}
+    out = {k: f"../{v[0]}" for k, v in now.items() if v}
+    if out and os.path.exists(f"apps/icon-packs/{p}/shots/apply-540.webp"):
+        out["apply"] = f"../apps/icon-packs/{p}/shots/apply-540.webp"
+    return out
+
+
+out = {"_note": "src values are relative to blog/. Game images: figure class article-inline (landscape) or article-inline--portrait. Pack shots are portrait, 480x853 or 540x960: use the size of the file.", "games": {}, "packs": {}}
 for g in GAMES:
     d = f"blog/img/{g}"
     out["games"][g] = {f: {"src": f"img/{g}/{f}", "size": size(f"{d}/{f}")} for f in sorted(os.listdir(d)) if f.endswith(".webp")}
@@ -31,7 +40,7 @@ for p in ip_common.live_pack_ids(ROOT):
     shots = sorted(f for f in os.listdir(f"{d}/shots") if f.endswith("-540.webp"))
     out["packs"][p] = {
         "page": f"{p}-icon-pack.html",
-        "shots": {f[:-9]: f"../{d}/shots/{f}" for f in shots},
+        "shots": current_shots(p) or {f[:-9]: f"../{d}/shots/{f}" for f in shots},
         "wallpapers": [f"../{d}/wp/{f}" for f in sorted(os.listdir(f"{d}/wp")) if f.endswith(".webp")] if os.path.isdir(f"{d}/wp") else [],
         "note": "banner and icon are added by the builder, do not repeat them in the body",
     }

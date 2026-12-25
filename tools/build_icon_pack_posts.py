@@ -75,7 +75,19 @@ def pack_info(pack):
     return name, play
 
 
+# older packs: the current screenshot that replaces an old slot, with a caption that is true for it
+NOW_FIG = {"before-after": ("screen", "{0} icons gathered on one screen."),
+           "preview": ("search", "The preview tab shows the icons before you apply them."),
+           "wallpapers": ("wallpapers", "Wallpapers made to go with {0}.")}
+
+
 def fig(pack, slot, name, caption):
+    key, now_caption = NOW_FIG.get(slot, (None, None))
+    now = ip_common.shot_now(pack, key) if key else None
+    if now:
+        short = name.split(":")[0]
+        return (f'<figure class="article-inline article-inline--portrait"><img src="../{now[0]}" width="{now[1]}" height="{now[2]}" '
+                f'alt="{esc(ip_common.shot_alt(short, key), quote=True)}" loading="lazy" decoding="async"><figcaption>{esc(now_caption.format(short))}</figcaption></figure>')
     if (pack in ip_common.WAVE5 or pack in ip_common.GENERIC_WAVES) and not os.path.exists(f"apps/icon-packs/{pack}/shots/{slot}-540.webp"):
         return ""  # wave 5 packs have no screenshots yet: no figure instead of a broken image
     b = f"../apps/icon-packs/{pack}/shots/{slot}"
@@ -144,16 +156,17 @@ def build_post(pack, p, posts, name, play):
     w6 = pack in ip_common.GENERIC_WAVES
     n_icons = "3,300+" if pack in ip_common.BIG_PACKS else "3,200+"
     live_now = is_live(pack)
+    logo_note = "Every drawing is generic and our own, with no company logos" if w6 else "The redrawn app icons are our own drawings, not official logos"
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
 <p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use one of the launchers above.</p>
 
-<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
+<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. {logo_note}, so no app is promised an exact match.</p>"""
     else:
         status = f"""<h2>Coming soon on Google Play</h2>
 <p>{esc(name)} is not on Google Play yet, so there is no store link to give you today. When it arrives, any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use a launcher from the list above.</p>
 
-<p>You can already see {"the screenshots and the wallpapers" if os.path.exists(f"apps/icon-packs/{pack}/shots/before-after-540.webp") else "the wallpapers"} on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>"""
+<p>You can already see {"the screenshots and the wallpapers" if os.path.exists(f"apps/icon-packs/{pack}/shots/before-after-540.webp") else "the wallpapers"} on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a>. {logo_note}, so no app is promised an exact match.</p>"""
     if w6:
         # wave 6: generic glyphs only (no brand note), no claim about the number of wallpapers, a short status paragraph and a
         # pack specific extra section, which keeps the posts apart for the uniqueness gate (check_unique_posts.py)
@@ -257,7 +270,7 @@ def build_post(pack, p, posts, name, play):
 <h2>Live on Google Play</h2>
 <p>{esc(name)} is live on Google Play now. {esc(p["launch_p"])} Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use one of the launchers above.</p>
 
-<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. Every drawing is generic and our own, with no company logos, so no app is promised an exact match.</p>
+<p>You can read more on the <a href="../{pack}-icon-pack.html">{esc(name)} page</a> or go straight to <a href="{play}" target="_blank" rel="noopener">{esc(short)} on Google Play</a>. {logo_note}, so no app is promised an exact match.</p>
 <p><strong>More icon packs:</strong> {more}.</p>"""
     else:
       body = f"""<p>{esc(p["intro"])}</p>

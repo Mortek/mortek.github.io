@@ -228,7 +228,17 @@ def split_title(page):
     return ip_common.page_name(page)
 
 
+# shots/<slot>-540.webp name to the key of the current screenshot of an older pack (ip_common.shot_now)
+NOW_KEY = {"home": "hero", "preview": "wall", "before-after": "screen", "drawer": "craft", "folder": "colours",
+           "wallpapers": "wallpapers", "apply": "search", "request": "request"}
+
+
 def img_tag(pack, slot, alt, lazy=True, sizes="(min-width:760px) 22vw, 62vw"):
+    now = ip_common.shot_now(pack, NOW_KEY[slot])
+    if now:
+        attrs = 'loading="lazy" decoding="async"' if lazy else 'fetchpriority="high"'
+        title = alt.rsplit(", ", 1)[0]
+        return f'<img src="{now[0]}" alt="{html.escape(ip_common.shot_alt(title, NOW_KEY[slot]), quote=True)}" width="{now[1]}" height="{now[2]}" {attrs}>'
     base = f"apps/icon-packs/{pack}/shots/{slot}"
     w1, w2 = WIDTHS
     attrs = 'loading="lazy" decoding="async"' if lazy else 'fetchpriority="high"'
@@ -324,7 +334,7 @@ def jsonld(pack, title, short, shots, page):
         "applicationCategory": "DesignApplication",
         "description": short,
         "image": f"{DOMAIN}/apps/icon-packs/{pack}/icon.webp",
-        "screenshot": [f"{DOMAIN}/apps/icon-packs/{pack}/shots/{s}-540.webp" for s in shots],
+        "screenshot": [f"{DOMAIN}/" + (ip_common.shot_now(pack, NOW_KEY[s]) or (f"apps/icon-packs/{pack}/shots/{s}-540.webp",))[0] for s in shots],
         "offers": {"@type": "Offer", "price": PRICE, "priceCurrency": "EUR"},
         "author": {"@type": "Organization", "name": "Mortek"},
         # a pack that is not on Google Play yet points at its own page, never at a store listing that does not exist
