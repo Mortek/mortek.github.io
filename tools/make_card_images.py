@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """One unique landscape card image per blog post: blog/card/<slug>.webp (800x400).
 Left: type pill, the post title and the series name. Right: the post's own inline figure (or a crop of its banner, or the
-book cover), so no two cards look alike. Needs Pillow and DejaVu Sans Bold. Run after the post builders, before blog_card_images.py.
+book cover), so no two cards look alike. Icon pack posts show the pack's current store screenshots (pack_media.json). Needs Pillow and DejaVu Sans Bold. Run after the post builders, before blog_card_images.py.
 Usage: make_card_images.py [slug ...]  (no argument: every card in posts-src/blog_cards.html; existing images are rebuilt)."""
 import hashlib, html, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ip_common  # noqa: E402
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -54,6 +56,22 @@ def cover_for(banner):
         if os.path.exists(cand):
             return cand
     return None
+
+
+PACK_SHOTS = ("screen", "wall", "craft", "colours", "wallpapers")
+pack_posts = {}   # pack -> its posts in card order, so the posts of one pack get different screenshots
+
+
+def pack_shot(slug, banner):
+    """Current store screenshot (tools/pack_media.json) for the card of an icon pack post, cut below its caption."""
+    m = re.match(r"apps/icon-packs/([^/]+)/", banner or "")
+    shots = ip_common.pack_media(m.group(1)) if m else {}
+    if not all(f"shot-{s}" in shots for s in PACK_SHOTS):
+        return None
+    nth = pack_posts[m.group(1)].index(slug)
+    slot = PACK_SHOTS[nth % len(PACK_SHOTS)]
+    im = Image.open(f"apps/icon-packs/{m.group(1)}/{shots[f'shot-{slot}']['file']}").convert("RGB")
+    return im.crop((0, round(im.height * 0.27), im.width, round(im.height * 0.27) + round(im.width * 332 / 276)))
 
 
 def font(size):
@@ -110,7 +128,10 @@ def make(slug, typ, badge):
     vis = Image.open(src).convert("RGB")
     bw, bh = 276, 332
     seed = int(hashlib.md5(slug.encode()).hexdigest(), 16)
-    if src == banner:                      # banner crop: a different window per post
+    shot = pack_shot(slug, banner) if typ == "icon-packs" else None
+    if shot:
+        vis = shot.resize((bw, bh), Image.LANCZOS)
+    elif src == banner:                      # banner crop: a different window per post
         sc = 1.9 + (seed % 5) * 0.12
         zoomed = vis.resize((int(vis.width * sc * bh / vis.height), int(bh * sc)), Image.LANCZOS)
         ox = (seed >> 8) % max(1, zoomed.width - bw)
@@ -148,6 +169,11 @@ def make(slug, typ, badge):
 
 
 only = set(sys.argv[1:])
+for m in CARD.finditer(blog):
+    if m.group(2) == "icon-packs":
+        k = re.match(r"apps/icon-packs/([^/]+)/", page_info(m.group(1))[1] or "")
+        if k:
+            pack_posts.setdefault(k.group(1), []).append(m.group(1))
 n = skipped = 0
 for m in CARD.finditer(blog):
     slug, typ, inner = m.group(1), m.group(2), m.group(3)

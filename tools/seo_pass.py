@@ -250,7 +250,7 @@ def ip_seo_block(pack):
     fam_name = ip_common.FAMILIES[fam_key][0]
     sibs = siblings(pack)
     cards = "\n".join(
-        f'      <a href="{p}-icon-pack.html" class="related-card"><span class="related-badge">Icon pack</span><h4>{esc(anchor(p))}</h4></a>' for p in sibs)
+        f'      <a href="{p}-icon-pack.html" class="related-card"><img class="ip-similar-icon" src="{ip_common.pack_icon(p)}" alt="" width="64" height="64" loading="lazy" decoding="async"><span class="related-badge">Icon pack</span><h4>{esc(anchor(p))}</h4></a>' for p in sibs)
     return f'''  <!-- ip-seo:begin -->
   <section class="fade-in ip-who">
     <h2>Who is {esc(head)} for?</h2>

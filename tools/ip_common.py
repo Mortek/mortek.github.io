@@ -111,6 +111,24 @@ def game_icon(slug, width):
     return f"apps/{slug}/{os.path.basename(src)[:-4]}-{width}.webp".replace("-", "%20", slug.count("-"))
 
 
+_media = None
+
+
+def pack_media(pack):
+    """{key: {"file", "src"}} of the current art of a pack (tools/build_pack_media.py writes tools/pack_media.json)."""
+    global _media
+    if _media is None:
+        import json, os
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pack_media.json")
+        _media = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+    return _media.get(pack, {})
+
+
+def pack_icon(pack):
+    """Path of the current app icon of a pack: the file name changes with the art."""
+    return f"apps/icon-packs/{pack}/" + pack_media(pack).get("icon", {"file": "icon.webp"})["file"]
+
+
 # ---- Icon pack cards (icon-packs.html, the style pages and the home page; css: .ip-card)
 CARD_RE = r' *<article class="ip-card">\n.*?\n *</article>\n'
 
@@ -122,7 +140,7 @@ def pack_card(pack, name, tagline="", ind="    "):
         tagline = tagline[: -len(" icon pack")]
     live = is_live(pack)
     rows = [f'<article class="ip-card{"" if live else " ip-card-soon"}">',
-            f'  <a class="ip-link" href="{pack}-icon-pack.html"><img class="ip-icon" src="apps/icon-packs/{pack}/icon.webp" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>{name}</h3></a>']
+            f'  <a class="ip-link" href="{pack}-icon-pack.html"><img class="ip-icon" src="{pack_icon(pack)}" alt="" width="112" height="112" loading="lazy" decoding="async"><h3>{name}</h3></a>']
     if tagline:
         rows.append(f"  <p>{tagline}</p>")
     rows.append(f'  <a class="ip-play" href="{PLAY_URL}{pack}" target="_blank" rel="noopener" aria-label="Get {name} on Google Play">Google Play</a>'
