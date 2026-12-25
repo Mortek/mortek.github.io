@@ -5,7 +5,7 @@ missing and lists the packs that are not on Google Play yet in the 'Coming soon'
 Run: python3 -I tools/build_icon_pack_hub.py     (idempotent; run build_icon_pack_pages.py first, seo_pass.py after it)
 
 * icon-packs.html: new live cards go between the <!-- LIVE-CARDS --> markers, seo_pass.py sorts them into the style
-  sections. The Coming soon section (ip-incoming) is rebuilt every run.
+  sections. The Coming soon section (ip-incoming) and the story cards (ip-stories, list: STORIES) are rebuilt every run.
 * Packs of new waves that are not in LIVE_PACKS (tools/ip_common.py) get a card without a Google Play link. Packs added
   to LIVE_PACKS move to the live cards on the next run.
 No em dashes. Nothing is pushed.
@@ -28,6 +28,23 @@ NEW_LIVE = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland",
 # New-wave packs (tools/ip_common.py): live ones get live cards, the rest go to the Incoming section with a page link.
 WAVE_LIVE = [p for p in ip_common.NEW_WAVES if ip_common.is_live(p)]
 INCOMING = [p for p in ip_common.incoming() if os.path.exists(f"{p}-icon-pack.html")]  # a pack without a built page is not listed yet
+# "Read the stories" cards: pack -> slug of its story post. Title: the <h1> of the post, name: the <h1> of the pack page.
+STORIES = {
+    "woolly": "woolly-knitted-icon-pack-story",
+    "gilded": "gilded-enamel-gold-icon-pack-story",
+    "gummy": "gummy-candy-icon-pack-story",
+    "balloon": "balloon-foil-icon-pack-story",
+    "clay": "clay-plasticine-icon-pack-story",
+    "neon": "neon-glass-tube-icon-pack-story",
+    "leather": "stitched-leather-icon-pack-story",
+    "watercolour": "watercolour-washes-icon-pack-story",
+    "frosted": "frosted-crystal-glass-icon-pack-story",
+    "marquetry": "marquetry-wood-inlay-icon-pack-story",
+    "terrazzo": "terrazzo-marble-chip-icon-pack-story",
+    "chalk": "chalk-on-slate-icon-pack-story",
+    "papercut": "papercut-shadowbox-icon-pack-story",
+    "ceramic": "ceramic-glazed-mosaic-icon-pack-story",
+}
 N_LIVE = 27 + len(NEW_LIVE) + len(WAVE_LIVE)
 
 
@@ -68,6 +85,30 @@ def refresh_live_cards(t, first, ind="    "):
     return t.replace(first, first + new, 1) if new else t
 
 
+def story_card(pack, slug):
+    """Story card: the pack banner (1024x500, shown whole), the pack icon and name, the title of the post."""
+    banner = f"apps/icon-packs/{pack}/" + ip_common.pack_media(pack).get("banner", {"file": "banner.webp"})["file"]
+    title = esc(ip_common.page_name(rd(f"blog/{slug}.html")), quote=False)
+    name = esc(ip_common.page_name(rd(f"{pack}-icon-pack.html")), quote=False)
+    return f"""      <a class="ip-story-card" href="blog/{slug}.html">
+        <img class="ip-story-img" src="{banner}" alt="" width="1024" height="500" loading="lazy" decoding="async">
+        <span class="ip-story-pack"><img src="{ip_common.pack_icon(pack)}" alt="" width="32" height="32" loading="lazy" decoding="async">{name}</span>
+        <h3>{title}</h3>
+      </a>
+"""
+
+
+def stories_section():
+    return f"""
+  <section class="ip-stories" aria-labelledby="ip-stories-h">
+    <h2 id="ip-stories-h">Read the stories</h2>
+    <p>How the styles were made, one pack at a time.</p>
+    <div class="ip-story-grid">
+{"".join(story_card(p, s) for p, s in STORIES.items())}    </div>
+  </section>
+"""
+
+
 def hub_icon_packs():
     t = rd("icon-packs.html")
     t = re.sub(r"\n  <section class=\"ip-incoming.*?</section>\n", "", t, flags=re.S)  # incoming section is rebuilt below
@@ -81,9 +122,10 @@ def hub_icon_packs():
 {inc}    </div>
   </section>
 """ if INCOMING else ""
-    stories = '\n  <section style="max-width:760px;margin:48px auto 0;text-align:left">\n    <h2 style="text-align:center;margin-bottom:16px">Read the stories'
-    assert stories in t, "icon-packs.html: no stories section to put the coming soon packs before"
-    t = t.replace(stories, section + stories, 1)
+    t = re.sub(r'\n  <section class="ip-stories".*?</section>\n', "", t, flags=re.S)  # rebuilt here
+    guides = '  <nav class="ip-guides"'  # style guides block, written by seo_pass.py
+    assert t.count(guides) == 1, "icon-packs.html: no style guides block to put the coming soon packs and stories before"
+    t = t.replace(guides, section + stories_section() + guides, 1)
     # item list in the JSON-LD: live packs only
     wanted = NEW_LIVE + WAVE_LIVE
     missing = [p for p in wanted if f'"url": "https://mortek.github.io/{p}-icon-pack.html"' not in t]
