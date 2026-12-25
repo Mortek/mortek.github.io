@@ -2336,3 +2336,35 @@ h1 span { color: var(--accent); }
   .home-testimonials .slider-btn--prev { left: -14px; }
   .home-testimonials .slider-btn--next { right: -14px; }
 }
+
+/* === 2026-12-25: blog card pictures, coming soon row, phone menu scroll hint === */
+.related-card .related-card-img { display: block; width: calc(100% + 40px); max-width: none; height: auto; aspect-ratio: 2 / 1; object-fit: cover; margin: -20px -20px 14px; border-radius: 9px 9px 0 0; background: #111; }
+.game-soon { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.game-soon > * { grid-column: span 2; }
+.game-soon > :nth-last-child(-n+2), .game-soon > :first-child { grid-column: span 3; }
+.game-soon > :first-child { grid-column: span 2; }
+@media (max-width: 760px) {
+  .game-soon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-soon > * { grid-column: 1 / -1; }
+  .game-soon > :nth-last-child(-n+2) { grid-column: span 1; }
+}
+/* site.js sets .nav-more on the header while the menu has more items to the right, .nav-end once it has none */
+@media (max-width: 820px) {
+  header.nav-more::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    width: 9px;
+    height: 9px;
+    margin-top: -5px;
+    border: solid var(--accent);
+    border-width: 2px 2px 0 0;
+    transform: rotate(45deg);
+    pointer-events: none;
+    animation: nav-nudge 1.2s ease-in-out 3;
+  }
+  header.nav-end nav { -webkit-mask-image: none; mask-image: none; }
+}
+@keyframes nav-nudge { 50% { translate: -4px 0; } }
+@media (prefers-reduced-motion: reduce) { header.nav-more::after { animation: none; } }

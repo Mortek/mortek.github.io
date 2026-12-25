@@ -374,6 +374,12 @@ def badge_of(slug):
     return m.group(1) if m else "Blog"
 
 
+def card_picture(slug):
+    """The picture of the post's card in the blog card list, "" when it has none."""
+    m = re.search(r'<a href="blog/%s\.html" class="article-card[^>]*>\s*<img class="article-card-img" src="([^"]+)"' % re.escape(slug), BLOG)
+    return ip_common.card_img(m.group(1)) if m else ""
+
+
 def related_cards(slugs):
     return "\n".join(f'      <a href="{s}.html" class="related-card"><span class="related-badge">{esc(badge_of(s))}</span><h4>{esc(post_info(s))}</h4></a>' for s in slugs)
 
@@ -475,7 +481,7 @@ def game_pass():
         slugs = sorted((s for s, gg in game_of.items() if gg == g and os.path.exists(f"blog/{s}.html")), key=lambda s: (not s.endswith("-story"), s))
         t = re.sub(r"[ \t]*<!-- game-guides:begin -->.*?<!-- game-guides:end -->\n?", "", t, flags=re.S)
         if slugs:
-            cards = "\n".join(f'      <a href="blog/{s}.html" class="related-card"><span class="related-badge">{esc(badge_of(s))}</span><h4>{esc(post_info(s))}</h4></a>' for s in slugs)
+            cards = "\n".join(f'      <a href="blog/{s}.html" class="related-card">{card_picture(s)}<span class="related-badge">{esc(badge_of(s))}</span><h4>{esc(post_info(s))}</h4></a>' for s in slugs)
             gb = (f'  <!-- game-guides:begin -->\n  <section class="ip-posts fade-in" aria-label="Guides">\n    <h2>{esc(txt.split(":")[0])} guides</h2>\n'
                   f'    <div class="related-grid">\n{cards}\n    </div>\n  </section>\n  <!-- game-guides:end -->\n')
             t = t.replace("</main>", gb + "</main>", 1)

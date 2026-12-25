@@ -32,7 +32,14 @@ GAMES = {
     "prism-bastion": ("Prism Bastion: Idle Defense", "Slide your crystal core, pick glass weapons and hold the line. 27 weapons and 300 stages."),
     "arsenal-rush": ("Arsenal Rush: Idle Merge RPG", "Merge swords into glowing rarities and crush endless monster swarms."),
 }
-NUMBERS = "zero one two three four five six seven eight nine ten eleven twelve".split()
+# Coming soon games that have no page yet: a card without a link. Icon: apps/<slug with spaces>/app_icon.png.
+SOON = {
+    "hearthfield": ("Hearthfield: Village Builder", "A cosy offline village builder: grow fields, train troops and explore a hex world."),
+    "runeblade-run": ("Runeblade Run: Idle Anime RPG", "A turn-based anime RPG with idle rewards: shape your rider, forge your gear and raise a capybara."),
+}
+# New banner art gets a new file name, so no browser cache shows the old picture.
+BANNERS = {"tiny-legion": "banner_v2"}
+NUMBERS ="zero one two three four five six seven eight nine ten eleven twelve".split()
 rd, esc = blog_archives.rd, html.escape
 
 
@@ -50,6 +57,11 @@ def number(n):
     return NUMBERS[n] if n < len(NUMBERS) else str(n)
 
 
+def banner(slug):
+    """Path of a game banner without size suffix and extension."""
+    return f"blog/img/{slug}/{BANNERS.get(slug, 'banner')}"
+
+
 def title(slug, name):
     head, sub = name.split(": ", 1)
     return (f'<div class="game-title"><img src="{ip_common.game_icon(slug, 160)}" alt="" width="56" height="56" loading="lazy" decoding="async">'
@@ -58,7 +70,7 @@ def title(slug, name):
 
 def card(slug, g, first):
     name, text, play = g
-    b = f"blog/img/{slug}/banner"
+    b = banner(slug)
     load = 'fetchpriority="high"' if first else 'loading="lazy"'
     return f"""      <article class="game">
         <a class="ip-link" href="{slug}.html"><img class="game-art" src="{b}-720.webp" srcset="{b}-360.webp 360w, {b}-720.webp 720w, {b}.webp 1024w" sizes="(max-width:760px) calc(100vw - 34px), 560px" alt="" width="1024" height="500" {load} decoding="async">{title(slug, name)}</a>
@@ -74,6 +86,11 @@ def main_html(gs):
         <p>{esc(t)}</p>
       </article>
 """ for s, (n, t) in GAMES.items() if s not in gs)
+    soon += "".join(f"""      <article class="game game--soon">
+        {title(s, n)}
+        <p>{esc(t)}</p>
+      </article>
+""" for s, (n, t) in SOON.items())
     return f"""<main id="main-content" class="home-main games-main">
   <h1>Games by <span>Mortek</span></h1>
   <p class="games-intro">{number(len(gs)).capitalize()} idle and strategy games for Android, free to play and in 16 languages. Plus a dark fantasy RPG for your browser.</p>

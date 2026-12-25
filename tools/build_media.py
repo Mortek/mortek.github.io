@@ -99,8 +99,9 @@ def main():
             for size in (360, 540):
                 if size < w:
                     scaled(src, src[:-5] + f"-{size}.webp", size)
-    for src in glob.glob("blog/img/*/banner.webp"):
-        if not src.startswith(("blog/img/book-", "blog/img/shadowrealm/")):
+    for src in glob.glob("blog/img/*/banner*.webp"):
+        # banner.webp or new art under a new name (banner_v2.webp), not the -360 and -720 copies
+        if re.search(r"/banner(_v\d+)?\.webp$", src) and not src.startswith(("blog/img/book-", "blog/img/shadowrealm/")):
             for w in (360, 720):  # game cards on the home and games pages
                 scaled(src, src[:-5] + f"-{w}.webp", w)
     for src in glob.glob("books/book_banners_and_square_images/* 1000x1000.webp"):

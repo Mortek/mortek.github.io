@@ -36,7 +36,7 @@ def app(href, icon, label):
 
 def game_card(slug, g):
     name, text, play = g
-    b = f"blog/img/{slug}/banner"
+    b = build_games_page.banner(slug)
     return f"""      <article class="home-game">
         <a class="ip-link" href="{slug}.html"><img src="{b}-360.webp" srcset="{b}-360.webp 360w, {b}-720.webp 720w" sizes="(max-width:960px) 46vw, 280px" alt="" width="1024" height="500" loading="lazy" decoding="async"><h3>{name}</h3></a>
         <p>{re.split(r'(?<=[.!]) ', text)[0]}</p>
@@ -55,7 +55,9 @@ def build():
     for typ in ("icon-packs", "games", "books"):
         for c in blog_archives.newest(typ, 2):
             get = lambda rx: re.search(rx, c, re.S).group(1)
-            guides += (f'      <a href="{get(r"href=.(blog/[^ ]+html)")}" class="related-card"><span class="related-badge">{get(r"article-type--[a-z]+.>(.*?)</span>")}</span>'
+            picture = ip_common.card_img(get('article-card-img" src="([^"]+)"'))
+            guides += (f'      <a href="{get(r"href=.(blog/[^ ]+html)")}" class="related-card">{picture}'
+                       f'<span class="related-badge">{get(r"article-type--[a-z]+.>(.*?)</span>")}</span>'
                        f'<h3>{get(r"<h3>(.*?)</h3>")}</h3></a>\n')
     books = "".join(f'<img src="books/book_banners_and_square_images/{b.replace(" ", "%20")}%201000x1000-256.webp" alt="{b}" width="256" height="256" loading="lazy" decoding="async">' for b in BOOKS)
     music = "".join(f'<img src="apps/video-posters/v-{m}.webp" alt="" width="640" height="360" loading="lazy" decoding="async">' for m in MUSIC)

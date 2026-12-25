@@ -18,6 +18,21 @@ document.addEventListener('DOMContentLoaded', () => {
   const here = document.querySelector('header nav .active');
   if (here && here.offsetLeft + here.offsetWidth > window.innerWidth - 40) here.parentElement.scrollLeft = here.offsetLeft - here.parentElement.offsetLeft - 60;
 
+  /* === Phone menu: chevron and edge fade only while there is more to scroll to === */
+  const menu = document.querySelector('header nav');
+  if (menu) {
+    const hint = () => {
+      // the last 24 px are the padding behind the last item
+      const more = menu.scrollLeft + menu.clientWidth < menu.scrollWidth - 24;
+      menu.parentElement.classList.toggle('nav-more', more);
+      menu.parentElement.classList.toggle('nav-end', !more);
+    };
+    menu.addEventListener('scroll', hint, { passive: true });
+    window.addEventListener('resize', hint);
+    window.addEventListener('load', hint);
+    hint();
+  }
+
   /* === YouTube click-to-load: nothing is requested from YouTube before the click === */
   document.addEventListener('click', e => {
     const a = e.target.closest('.yt-lite');
@@ -34,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* === Service worker === */
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' });
 
   /* === Slider logic === */
   document.querySelectorAll('.slider').forEach(s => {

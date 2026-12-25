@@ -3,6 +3,7 @@
 
 Run: python3 -I tools/check_site.py   (exit code 1 when something is wrong)
 """
+import hashlib
 import glob
 import os
 import re
@@ -105,9 +106,10 @@ for f in sorted(pages):
 
 # versions: every page and the precache list of sw.js ask for the same css and js
 for name in ("style.min.css", "site.min.js"):
-    seen = {v for f in pages + ["sw.js"] for v in re.findall(re.escape(name) + r"\?v=(\d+)", open(f, encoding="utf-8").read())}
-    if len(seen) != 1:
-        errors.append(f"{name}: versions {sorted(seen)} in use, run tools/site_pass.py")
+    seen = {v for f in pages + ["sw.js"] for v in re.findall(re.escape(name) + r"\?v=(\w+)", open(f, encoding="utf-8").read())}
+    want = hashlib.md5(open(name, "rb").read()).hexdigest()[:8]
+    if seen != {want}:
+        errors.append(f"{name}: versions {sorted(seen)} in use, the file is {want}, run tools/site_pass.py")
 
 # sitemap
 sm = open("sitemap.xml", encoding="utf-8").read()

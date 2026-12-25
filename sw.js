@@ -35,7 +35,8 @@ const PRECACHE = [
 self.addEventListener('install', e => {
   e.waitUntil(
     caches.open(CACHE)
-      .then(c => c.addAll(PRECACHE))
+      // 'reload' skips the browser's HTTP cache, so the new cache never starts with old files
+      .then(c => c.addAll(PRECACHE.map(u => new Request(u, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -48,18 +49,20 @@ self.addEventListener('activate', e => {
   );
 });
 
+// Network first: a visitor gets what is on the server now, the cache is only for when the network fails.
+// 'no-cache' makes the browser ask the server even when its own copy is still "fresh" (an unchanged file costs a 304).
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET') return;
+  const req = e.request;
+  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin || req.headers.has('range')) return;
   e.respondWith(
-    caches.match(e.request).then(cached => {
-      const fetched = fetch(e.request).then(response => {
-        if (response && response.status === 200 && response.type === 'basic') {
-          const clone = response.clone();
-          caches.open(CACHE).then(c => c.put(e.request, clone));
-        }
-        return response;
-      }).catch(() => cached);
-      return cached || fetched;
-    })
+    fetch(req, { cache: 'no-cache' }).then(response => {
+      if (response.status === 200 && response.type === 'basic') {
+        const clone = response.clone();
+        e.waitUntil(caches.open(CACHE).then(c => c.put(req, clone)));
+      }
+      return response;
+    }).catch(() => caches.match(req)
+      .then(hit => hit || caches.match(req, { ignoreSearch: true }))
+      .then(hit => hit || (req.mode === 'navigate' ? caches.match('/404.html') : Response.error())))
   );
 });

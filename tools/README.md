@@ -22,7 +22,7 @@
 
 - `ip_common.py`: shared by the three icon pack generators: the wave lists (`WAVE4`, `WAVE5`, joined in `NEW_WAVES`) and the `LIVE_PACKS` flag. Import it with `sys.path.insert(0, <tools dir>)` because `-I` drops the script folder from the path.
 
-After any run: bump `CACHE` in `sw.js` and the `?v=` of `style.min.css` (`CSS_V` and `JS_V` in `site_pass.py`). Wave 5 (14 packs, in `WAVE5`, date `WAVE5_DATE`) has no screenshots yet: its pages omit the gallery and the posts omit the figures until `out/screenshots/<p>/en` exists (then rerun pages without arguments for those packs, posts and hub); its banner falls back to `packs/<p>/store/feature_1024x500.png` and its page names come from the config `pack_title`.
+After any run: `make css js` if CSS or JS changed, then `site_pass.py`: the `?v=` values and `CACHE` in `sw.js` are hashes of the files, nothing is bumped by hand. Wave 5 (14 packs, in `WAVE5`, date `WAVE5_DATE`) has no screenshots yet: its pages omit the gallery and the posts omit the figures until `out/screenshots/<p>/en` exists (then rerun pages without arguments for those packs, posts and hub); its banner falls back to `packs/<p>/store/feature_1024x500.png` and its page names come from the config `pack_title`.
 
 ## New icon pack waves, and going live
 

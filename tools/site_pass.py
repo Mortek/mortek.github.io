@@ -3,7 +3,7 @@
 generate-sitemap.sh). Idempotent, writes a file only when its text changes. It keeps the fixes of 2026-12-24 in place
 whatever a builder or a copied template page writes:
 
-  versions  the ?v= of style.min.css and site.min.js on every page and in the sw.js precache list (CSS_V and JS_V below).
+  versions  the ?v= of style.min.css and site.min.js (a hash of each file) on every page and in sw.js, and CACHE there.
   menu      the header menu (MENU below), so a new menu item is one line here.
   grids     no fade-in on the big card grids.
   play      a Play referrer on every link to an app on Google Play, by page type (game, pack, hub, style, blog), so the
@@ -13,6 +13,7 @@ whatever a builder or a copied template page writes:
   images    small WebP game icons, portrait screenshots with srcset, small book squares (files from build_media.py).
 No em dashes. Nothing is pushed."""
 import glob
+import hashlib
 import os
 import re
 import sys
@@ -22,16 +23,24 @@ os.chdir(ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
 
-# Raise after `make css` or `make js` changed the minified file, together with CACHE in sw.js.
-CSS_V = 94
-JS_V = 7
+
+def file_hash(path):
+    with open(path, "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:8]
+
+
+# The versions come from the files themselves, so nothing is bumped by hand: run `make css js`, then this script.
+CSS_V = file_hash("style.min.css")
+JS_V = file_hash("site.min.js")
 
 SKIP = ("node_modules/", "tools/", "marketing-video/", "posts-src/", "docs/", "shadowrealm-shots/")
 
 
 def versions(t):
-    t = re.sub(r"style\.min\.css\?v=\d+", f"style.min.css?v={CSS_V}", t)
-    return re.sub(r"site\.min\.js\?v=\d+", f"site.min.js?v={JS_V}", t)
+    t = re.sub(r"style\.min\.css\?v=\w+", f"style.min.css?v={CSS_V}", t)
+    t = re.sub(r"site\.min\.js\?v=\w+", f"site.min.js?v={JS_V}", t)
+    # only sw.js has this line: a new cache name drops the old offline copies
+    return re.sub(r"const CACHE = '[^']*'", f"const CACHE = 'mortek-{CSS_V}-{JS_V}'", t)
 
 
 MENU = [("games-and-apps.html", "Games"), ("icon-packs.html", "Icon packs"), ("blog.html", "Blog"), ("books.html", "Books"), ("music.html", "Music"), ("about.html", "About")]

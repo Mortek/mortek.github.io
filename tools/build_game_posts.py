@@ -6,6 +6,9 @@ import json, glob, os, re, html
 from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+import sys
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import build_games_page  # BANNERS, the games with renamed banner art
 # Flip to True when Crystal Garden is live on Google Play (tools/crystal_garden_live.py does it).
 CG_LIVE = True
 CG_PLAY = "https://play.google.com/store/apps/details?id=com.mortek.crystalgarden"
@@ -71,8 +74,9 @@ for p in posts:
     body = fix_body(p["body"]); wc = words(body); rt = max(3, round(wc / 220))
     dt = datetime.strptime(p["date"], "%Y-%m-%d"); human = dt.strftime("%B %Y")
     title, desc = p["title"], p["description"]
-    og = f"{D}/blog/img/{p['game']}/banner.webp"
-    banner = f"img/{p['game']}/banner.webp"; bw, bh = Image.open("blog/" + banner).size
+    name = build_games_page.BANNERS.get(p['game'], 'banner')  # new art, new file name
+    og = f"{D}/blog/img/{p['game']}/{name}.webp"
+    banner = f"img/{p['game']}/{name}.webp"; bw, bh = Image.open("blog/" + banner).size
     related = [q for q in posts if q["slug"] != slug and q["game"] == p["game"]][:2]
     other = [q for q in posts if q["game"] != p["game"]]
     related.append(other[(hash(slug) % len(other))] if False else other[sum(map(ord, slug)) % len(other)])

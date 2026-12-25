@@ -103,6 +103,11 @@ def live_pack_ids(site_dir):
     return [p for p in ids if p not in WAVE5 and p not in WAVE6 and p not in WAVE7 and p not in WAVE8]
 
 
+def card_img(src):
+    """The picture on top of a blog card (.related-card); src as written on the blog card, relative to the site root."""
+    return f'<img class="related-card-img" src="{src}" alt="" width="800" height="400" loading="lazy" decoding="async">'
+
+
 def game_icon(slug, width):
     """Path of the small WebP icon of a game, "apps/void%20swarm/app_icon-160.webp". New art gets a new file name
     (app_icon_v2.png, app_icon_v3.png, the old file goes) so no browser cache shows the old icon."""
