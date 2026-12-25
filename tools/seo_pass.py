@@ -205,7 +205,7 @@ def info(pack):
     if pack not in _INFO:
         t = rd(f"{pack}-icon-pack.html")
         txt, head, style = pack_names(t)
-        phr = phrase(pack)
+        phr = re.sub(r" for compatible launchers$", "", phrase(pack) or "")  # wording of the newer store texts, the page names the launchers
         if not phr:
             m = re.search(r'name="description" content="[^"]*?: [\d,]+\+ ([^"]*?)(?: for Nova[^"]*)?"', t)
             phr = (m.group(1) if m else "hand-made icons").rstrip(".")
