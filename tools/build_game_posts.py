@@ -82,9 +82,11 @@ for p in posts:
     related.append(other[(hash(slug) % len(other))] if False else other[sum(map(ord, slug)) % len(other)])
     faq = p.get("faq", [])
     head = head_tpl
-    head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(desc)}">', head)
-    head = head.replace("Why True Health Is More Than Physical Fitness | Mortek Blog", esc(title) + " | Mortek Blog")
-    assert "True Health" not in head, "template title not replaced"
+    head = re.sub(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{esc(desc)}">', head)
+    # by pattern, not by the template's text: seo_pass.py shortens the template page's own title
+    head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)} | Mortek Blog</title>", head, count=1)
+    head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + ' | Mortek Blog"', head)
+    assert f"<title>{esc(title)} | Mortek Blog</title>" in head, "template title not replaced"
     head = re.sub(r'(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
     head = head.replace("https://mortek.github.io/blog/whole.html", url).replace("https://mortek.github.io/og-books.png", og)
     head = head.replace('content="2026-04-09"', f'content="{p["date"]}"')
