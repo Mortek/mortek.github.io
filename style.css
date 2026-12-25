@@ -2336,3 +2336,24 @@ h1 span { color: var(--accent); }
   .home-testimonials .slider-btn--prev { left: -14px; }
   .home-testimonials .slider-btn--next { right: -14px; }
 }
+
+/* === Book pages (tools/build_book_pages.py) and album links on music.html === */
+.book-hero { display: block; margin-bottom: 28px; }
+.book-hero img { display: block; width: 220px; height: auto; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); }
+.apps-main.book-main > .tagline { margin-bottom: 20px; }
+.book-main > .book-desc { max-width: 620px; line-height: 1.7; margin-bottom: 24px; }
+.book-main > .book-isbn { font-size: 0.8em; color: var(--text-muted); margin-top: 14px; }
+.book-main .book-posts { margin-top: 56px; }
+.book-main .article-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; text-align: left; }
+@media (max-width: 600px) { .book-main .article-grid { grid-template-columns: 1fr; } }
+.albums { width: 100%; max-width: 900px; margin: 0 auto 48px; }
+.albums h2 { font-size: 1.3em; color: #fff; text-align: center; margin-bottom: 8px; }
+.albums > p { text-align: center; color: var(--text-muted); margin-bottom: 20px; }
+.album-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.album { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; text-align: left; }
+.album h3 { font-size: 0.95em; color: #fff; margin-bottom: 2px; }
+.album .album-meta { font-size: 0.75em; color: var(--text-muted); margin-bottom: 10px; }
+.album-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.album-links a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.8em; font-weight: 600; color: var(--text); }
+.album-links a:hover, .album-links a:focus-visible { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 700px) { .album-list { grid-template-columns: 1fr; } .album-links a { min-height: 44px; } }
