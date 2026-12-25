@@ -17,7 +17,7 @@ import blog_archives  # noqa: E402  (also changes to the site root)
 import build_games_page  # noqa: E402
 import ip_common  # noqa: E402
 
-SONGS = 259  # 2026-12-24
+SONGS = "260+"  # 2026-12-25: albums 260 tracks, linked playlists about 268 videos
 APPS, BOOKS, MUSIC, GOLD = "#D97706", "#F7931A", "#F59E0B", "#FBBF24"
 
 
