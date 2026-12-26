@@ -26,6 +26,7 @@ import sys
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pack_claims import current_claims  # noqa: E402
 import ip_common  # noqa: E402  (pack lists and the LIVE_PACKS flag)
 from ip_common import NEW_WAVES, WAVE4_DATE, WAVE5_DATE, is_live  # noqa: E402
 
@@ -62,10 +63,9 @@ WIDTHS = (360, 540)
 # Their pages are created by create_page() from the Sushi page and use the newer texts.
 MODERN = ["axolotl", "boba", "capybara", "catcafe", "cloudpets", "cozyisland", "dinos", "dragons",
           "hologram", "mochi", "ocean", "pixel", "pups", "robots"]
-# False: the 14 pages say only what is live on Google Play production (12 matching wallpapers).
-# Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers per the update report), rerun.
+# True since the December 2026 big update is in production (3,300+ icons, 3 wallpapers and 3 live wallpapers).
 UPDATE_LIVE = True
-ICONS_TXT = "3,200+"  # true count is 3,219 per pack_facts.json (the old 3,250+ claim was too high)
+ICONS_TXT = "3,300+"  # every pack since the December 2026 big update
 BRAND_NOTE = ("<p>The pack also includes redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, "
               "YouTube, WhatsApp and TikTok, in the style of the pack. They are our own drawings, not official logos, "
               "and we are not affiliated with these companies.</p>")
@@ -139,14 +139,12 @@ def build_images(pack, force):
 
 
 def icons_txt(pack):
-    """Icon count wording: 3,200+ everywhere, 3,100+ for kawaii, 3,300+ for waves 7 and 8."""
-    if pack in ip_common.BIG_PACKS:  # wave 7 and 8 store listings say more than 3,300
-        return "3,300+"
-    return "3,100+" if pack == "kawaii" else ICONS_TXT  # kawaii has 3,184 icons, every other pack 3,219 (pack_facts.json)
+    """Icon count wording, the same for every pack."""
+    return ICONS_TXT
 
 
 def updated(pack):
-    """True when the page uses the current numbers (3,200+ icons, classic, premium and live wallpapers): MODERN and all older live packs."""
+    """True when the page uses the current numbers (3,300+ icons, wallpapers and live wallpapers): MODERN and all older live packs."""
     return UPDATE_LIVE and (pack in MODERN or pack not in ip_common.NEW_WAVES)
 
 
@@ -156,11 +154,7 @@ def read_listing(pack):
         if os.path.exists(os.path.join(d, "full.txt")):
             break
     short, full = rd(os.path.join(d, "short.txt")).strip(), rd(os.path.join(d, "full.txt")).strip()
-    if UPDATE_LIVE:  # every pack has 3,200+ icons (pack_facts.json), also the wave 4 and 5 packs
-        n = icons_txt(pack)
-        short, full = [re.sub(r"2,900|3,100|3,200", n.rstrip("+"), x.replace("2,900+", n)) for x in (short, full)]
-        short, full = [re.sub(r"\b(3,(?:250|200))\+\+", r"\1+", x) for x in (short, full)]
-    return short, full
+    return current_claims(short), current_claims(full)
 
 
 HEAD_RE = re.compile(r"^[A-Z][A-Z0-9 ,'&/-]{2,}$")
@@ -257,10 +251,8 @@ def wallpaper_kinds(pack):
 
 def modern_wall_note(pack):
     if wallpaper_kinds(pack):
-        return ("Besides the 12 classic wallpapers, the Wallpapers tab has premium wallpapers and live wallpapers "
-                "that move, all made to go with the icons.")
-    return ("Besides the 12 classic wallpapers, the Wallpapers tab has premium wallpapers made to go with the icons. "
-            "A live wallpaper for this pack is not available yet.")
+        return "The Wallpapers tab also has 3 live wallpapers that move, all made to go with the icons."
+    return "A live wallpaper for this pack is not available yet."
 
 
 def block(pack, title, shots, wps, full, short):
@@ -271,12 +263,12 @@ def block(pack, title, shots, wps, full, short):
         for i, s in enumerate(shots)
     )
     wall = "\n".join(
-        f'      <img src="apps/icon-packs/{pack}/wp/{n:02d}.webp" alt="{html.escape(title, quote=True)} wallpaper {n} of 12" width="180" height="400" loading="lazy" decoding="async">'
+        f'      <img src="apps/icon-packs/{pack}/wp/{n:02d}.webp" alt="{html.escape(title, quote=True)} wallpaper {n} of {len(wps)}" width="180" height="400" loading="lazy" decoding="async">'
         for n in wps
     )
     wall_sec = f"""
   <section class="ip-wallpapers fade-in">
-    <h2>{"12 classic wallpapers" if modern else "12 matching wallpapers"}</h2>
+    <h2>3 matching wallpapers</h2>
     <p>Every wallpaper is made to go with the icons. Set one for the home screen, the lock screen or both, straight from the app.{(" " + modern_wall_note(pack)) if modern else ""}</p>
     <div class="ip-wall-strip">
 {wall}
@@ -285,7 +277,7 @@ def block(pack, title, shots, wps, full, short):
 """ if wps else ""
     feats = [
         ("&#127912;", f"{icons_txt(pack)} icons", "Every icon in one hand-made style, and apps not drawn yet keep their own icon on a matching tile, where the launcher supports it"),
-        ("&#127748;", "Matching wallpapers" if modern or pack in ip_common.GENERIC_WAVES else "12 matching wallpapers", ("Classic, premium and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Classic and premium wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
+        ("&#127748;", "Matching wallpapers", ("Wallpapers and live wallpapers: set one for the home screen, the lock screen or both from inside the app" if modern and wallpaper_kinds(pack) else "Matching wallpapers: set one for the home screen, the lock screen or both from inside the app") if modern else "Set a wallpaper for the home screen, the lock screen or both from inside the app"),
         ("&#127763;", "Dark and light", "Switch between light and dark with the toggle in the app, or let it follow your phone"),
         ("&#128241;", "Works with your launcher", "Nova, Lawnchair, Niagara, Smart, Apex and ADW launchers all take icon packs: open the app and press Apply"),
         ("&#128179;", f"One-time EUR {PRICE}", "Pay once on Google Play, no subscription and no in-app purchases to unlock icons"),
@@ -403,7 +395,7 @@ def create_page(pack):
                   lambda m: m.group(1) + html.escape(tagline[0].upper() + tagline[1:]) + "." + m.group(2), page, count=1)
     if not os.path.isdir(os.path.join(SITE, "terms", f"{pack}-icon-pack")):  # e.g. capybara has no terms page yet
         page = re.sub(r'\n\s*<a href="https://mortek.github.io/terms/[^"]*"[^>]*>Terms</a>', "", page)
-    wr(os.path.join(SITE, f"{pack}-icon-pack.html"), page)
+    wr(os.path.join(SITE, f"{pack}-icon-pack.html"), current_claims(page))
     return name
 
 
@@ -440,7 +432,7 @@ def patch(pack, force, images):
         page = set_robots(page, live=is_live(pack))
         if is_live(pack):  # coming soon pages are noindex and stay out of the sitemap
             add_to_sitemap(pack)
-    wr(path, page)
+    wr(path, current_claims(page))
     return len(shots), len(wps)
 
 

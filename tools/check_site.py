@@ -171,8 +171,8 @@ for f in glob.glob("blog/*.html") + glob.glob("*-icon-pack.html"):
         errors.append(f"{f}: title over 62 characters, run tools/seo_pass.py")
     if de and len(_html.unescape(de.group(1))) > (160 if f.startswith("blog/") else 155):
         errors.append(f"{f}: meta description too long, run tools/seo_pass.py")
-    if "3,250" in t:
-        errors.append(f"{f}: stale 3,250 icon claim, run tools/seo_pass.py")
+    if "icon-pack" in f and re.search(r"(?<![\d,.])(?:2,900|3,100|3,200|3,250)(?!,?\d)", t):
+        errors.append(f"{f}: stale icon count, run tools/pack_claims.py")
 for f in glob.glob("terms/**/index.html", recursive=True):
     if "noindex" not in open(f, encoding="utf-8").read():
         errors.append(f"{f}: terms page without noindex")

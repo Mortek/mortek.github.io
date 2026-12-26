@@ -23,6 +23,7 @@ import sys
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pack_claims import current_claims  # noqa: E402
 import ip_common  # noqa: E402  (pack lists and the LIVE_PACKS flag)
 from ip_common import is_live  # noqa: E402
 
@@ -31,9 +32,8 @@ os.chdir(SITE)
 D = "https://mortek.github.io"
 PRICE = "1.99"
 DATE = "2026-11-25"
-# False: the 14 newer posts say only what is live on Google Play production (3,200+ icons, 12 matching wallpapers).
-# Set True after the 1.1.2 update is promoted (3,200+ icons, premium and live wallpapers, 16 languages), rerun.
-UPDATE_LIVE = False
+# True since the December 2026 big update is in production (3,300+ icons, live wallpapers, 16 languages).
+UPDATE_LIVE = True
 BRAND_LI = ("<li>Redrawn icons for the top 250 most used apps and games, such as Facebook, Instagram, YouTube, WhatsApp and TikTok, "
             "in the style of the pack. They are our own drawings, not official logos, and we are not affiliated with these companies.</li>")
 BASE = "blog/balloon-foil-icon-pack-story.html"  # head and footer template
@@ -42,7 +42,7 @@ esc = html.escape
 SHOT_ALT = {
     "preview": "the icon preview in the app",
     "before-after": "a before and after of the home screen",
-    "wallpapers": "the Wallpapers tab with 12 matching wallpapers",
+    "wallpapers": "the Wallpapers tab with the matching wallpapers",
     "drawer": "the icons in the app drawer",
 }
 
@@ -52,7 +52,7 @@ def rd(p):
 
 
 def wr(p, t):
-    open(p, "w", encoding="utf-8").write(t)
+    open(p, "w", encoding="utf-8").write(current_claims(t))
 
 
 REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-icon-packs"))
@@ -157,11 +157,11 @@ def build_post(pack, p, posts, name, play):
     live = has_live(pack) if p.get("modern") and UPDATE_LIVE else False
     wave = bool(p.get("wave"))
     w6 = pack in ip_common.GENERIC_WAVES
-    n_icons = "3,300+" if pack in ip_common.BIG_PACKS else "3,200+"
+    n_icons = "3,300+"
     live_now = is_live(pack)
     # a pack whose page says it redraws popular apps must not claim its art has no logos
     redrawn = "Redrawn icons for the top 250" in rd(f"{pack}-icon-pack.html") or "redrawn icons for the top 250" in rd(f"{pack}-icon-pack.html")
-    logo_note = "Every drawing is generic and our own, with no company logos" if w6 and not redrawn else "The redrawn app icons are our own drawings, not official logos"
+    logo_note = "The redrawn app icons are our own drawings, not official logos"
     if live_now or not wave:
         status = f"""<h2>Live on Google Play</h2>
 <p>{esc(name)} is live on Google Play now. Any launcher that supports icon packs will do, such as Nova Launcher, Lawnchair, Niagara, Smart Launcher, Apex Launcher or ADW Launcher: open {esc(short)}, go to the Apply tab and pick your launcher. Samsung's One UI Home has no icon pack setting of its own. Check whether Theme Park, a module of Samsung's Good Lock app, offers the pack on your phone; if it does not, use one of the launchers above.</p>
@@ -196,7 +196,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>{n_icons}{" generic" if pack in ip_common.WAVE6 else ""} icons in one style, in {esc(p["colours"])}.</li>
+<li>{n_icons} icons in one style, in {esc(p["colours"])}.</li>
 <li>Apps not drawn yet keep their own icon, shrunk onto the {esc(tile_name(p))}, where the launcher supports it.</li>
 <li>Search across the whole set, and an app that goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE}.</li>
@@ -224,10 +224,10 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>{"3,200+"} icons in one style, in {esc(p["colours"])}.</li>
-{"<li>Generic glyphs only: every drawing is ours, with no company logos and no redrawn brand icons.</li>" if w6 else BRAND_LI}
+<li>3,300+ icons in one style, in {esc(p["colours"])}.</li>
+{BRAND_LI}
 <li>For apps not drawn yet, their own icon set small on the {esc(tile_name(p))}, on launchers that let an icon pack do that.</li>
-<li>{"Matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab." if w6 else "12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab."}</li>
+<li>{"Matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab." if w6 else "3 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab."}</li>
 <li>Dark and light mode, search across the whole set, and an app that goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription: a one-time purchase of EUR {PRICE} on Google Play.</li>
 </ul>
@@ -242,8 +242,8 @@ def build_post(pack, p, posts, name, play):
 {status}
 <p><strong>More icon packs:</strong> {more}.</p>"""
     elif p.get("modern"):
-        wall_kinds = ("12 classic wallpapers, premium wallpapers and live wallpapers that move" if live
-                      else "12 classic wallpapers and premium wallpapers, with a live wallpaper for this pack not available yet")
+        wall_kinds = ("3 wallpapers and 3 live wallpapers that move" if live
+                      else "3 wallpapers, with a live wallpaper for this pack not available yet")
         body = f"""<p>{esc(p["intro"])}</p>
 
 <h2>{esc(p["style_h"])}</h2>
@@ -256,7 +256,7 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,300+ icons in one style, in {esc(p["colours"])}.</li>
 {BRAND_LI}
 <li>For apps not drawn yet, their own icon set small on the {esc(tile_name(p))}, on launchers that let an icon pack do that.</li>
 <li>Matching wallpapers: {wall_kinds}.</li>
@@ -290,10 +290,10 @@ def build_post(pack, p, posts, name, play):
 
 <h2>What is inside</h2>
 <ul>
-<li>3,200+ icons in one style, in {esc(p["colours"])}.</li>
+<li>3,300+ icons in one style, in {esc(p["colours"])}.</li>
 {BRAND_LI}
 <li>Undrawn apps keep their own icon, made smaller on the {esc(tile_name(p))}, on launchers that let an icon pack do that, so the grid stays even.</li>
-<li>12 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
+<li>3 matching wallpapers, made to go with the icons. Set one for the home screen, the lock screen or both from the Wallpapers tab.</li>
 <li>Dark and light mode, with a toggle in the app or following your phone, and search across the whole set.</li>
 <li>An icon request screen. The missing apps start ticked, so untick any to leave out, then tap Send: the list, plus an email if you type one, goes straight to the developer. The app goes online for icon requests, messages to the maker and their replies.</li>
 <li>No ads, no analytics and no subscription. It is a one-time purchase of EUR {PRICE} on Google Play.</li>
@@ -302,8 +302,8 @@ def build_post(pack, p, posts, name, play):
 
 {fig(pack, "preview", name, "The preview tab shows the icons before you apply them.")}
 
-<h2>Twelve wallpapers to match</h2>
-<p>An icon pack looks best on a wallpaper that belongs to it, so {esc(short)} comes with twelve. They share the colours and the mood of the icons, and you can set any of them from the app without installing anything else.</p>
+<h2>Wallpapers to match</h2>
+<p>An icon pack looks best on a wallpaper that belongs to it, so {esc(short)} comes with three wallpapers and three live ones. They share the colours and the mood of the icons, and you can set any of them from the app without installing anything else.</p>
 
 {fig(pack, "wallpapers", name, f"The Wallpapers tab of {short}.")}
 
@@ -320,13 +320,13 @@ def build_post(pack, p, posts, name, play):
 <p><strong>More icon packs:</strong> {more}.</p>"""
     if wave and not live_now:
         cta_text = (f"{n_icons} icons and matching wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription." if w6
-                    else f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription.")
+                    else f"3,300+ icons and matching wallpapers. One-time purchase of EUR {PRICE} planned, no ads, no subscription.")
         cta_button = '<span class="coming-soon-badge">Coming soon on Google Play</span>'
     else:
-        cta_text = (("3,200+ icons, classic and premium wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,200+ icons and 12 wallpapers. Live on Google Play.")
-                    if p.get("modern") else "3,200+ icons and 12 wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
+        cta_text = (("3,300+ icons, wallpapers, live wallpapers and 16 languages. Live on Google Play." if UPDATE_LIVE else "3,300+ icons and matching wallpapers. Live on Google Play.")
+                    if p.get("modern") else "3,300+ icons and matching wallpapers. One-time purchase of EUR " + PRICE + ", no ads, no subscription.")
         if wave:
-            cta_text = f"3,200+ icons and 12 wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
+            cta_text = f"3,300+ icons and matching wallpapers. One-time purchase of EUR {PRICE}, no ads, no subscription. Live on Google Play."
         cta_button = f'<a href="{play}" target="_blank" rel="noopener" class="buy-btn">Get it on Google Play</a>'
     wc = len(re.sub(r"<[^>]+>", " ", body).split())
     rt = max(3, round(wc / 220))

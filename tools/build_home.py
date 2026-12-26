@@ -92,7 +92,7 @@ def build():
 
   <section class="home-sec" aria-labelledby="home-packs">
     <div class="home-head"><h2 id="home-packs">Icon packs</h2><a href="icon-packs.html">All {n} packs</a></div>
-    <p>For Nova, Lawnchair and other launchers that support icon packs. Every pack has 3,100+ icons, matching wallpapers and 16 languages.</p>
+    <p>For Nova, Lawnchair and other launchers that support icon packs. Every pack has 3,300+ icons, matching wallpapers and 16 languages.</p>
     <div class="ip-grid">
 {"".join(ip_common.pack_card(p, *packs[p], ind="      ") for p in PACKS)}    </div>
   </section>

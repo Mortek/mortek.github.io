@@ -3,7 +3,7 @@
 only when its text changes):
 
   packs   <pack>-icon-pack.html: title "<Name>: <Style> Icon Pack for Android | Mortek", meta description of 130 to 155
-          characters, true per-pack icon count (never 3,250+), JSON-LD (SoftwareApplication, VideoObject,
+          characters, current icon count and claims (pack_claims.py), JSON-LD (SoftwareApplication, VideoObject,
           BreadcrumbList), the header trailer link and the iframe read the same video id (tools/pack_trailers.json),
           a "who is it for" paragraph and a "similar packs" block (families in ip_common.FAMILIES).
   hub     icon-packs.html: keyword title and description, family H2 sections, named anchors on the cards.
@@ -23,6 +23,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pack_claims import current_claims  # noqa: E402
 import ip_common  # noqa: E402
 import build_icon_pack_pages as bp  # noqa: E402
 import build_style_pages  # noqa: E402
@@ -104,14 +105,12 @@ def trim_desc(d, limit=160, target=155):
 
 # -------------------------------------------------------------------------------------------------------- pack pages
 def icon_count(pack):
-    if pack in ip_common.BIG_PACKS:
-        return "3,300+"
-    return "3,100+" if pack == "kawaii" else "3,200+"
+    return "3,300+"  # every pack since the December 2026 big update (tools/pack_claims.py)
 
 
 def fix_count(t, n):
-    """The old 3,250 claim is too high (3,219 icons per pack): use the pack's true figure, with or without the plus."""
-    return re.sub(r"3,250(\+?)", lambda m: n if m.group(1) else n.rstrip("+"), t)
+    """Old counts and pre-update claims in pack text (tools/pack_claims.py)."""
+    return current_claims(t)
 
 
 def pack_names(t):
@@ -241,7 +240,7 @@ def who_para(pack, head, phr):
                 f"It covers {n} icons, rarely used apps included.{colours} "
                 f"Pick it when you would rather have one clear look than a mix of styles.{cmp_}")
     if v == 1:
-        return (f"Choose {head} if you like {phr}. The pack has {n} icons, matching premium and live wallpapers and an app in 16 languages.{colours} "
+        return (f"Choose {head} if you like {phr}. The pack has {n} icons, 3 matching wallpapers, 3 live wallpapers and an app in 16 languages.{colours} "
                 f"It suits anyone with a launcher that takes icon packs and a phone that should look like one idea.{cmp_}")
     return (f"This pack fits a home screen built around {phr}. With {n} icons it also reaches the apps most packs skip.{colours} "
             f"It is a one-time purchase with no ads, so it is a good first icon pack as well as a fresh look for a phone you already tweaked.{cmp_}")
@@ -328,8 +327,6 @@ def pack_pass(pack):
         t = set_meta(t, k, desc)
     n = icon_count(pack)
     t = fix_count(t, n)
-    if pack == "kawaii":
-        t = t.replace("3,200+", "3,100+")
     vid = TRAILERS.get(pack)
     if vid:
         t = re.sub(r'(<a href="https://youtu\.be/)[^"]+(" target="_blank" rel="noopener"[^>]*>Watch the trailer on YouTube</a>)', lambda m: m.group(1) + vid + m.group(2), t)
@@ -415,7 +412,7 @@ def posts_pass():
                 t = set_meta(t, k, nd)
         pm = re.search(r'\.\./([a-z0-9]+)-icon-pack\.html', t)
         pack = owner.get(slug) or (pm.group(1) if pm else None)
-        t = fix_count(t, icon_count(pack) if pack else "3,200+")
+        t = fix_count(t, icon_count(pack) if pack else "3,300+")
         key = ("pack", owner[slug]) if slug in owner else ("game", game_of[slug]) if slug in game_of else None
         if key and key in group and "related-posts" in t:
             mine = group[key]
@@ -501,14 +498,14 @@ def hub_pass():
     t = o = rd(path)
     n = live_count()
     title = f"{n} Android Icon Packs for Nova, Lawnchair and More | Mortek"
-    desc = f"{n} Android icon packs by Mortek with 3,100+ icons each, matching wallpapers and 16 languages. Works with Nova and Lawnchair. EUR 1,99 one time, no ads."
+    desc = f"{n} Android icon packs by Mortek with 3,300+ icons each, matching wallpapers and 16 languages. Works with Nova and Lawnchair. EUR 1,99 one time, no ads."
     t = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", t, count=1)
     for k in ("og:title", "twitter:title"):
         t = set_meta(t, k, title)
     for k in ("description", "og:description", "twitter:description"):
         t = set_meta(t, k, desc)
     t = re.sub(r'("description": ")(?:\d+ )?Android icon packs by Mortek[^"]*"', lambda m: m.group(1) + desc.replace('"', "'") + '"', t, count=1)
-    t = t.replace("<b>3,250+</b> icons per pack", "<b>3,100+</b> icons per pack").replace("3,250+ icons each", "3,100+ icons each")
+    t = current_claims(t)
     # cards -> family sections
     cards = {}
     for m in re.finditer(ip_common.CARD_RE, t, re.S):
@@ -547,7 +544,7 @@ def hub_pass():
 def other_pass():
     p = "posts-src/blog_cards.html"
     t = o = rd(p)
-    save(p, o, fix_count(t, "3,200+"))
+    save(p, o, fix_count(t, "3,300+"))
     p = "blog.html"
     t = o = rd(p)
     title = "Blog: Android Icon Pack Guides, Game Tips and Books | Mortek"
