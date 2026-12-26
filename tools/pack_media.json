@@ -3237,8 +3237,8 @@
  },
  "hazardgrade": {
   "banner": {
-   "file": "banner-5067ef53.webp",
-   "src": "5067ef53"
+   "file": "banner-5dcfd664.webp",
+   "src": "5dcfd664"
   },
   "icon": {
    "file": "icon.webp",
@@ -3277,24 +3277,24 @@
    "src": "6b56b04a"
   },
   "shot-hero": {
-   "file": "shots/home-540.webp",
-   "src": "7d709cc2"
+   "file": "shots/hero-c640445f.webp",
+   "src": "c640445f"
   },
   "shot-request": {
    "file": "shots/request-540.webp",
-   "src": "16c77ee6"
+   "src": "55f0db66"
   },
   "shot-screen": {
-   "file": "shots/before-after-540.webp",
-   "src": "27d935b1"
+   "file": "shots/screen-c28648ae.webp",
+   "src": "c28648ae"
   },
   "shot-search": {
-   "file": "shots/search-112ab899.webp",
-   "src": "112ab899"
+   "file": "shots/search-79d2914f.webp",
+   "src": "79d2914f"
   },
   "shot-wall": {
-   "file": "shots/wall-5067ef53.webp",
-   "src": "5067ef53"
+   "file": "shots/wall-5dcfd664.webp",
+   "src": "5dcfd664"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
