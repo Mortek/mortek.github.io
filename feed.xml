@@ -1547,14 +1547,6 @@
     <description>Ivory Instrument: 3,200+ icons moulded in matte ivory like hardware, each with a single orange control.</description>
   </item>
 
-  <item>
-    <title>Pinned Up on a Light Box: The Radiograph Icon Pack Story</title>
-    <link>https://mortek.github.io/blog/radiograph-x-ray-icon-pack-story.html</link>
-    <guid>https://mortek.github.io/blog/radiograph-x-ray-icon-pack-story.html</guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    <description>Radiograph: 3,200+ see-through X ray film icons with glowing walls, rings and ribs on three film tiles.</description>
-  </item>
-
   <!-- /ICON-PACK-POSTS -->
   <!-- PACK-EXTRA-POSTS -->
   <item>
@@ -3662,6 +3654,14 @@
   </item>
 
   <item>
+    <title>Pinned Up on a Light Box: The Radiograph Icon Pack Story</title>
+    <link>https://mortek.github.io/blog/radiograph-x-ray-icon-pack-story.html</link>
+    <guid>https://mortek.github.io/blog/radiograph-x-ray-icon-pack-story.html</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <description>The making of Radiograph, the X ray film icon pack: 3,200+ see-through symbols with glowing walls, rings and ribs, now on Google Play.</description>
+  </item>
+
+  <item>
     <title>A Small Dry Garden in Your Pocket: The Raked Sand Icon Pack Story</title>
     <link>https://mortek.github.io/blog/raked-sand-zen-stone-icon-pack-story.html</link>
     <guid>https://mortek.github.io/blog/raked-sand-zen-stone-icon-pack-story.html</guid>
@@ -4867,6 +4867,38 @@
     <guid>https://mortek.github.io/blog/vaporwave-who-the-neon-look-suits.html</guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <description>Should you choose the Vaporwave icon pack? Questions on style, wallpaper, logos, launcher support, coverage and price to help you decide.</description>
+  </item>
+
+  <item>
+    <title>Is Radiograph for You? Its Strengths and Its Limits</title>
+    <link>https://mortek.github.io/blog/radiograph-honest-look-strengths-limits.html</link>
+    <guid>https://mortek.github.io/blog/radiograph-honest-look-strengths-limits.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <description>An honest look at the Radiograph icon pack from its maker: where the X ray film style works, where it struggles, what it costs and who should skip it.</description>
+  </item>
+
+  <item>
+    <title>Six Light Box Layouts to Try With Radiograph Icons</title>
+    <link>https://mortek.github.io/blog/radiograph-light-box-layout-ideas.html</link>
+    <guid>https://mortek.github.io/blog/radiograph-light-box-layout-ideas.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Six home screen layout ideas for the Radiograph icon pack: one-tint pages, contact sheets, a quiet dock, scene wallpapers and tidy folders.</description>
+  </item>
+
+  <item>
+    <title>Apps Without a Radiograph Drawing: Film Tiles and Requests</title>
+    <link>https://mortek.github.io/blog/radiograph-missing-icons-film-tile-requests.html</link>
+    <guid>https://mortek.github.io/blog/radiograph-missing-icons-film-tile-requests.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <description>What Radiograph does with apps it has not drawn: the fallback film tile, launcher support, manual swaps and exactly what an icon request sends.</description>
+  </item>
+
+  <item>
+    <title>Setting Up Radiograph: A First Evening With the Film Icons</title>
+    <link>https://mortek.github.io/blog/radiograph-setup-first-evening-guide.html</link>
+    <guid>https://mortek.github.io/blog/radiograph-setup-first-evening-guide.html</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    <description>Set up the Radiograph X ray icon pack on Android: check your launcher, press Apply, search by name or colour, pick a wallpaper and send requests.</description>
   </item>
 
   <!-- /PACK-EXTRA-POSTS -->

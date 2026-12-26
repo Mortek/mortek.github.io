@@ -146,6 +146,9 @@ PHRASES = {
     "fluiddreams": "liquid drop icons on flowing colour",
     "shinebright": "white gloss icons on candy lacquer",
     "cozyworld": "puffy matte icons on cushion tiles",
+    # listings rewritten 2026-12-26 open with a keyword line, not a noun phrase
+    "radiograph": "see-through X ray film icons",
+    "ivoryinstrument": "ivory plastic icons with knurled dials and one orange key",
 }
 
 
