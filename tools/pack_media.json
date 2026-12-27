@@ -1,8 +1,8 @@
 {
  "atomiclounge": {
   "banner": {
-   "file": "banner-daae1603.webp",
-   "src": "daae1603"
+   "file": "banner-6c7848a4.webp",
+   "src": "6c7848a4"
   },
   "icon": {
    "file": "icon.webp",
@@ -57,8 +57,8 @@
    "src": "68a2ab67"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "daae1603"
+   "file": "shots/wall-6c7848a4.webp",
+   "src": "6c7848a4"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -67,8 +67,8 @@
  },
  "axolotl": {
   "banner": {
-   "file": "banner-71d71716.webp",
-   "src": "71d71716"
+   "file": "banner-d53904ea.webp",
+   "src": "d53904ea"
   },
   "icon": {
    "file": "icon-2bc8b53a.webp",
@@ -123,8 +123,8 @@
    "src": "f8f95dbe"
   },
   "shot-wall": {
-   "file": "shots/wall-71d71716.webp",
-   "src": "71d71716"
+   "file": "shots/wall-d53904ea.webp",
+   "src": "d53904ea"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-b03b92f6.webp",
@@ -133,8 +133,8 @@
  },
  "balloon": {
   "banner": {
-   "file": "banner-67253a2a.webp",
-   "src": "67253a2a"
+   "file": "banner-4795e6f6.webp",
+   "src": "4795e6f6"
   },
   "icon": {
    "file": "icon-cd6bf552.webp",
@@ -189,8 +189,8 @@
    "src": "d1035ee6"
   },
   "shot-wall": {
-   "file": "shots/wall-67253a2a.webp",
-   "src": "67253a2a"
+   "file": "shots/wall-4795e6f6.webp",
+   "src": "4795e6f6"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-879fd24c.webp",
@@ -199,8 +199,8 @@
  },
  "boba": {
   "banner": {
-   "file": "banner-a682117f.webp",
-   "src": "a682117f"
+   "file": "banner-3ff0ed73.webp",
+   "src": "3ff0ed73"
   },
   "icon": {
    "file": "icon-39938c6e.webp",
@@ -255,8 +255,8 @@
    "src": "479080ac"
   },
   "shot-wall": {
-   "file": "shots/wall-a682117f.webp",
-   "src": "a682117f"
+   "file": "shots/wall-3ff0ed73.webp",
+   "src": "3ff0ed73"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-8f9f2cd3.webp",
@@ -265,8 +265,8 @@
  },
  "cactuspals": {
   "banner": {
-   "file": "banner-0ec7a6d9.webp",
-   "src": "0ec7a6d9"
+   "file": "banner-b3c0f319.webp",
+   "src": "b3c0f319"
   },
   "icon": {
    "file": "icon.webp",
@@ -321,8 +321,8 @@
    "src": "16365be4"
   },
   "shot-wall": {
-   "file": "shots/wall-0ec7a6d9.webp",
-   "src": "0ec7a6d9"
+   "file": "shots/wall-b3c0f319.webp",
+   "src": "b3c0f319"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-207446c1.webp",
@@ -393,8 +393,8 @@
  },
  "capybara": {
   "banner": {
-   "file": "banner-07efaacb.webp",
-   "src": "07efaacb"
+   "file": "banner-9274aa20.webp",
+   "src": "9274aa20"
   },
   "icon": {
    "file": "icon-a94b1b7f.webp",
@@ -449,8 +449,8 @@
    "src": "ba858689"
   },
   "shot-wall": {
-   "file": "shots/wall-07efaacb.webp",
-   "src": "07efaacb"
+   "file": "shots/wall-9274aa20.webp",
+   "src": "9274aa20"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-8eb66bf5.webp",
@@ -521,8 +521,8 @@
  },
  "catcafe": {
   "banner": {
-   "file": "banner-fec211ab.webp",
-   "src": "fec211ab"
+   "file": "banner-d7425bf9.webp",
+   "src": "d7425bf9"
   },
   "icon": {
    "file": "icon-6071d6af.webp",
@@ -577,8 +577,8 @@
    "src": "81a2e1f9"
   },
   "shot-wall": {
-   "file": "shots/wall-fec211ab.webp",
-   "src": "fec211ab"
+   "file": "shots/wall-d7425bf9.webp",
+   "src": "d7425bf9"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-5db8539d.webp",
@@ -587,8 +587,8 @@
  },
  "ceramic": {
   "banner": {
-   "file": "banner-5a75cda1.webp",
-   "src": "5a75cda1"
+   "file": "banner-71ae50c8.webp",
+   "src": "71ae50c8"
   },
   "icon": {
    "file": "icon-4f8531c5.webp",
@@ -643,8 +643,8 @@
    "src": "da0a3519"
   },
   "shot-wall": {
-   "file": "shots/wall-5a75cda1.webp",
-   "src": "5a75cda1"
+   "file": "shots/wall-71ae50c8.webp",
+   "src": "71ae50c8"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-cbb31000.webp",
@@ -653,8 +653,8 @@
  },
  "chalk": {
   "banner": {
-   "file": "banner-d131f3e2.webp",
-   "src": "d131f3e2"
+   "file": "banner-59237464.webp",
+   "src": "59237464"
   },
   "icon": {
    "file": "icon-089ffd5d.webp",
@@ -709,8 +709,8 @@
    "src": "1cec47aa"
   },
   "shot-wall": {
-   "file": "shots/wall-d131f3e2.webp",
-   "src": "d131f3e2"
+   "file": "shots/wall-59237464.webp",
+   "src": "59237464"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-e7f9c229.webp",
@@ -719,8 +719,8 @@
  },
  "chibiastronauts": {
   "banner": {
-   "file": "banner-167fefb2.webp",
-   "src": "167fefb2"
+   "file": "banner-0b74ffe3.webp",
+   "src": "0b74ffe3"
   },
   "icon": {
    "file": "icon.webp",
@@ -775,8 +775,8 @@
    "src": "764fec41"
   },
   "shot-wall": {
-   "file": "shots/wall-167fefb2.webp",
-   "src": "167fefb2"
+   "file": "shots/wall-0b74ffe3.webp",
+   "src": "0b74ffe3"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-216a62fd.webp",
@@ -785,8 +785,8 @@
  },
  "chibiidolband": {
   "banner": {
-   "file": "banner-697a764c.webp",
-   "src": "697a764c"
+   "file": "banner-22cf6b0f.webp",
+   "src": "22cf6b0f"
   },
   "icon": {
    "file": "icon.webp",
@@ -841,8 +841,8 @@
    "src": "3f013f25"
   },
   "shot-wall": {
-   "file": "shots/wall-697a764c.webp",
-   "src": "697a764c"
+   "file": "shots/wall-22cf6b0f.webp",
+   "src": "22cf6b0f"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-3a6aa878.webp",
@@ -851,8 +851,8 @@
  },
  "chibiknights": {
   "banner": {
-   "file": "banner-b1fbefbc.webp",
-   "src": "b1fbefbc"
+   "file": "banner-02f87b4f.webp",
+   "src": "02f87b4f"
   },
   "icon": {
    "file": "icon.webp",
@@ -907,8 +907,8 @@
    "src": "8398d4d3"
   },
   "shot-wall": {
-   "file": "shots/wall-b1fbefbc.webp",
-   "src": "b1fbefbc"
+   "file": "shots/wall-02f87b4f.webp",
+   "src": "02f87b4f"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-d044cea4.webp",
@@ -917,8 +917,8 @@
  },
  "chibimecha": {
   "banner": {
-   "file": "banner-86db2429.webp",
-   "src": "86db2429"
+   "file": "banner-62d18966.webp",
+   "src": "62d18966"
   },
   "icon": {
    "file": "icon.webp",
@@ -973,8 +973,8 @@
    "src": "48bc8fbc"
   },
   "shot-wall": {
-   "file": "shots/wall-86db2429.webp",
-   "src": "86db2429"
+   "file": "shots/wall-62d18966.webp",
+   "src": "62d18966"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-ac995e60.webp",
@@ -983,8 +983,8 @@
  },
  "chibiwitches": {
   "banner": {
-   "file": "banner-9f5c659d.webp",
-   "src": "9f5c659d"
+   "file": "banner-067dbd31.webp",
+   "src": "067dbd31"
   },
   "icon": {
    "file": "icon.webp",
@@ -1039,8 +1039,8 @@
    "src": "94ac109a"
   },
   "shot-wall": {
-   "file": "shots/wall-9f5c659d.webp",
-   "src": "9f5c659d"
+   "file": "shots/wall-067dbd31.webp",
+   "src": "067dbd31"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-38cabcef.webp",
@@ -1049,8 +1049,8 @@
  },
  "chrome": {
   "banner": {
-   "file": "banner-50245192.webp",
-   "src": "50245192"
+   "file": "banner-21fac325.webp",
+   "src": "21fac325"
   },
   "icon": {
    "file": "icon-3464b099.webp",
@@ -1105,8 +1105,8 @@
    "src": "061fa3a2"
   },
   "shot-wall": {
-   "file": "shots/wall-50245192.webp",
-   "src": "50245192"
+   "file": "shots/wall-21fac325.webp",
+   "src": "21fac325"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-96e2ddf7.webp",
@@ -1115,8 +1115,8 @@
  },
  "circuit": {
   "banner": {
-   "file": "banner-5ec8373c.webp",
-   "src": "5ec8373c"
+   "file": "banner-f31f3886.webp",
+   "src": "f31f3886"
   },
   "icon": {
    "file": "icon-20c2ae6c.webp",
@@ -1171,8 +1171,8 @@
    "src": "9d371e50"
   },
   "shot-wall": {
-   "file": "shots/wall-5ec8373c.webp",
-   "src": "5ec8373c"
+   "file": "shots/wall-f31f3886.webp",
+   "src": "f31f3886"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-15523bf7.webp",
@@ -1181,8 +1181,8 @@
  },
  "clay": {
   "banner": {
-   "file": "banner-a4743f00.webp",
-   "src": "a4743f00"
+   "file": "banner-0516a7ab.webp",
+   "src": "0516a7ab"
   },
   "icon": {
    "file": "icon-2b8c3d20.webp",
@@ -1237,8 +1237,8 @@
    "src": "66821043"
   },
   "shot-wall": {
-   "file": "shots/wall-a4743f00.webp",
-   "src": "a4743f00"
+   "file": "shots/wall-0516a7ab.webp",
+   "src": "0516a7ab"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-f46c474a.webp",
@@ -1309,8 +1309,8 @@
  },
  "cloudpets": {
   "banner": {
-   "file": "banner-e91f9293.webp",
-   "src": "e91f9293"
+   "file": "banner-991e0802.webp",
+   "src": "991e0802"
   },
   "icon": {
    "file": "icon-c912be60.webp",
@@ -1365,8 +1365,8 @@
    "src": "6cf2395b"
   },
   "shot-wall": {
-   "file": "shots/wall-e91f9293.webp",
-   "src": "e91f9293"
+   "file": "shots/wall-991e0802.webp",
+   "src": "991e0802"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-f4c255ea.webp",
@@ -1437,8 +1437,8 @@
  },
  "cozyisland": {
   "banner": {
-   "file": "banner-ee514fe5.webp",
-   "src": "ee514fe5"
+   "file": "banner-0ff26a56.webp",
+   "src": "0ff26a56"
   },
   "icon": {
    "file": "icon-bd44a211.webp",
@@ -1493,8 +1493,8 @@
    "src": "bf803773"
   },
   "shot-wall": {
-   "file": "shots/wall-ee514fe5.webp",
-   "src": "ee514fe5"
+   "file": "shots/wall-0ff26a56.webp",
+   "src": "0ff26a56"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-44612c8b.webp",
@@ -1565,8 +1565,8 @@
  },
  "critters": {
   "banner": {
-   "file": "banner-0b03bcef.webp",
-   "src": "0b03bcef"
+   "file": "banner-b52c9f4a.webp",
+   "src": "b52c9f4a"
   },
   "icon": {
    "file": "icon-aa944e7b.webp",
@@ -1621,8 +1621,8 @@
    "src": "84f8a1fa"
   },
   "shot-wall": {
-   "file": "shots/wall-0b03bcef.webp",
-   "src": "0b03bcef"
+   "file": "shots/wall-b52c9f4a.webp",
+   "src": "b52c9f4a"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-3dcaebb5.webp",
@@ -1755,8 +1755,8 @@
  },
  "darkacademia": {
   "banner": {
-   "file": "banner-3014db4b.webp",
-   "src": "3014db4b"
+   "file": "banner-214b1b96.webp",
+   "src": "214b1b96"
   },
   "icon": {
    "file": "icon.webp",
@@ -1811,8 +1811,8 @@
    "src": "76c83f3e"
   },
   "shot-wall": {
-   "file": "shots/wall-3014db4b.webp",
-   "src": "3014db4b"
+   "file": "shots/wall-214b1b96.webp",
+   "src": "214b1b96"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-a7618c20.webp",
@@ -1883,8 +1883,8 @@
  },
  "datum": {
   "banner": {
-   "file": "banner-4cb5d996.webp",
-   "src": "4cb5d996"
+   "file": "banner-4e03fdd8.webp",
+   "src": "4e03fdd8"
   },
   "icon": {
    "file": "icon.webp",
@@ -1939,8 +1939,8 @@
    "src": "9c6ed7f3"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "4cb5d996"
+   "file": "shots/wall-4e03fdd8.webp",
+   "src": "4e03fdd8"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -1949,8 +1949,8 @@
  },
  "decofan": {
   "banner": {
-   "file": "banner-25561efa.webp",
-   "src": "25561efa"
+   "file": "banner-8f9e5ab1.webp",
+   "src": "8f9e5ab1"
   },
   "icon": {
    "file": "icon.webp",
@@ -2005,8 +2005,8 @@
    "src": "c24e4c3b"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "25561efa"
+   "file": "shots/wall-8f9e5ab1.webp",
+   "src": "8f9e5ab1"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -2077,8 +2077,8 @@
  },
  "deepsea": {
   "banner": {
-   "file": "banner-476e5fa3.webp",
-   "src": "476e5fa3"
+   "file": "banner-c663098e.webp",
+   "src": "c663098e"
   },
   "icon": {
    "file": "icon.webp",
@@ -2133,8 +2133,8 @@
    "src": "a7b5a895"
   },
   "shot-wall": {
-   "file": "shots/wall-476e5fa3.webp",
-   "src": "476e5fa3"
+   "file": "shots/wall-c663098e.webp",
+   "src": "c663098e"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-17e12b4f.webp",
@@ -2143,8 +2143,8 @@
  },
  "diamondcut": {
   "banner": {
-   "file": "banner-cdeddf6b.webp",
-   "src": "cdeddf6b"
+   "file": "banner-77ca404c.webp",
+   "src": "77ca404c"
   },
   "icon": {
    "file": "icon.webp",
@@ -2199,8 +2199,8 @@
    "src": "7edead57"
   },
   "shot-wall": {
-   "file": "shots/wall-cdeddf6b.webp",
-   "src": "cdeddf6b"
+   "file": "shots/wall-77ca404c.webp",
+   "src": "77ca404c"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-593721cd.webp",
@@ -2209,8 +2209,8 @@
  },
  "dinos": {
   "banner": {
-   "file": "banner-73064f34.webp",
-   "src": "73064f34"
+   "file": "banner-4bbc1e08.webp",
+   "src": "4bbc1e08"
   },
   "icon": {
    "file": "icon-3e3b97a1.webp",
@@ -2265,8 +2265,8 @@
    "src": "0badd467"
   },
   "shot-wall": {
-   "file": "shots/wall-73064f34.webp",
-   "src": "73064f34"
+   "file": "shots/wall-4bbc1e08.webp",
+   "src": "4bbc1e08"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-bcbad9bf.webp",
@@ -2275,8 +2275,8 @@
  },
  "dragons": {
   "banner": {
-   "file": "banner-01e522a7.webp",
-   "src": "01e522a7"
+   "file": "banner-5083871c.webp",
+   "src": "5083871c"
   },
   "icon": {
    "file": "icon-19569bf9.webp",
@@ -2331,8 +2331,8 @@
    "src": "bb1128b2"
   },
   "shot-wall": {
-   "file": "shots/wall-01e522a7.webp",
-   "src": "01e522a7"
+   "file": "shots/wall-5083871c.webp",
+   "src": "5083871c"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-7af2912b.webp",
@@ -2589,8 +2589,8 @@
  },
  "frosted": {
   "banner": {
-   "file": "banner-d2dc093d.webp",
-   "src": "d2dc093d"
+   "file": "banner-8e3e375b.webp",
+   "src": "8e3e375b"
   },
   "icon": {
    "file": "icon-94edd05a.webp",
@@ -2645,8 +2645,8 @@
    "src": "f19b2e1a"
   },
   "shot-wall": {
-   "file": "shots/wall-d2dc093d.webp",
-   "src": "d2dc093d"
+   "file": "shots/wall-8e3e375b.webp",
+   "src": "8e3e375b"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-28655cb4.webp",
@@ -2717,8 +2717,8 @@
  },
  "fruitfaces": {
   "banner": {
-   "file": "banner-71ad4756.webp",
-   "src": "71ad4756"
+   "file": "banner-8b7f825a.webp",
+   "src": "8b7f825a"
   },
   "icon": {
    "file": "icon.webp",
@@ -2773,8 +2773,8 @@
    "src": "ecf74376"
   },
   "shot-wall": {
-   "file": "shots/wall-71ad4756.webp",
-   "src": "71ad4756"
+   "file": "shots/wall-8b7f825a.webp",
+   "src": "8b7f825a"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-a334a11b.webp",
@@ -2783,8 +2783,8 @@
  },
  "frutiger": {
   "banner": {
-   "file": "banner-2b196933.webp",
-   "src": "2b196933"
+   "file": "banner-c278d9b8.webp",
+   "src": "c278d9b8"
   },
   "icon": {
    "file": "icon.webp",
@@ -2839,8 +2839,8 @@
    "src": "c525a889"
   },
   "shot-wall": {
-   "file": "shots/wall-2b196933.webp",
-   "src": "2b196933"
+   "file": "shots/wall-c278d9b8.webp",
+   "src": "c278d9b8"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-fd789555.webp",
@@ -2849,8 +2849,8 @@
  },
  "gems": {
   "banner": {
-   "file": "banner-3fb51fb5.webp",
-   "src": "3fb51fb5"
+   "file": "banner-1a59ca14.webp",
+   "src": "1a59ca14"
   },
   "icon": {
    "file": "icon-16ec53ad.webp",
@@ -2905,8 +2905,8 @@
    "src": "828148e5"
   },
   "shot-wall": {
-   "file": "shots/wall-3fb51fb5.webp",
-   "src": "3fb51fb5"
+   "file": "shots/wall-1a59ca14.webp",
+   "src": "1a59ca14"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-824f5ceb.webp",
@@ -2915,8 +2915,8 @@
  },
  "gilded": {
   "banner": {
-   "file": "banner-b9229823.webp",
-   "src": "b9229823"
+   "file": "banner-d807e33a.webp",
+   "src": "d807e33a"
   },
   "icon": {
    "file": "icon-5eb04087.webp",
@@ -2971,8 +2971,8 @@
    "src": "d759c6c0"
   },
   "shot-wall": {
-   "file": "shots/wall-b9229823.webp",
-   "src": "b9229823"
+   "file": "shots/wall-d807e33a.webp",
+   "src": "d807e33a"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-101667a7.webp",
@@ -2981,8 +2981,8 @@
  },
  "goldbullion": {
   "banner": {
-   "file": "banner-9797f676.webp",
-   "src": "9797f676"
+   "file": "banner-8c8a6148.webp",
+   "src": "8c8a6148"
   },
   "icon": {
    "file": "icon.webp",
@@ -3037,8 +3037,8 @@
    "src": "12279330"
   },
   "shot-wall": {
-   "file": "shots/wall-9797f676.webp",
-   "src": "9797f676"
+   "file": "shots/wall-8c8a6148.webp",
+   "src": "8c8a6148"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-938568ce.webp",
@@ -3109,8 +3109,8 @@
  },
  "gummy": {
   "banner": {
-   "file": "banner-c1d5cbe9.webp",
-   "src": "c1d5cbe9"
+   "file": "banner-f42096c3.webp",
+   "src": "f42096c3"
   },
   "icon": {
    "file": "icon-f9959d4a.webp",
@@ -3165,8 +3165,8 @@
    "src": "52af3e63"
   },
   "shot-wall": {
-   "file": "shots/wall-c1d5cbe9.webp",
-   "src": "c1d5cbe9"
+   "file": "shots/wall-f42096c3.webp",
+   "src": "f42096c3"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-f7894923.webp",
@@ -3303,8 +3303,8 @@
  },
  "heatsignature": {
   "banner": {
-   "file": "banner-0c4c54c8.webp",
-   "src": "0c4c54c8"
+   "file": "banner-5cb175ec.webp",
+   "src": "5cb175ec"
   },
   "icon": {
    "file": "icon.webp",
@@ -3359,8 +3359,8 @@
    "src": "9cc6eb15"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "0c4c54c8"
+   "file": "shots/wall-5cb175ec.webp",
+   "src": "5cb175ec"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -3369,8 +3369,8 @@
  },
  "hologram": {
   "banner": {
-   "file": "banner-0be8818b.webp",
-   "src": "0be8818b"
+   "file": "banner-f3dc5b3e.webp",
+   "src": "f3dc5b3e"
   },
   "icon": {
    "file": "icon-5c92fcd8.webp",
@@ -3425,8 +3425,8 @@
    "src": "bf8acc10"
   },
   "shot-wall": {
-   "file": "shots/wall-0be8818b.webp",
-   "src": "0be8818b"
+   "file": "shots/wall-f3dc5b3e.webp",
+   "src": "f3dc5b3e"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-cf2a5c88.webp",
@@ -3435,8 +3435,8 @@
  },
  "inkwash": {
   "banner": {
-   "file": "banner-6bbdf6ba.webp",
-   "src": "6bbdf6ba"
+   "file": "banner-781e79a9.webp",
+   "src": "781e79a9"
   },
   "icon": {
    "file": "icon.webp",
@@ -3491,8 +3491,8 @@
    "src": "646458f0"
   },
   "shot-wall": {
-   "file": "shots/wall-6bbdf6ba.webp",
-   "src": "6bbdf6ba"
+   "file": "shots/wall-781e79a9.webp",
+   "src": "781e79a9"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-f0ad39ea.webp",
@@ -3501,8 +3501,8 @@
  },
  "intaglio": {
   "banner": {
-   "file": "banner-5999e0bb.webp",
-   "src": "5999e0bb"
+   "file": "banner-37737aa2.webp",
+   "src": "37737aa2"
   },
   "icon": {
    "file": "icon.webp",
@@ -3557,8 +3557,8 @@
    "src": "55772868"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "5999e0bb"
+   "file": "shots/wall-37737aa2.webp",
+   "src": "37737aa2"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -3633,8 +3633,8 @@
  },
  "japandi": {
   "banner": {
-   "file": "banner-81ef8f06.webp",
-   "src": "81ef8f06"
+   "file": "banner-1870b699.webp",
+   "src": "1870b699"
   },
   "icon": {
    "file": "icon-bd4ac4f7.webp",
@@ -3689,8 +3689,8 @@
    "src": "68a1aad1"
   },
   "shot-wall": {
-   "file": "shots/wall-81ef8f06.webp",
-   "src": "81ef8f06"
+   "file": "shots/wall-1870b699.webp",
+   "src": "1870b699"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-b24dd710.webp",
@@ -3699,8 +3699,8 @@
  },
  "kawaii": {
   "banner": {
-   "file": "banner-a9617edc.webp",
-   "src": "a9617edc"
+   "file": "banner-27600d82.webp",
+   "src": "27600d82"
   },
   "icon": {
    "file": "icon-a4f409cb.webp",
@@ -3755,8 +3755,8 @@
    "src": "a45e54b2"
   },
   "shot-wall": {
-   "file": "shots/wall-a9617edc.webp",
-   "src": "a9617edc"
+   "file": "shots/wall-27600d82.webp",
+   "src": "27600d82"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-3adc679d.webp",
@@ -3765,8 +3765,8 @@
  },
  "kitchenfriends": {
   "banner": {
-   "file": "banner-f3efa343.webp",
-   "src": "f3efa343"
+   "file": "banner-86319138.webp",
+   "src": "86319138"
   },
   "icon": {
    "file": "icon.webp",
@@ -3821,8 +3821,8 @@
    "src": "a125ebd5"
   },
   "shot-wall": {
-   "file": "shots/wall-f3efa343.webp",
-   "src": "f3efa343"
+   "file": "shots/wall-86319138.webp",
+   "src": "86319138"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-ce6a75b3.webp",
@@ -3831,8 +3831,8 @@
  },
  "leather": {
   "banner": {
-   "file": "banner-5876b890.webp",
-   "src": "5876b890"
+   "file": "banner-16e52ba6.webp",
+   "src": "16e52ba6"
   },
   "icon": {
    "file": "icon-8a3e0569.webp",
@@ -3887,8 +3887,8 @@
    "src": "47846c5b"
   },
   "shot-wall": {
-   "file": "shots/wall-5876b890.webp",
-   "src": "5876b890"
+   "file": "shots/wall-16e52ba6.webp",
+   "src": "16e52ba6"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-31de6c58.webp",
@@ -3897,8 +3897,8 @@
  },
  "liquidglass": {
   "banner": {
-   "file": "banner-21f85297.webp",
-   "src": "21f85297"
+   "file": "banner-17e0e256.webp",
+   "src": "17e0e256"
   },
   "icon": {
    "file": "icon.webp",
@@ -3953,8 +3953,8 @@
    "src": "00a5afea"
   },
   "shot-wall": {
-   "file": "shots/wall-21f85297.webp",
-   "src": "21f85297"
+   "file": "shots/wall-17e0e256.webp",
+   "src": "17e0e256"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-04bddd57.webp",
@@ -3963,8 +3963,8 @@
  },
  "lofidesk": {
   "banner": {
-   "file": "banner-da377163.webp",
-   "src": "da377163"
+   "file": "banner-27a64fe1.webp",
+   "src": "27a64fe1"
   },
   "icon": {
    "file": "icon.webp",
@@ -4019,8 +4019,8 @@
    "src": "3db49378"
   },
   "shot-wall": {
-   "file": "shots/wall-da377163.webp",
-   "src": "da377163"
+   "file": "shots/wall-27a64fe1.webp",
+   "src": "27a64fe1"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-dbb8bc3f.webp",
@@ -4091,8 +4091,8 @@
  },
  "marquetry": {
   "banner": {
-   "file": "banner-095e7b60.webp",
-   "src": "095e7b60"
+   "file": "banner-b9b1ca26.webp",
+   "src": "b9b1ca26"
   },
   "icon": {
    "file": "icon-5408a7cf.webp",
@@ -4147,8 +4147,8 @@
    "src": "b3d9f6d2"
   },
   "shot-wall": {
-   "file": "shots/wall-095e7b60.webp",
-   "src": "095e7b60"
+   "file": "shots/wall-b9b1ca26.webp",
+   "src": "b9b1ca26"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-1df93fb9.webp",
@@ -4157,8 +4157,8 @@
  },
  "memphis80s": {
   "banner": {
-   "file": "banner-aaa9c0b4.webp",
-   "src": "aaa9c0b4"
+   "file": "banner-6be6ad3f.webp",
+   "src": "6be6ad3f"
   },
   "icon": {
    "file": "icon.webp",
@@ -4213,8 +4213,8 @@
    "src": "9d7b8369"
   },
   "shot-wall": {
-   "file": "shots/wall-aaa9c0b4.webp",
-   "src": "aaa9c0b4"
+   "file": "shots/wall-6be6ad3f.webp",
+   "src": "6be6ad3f"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-9fd2bbb3.webp",
@@ -4347,8 +4347,8 @@
  },
  "mochi": {
   "banner": {
-   "file": "banner-7225567c.webp",
-   "src": "7225567c"
+   "file": "banner-f3d0de7b.webp",
+   "src": "f3d0de7b"
   },
   "icon": {
    "file": "icon-d9ecab77.webp",
@@ -4403,8 +4403,8 @@
    "src": "4b0620bf"
   },
   "shot-wall": {
-   "file": "shots/wall-7225567c.webp",
-   "src": "7225567c"
+   "file": "shots/wall-f3d0de7b.webp",
+   "src": "f3d0de7b"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-cffcb9ad.webp",
@@ -4413,8 +4413,8 @@
  },
  "nebula": {
   "banner": {
-   "file": "banner-9357ed80.webp",
-   "src": "9357ed80"
+   "file": "banner-68770e8b.webp",
+   "src": "68770e8b"
   },
   "icon": {
    "file": "icon.webp",
@@ -4469,8 +4469,8 @@
    "src": "2b6419b9"
   },
   "shot-wall": {
-   "file": "shots/wall-9357ed80.webp",
-   "src": "9357ed80"
+   "file": "shots/wall-68770e8b.webp",
+   "src": "68770e8b"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-316d55ad.webp",
@@ -4479,8 +4479,8 @@
  },
  "neon": {
   "banner": {
-   "file": "banner-0f6e0190.webp",
-   "src": "0f6e0190"
+   "file": "banner-3ca42855.webp",
+   "src": "3ca42855"
   },
   "icon": {
    "file": "icon-5c0f2eea.webp",
@@ -4535,8 +4535,8 @@
    "src": "4c441cb7"
   },
   "shot-wall": {
-   "file": "shots/wall-0f6e0190.webp",
-   "src": "0f6e0190"
+   "file": "shots/wall-3ca42855.webp",
+   "src": "3ca42855"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-121f90b2.webp",
@@ -4607,8 +4607,8 @@
  },
  "neumorphic": {
   "banner": {
-   "file": "banner-69b92bc8.webp",
-   "src": "69b92bc8"
+   "file": "banner-a9417b6f.webp",
+   "src": "a9417b6f"
   },
   "icon": {
    "file": "icon.webp",
@@ -4663,8 +4663,8 @@
    "src": "431fc2e6"
   },
   "shot-wall": {
-   "file": "shots/wall-69b92bc8.webp",
-   "src": "69b92bc8"
+   "file": "shots/wall-a9417b6f.webp",
+   "src": "a9417b6f"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-eb491a38.webp",
@@ -4673,8 +4673,8 @@
  },
  "obsidianember": {
   "banner": {
-   "file": "banner-878ba815.webp",
-   "src": "878ba815"
+   "file": "banner-7ca4def0.webp",
+   "src": "7ca4def0"
   },
   "icon": {
    "file": "icon.webp",
@@ -4729,8 +4729,8 @@
    "src": "1c5c84e2"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "878ba815"
+   "file": "shots/wall-7ca4def0.webp",
+   "src": "7ca4def0"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -4739,8 +4739,8 @@
  },
  "ocean": {
   "banner": {
-   "file": "banner-f7a1176f.webp",
-   "src": "f7a1176f"
+   "file": "banner-d74fe8f4.webp",
+   "src": "d74fe8f4"
   },
   "icon": {
    "file": "icon-7be6f8b6.webp",
@@ -4795,8 +4795,8 @@
    "src": "1a0a680f"
   },
   "shot-wall": {
-   "file": "shots/wall-f7a1176f.webp",
-   "src": "f7a1176f"
+   "file": "shots/wall-d74fe8f4.webp",
+   "src": "d74fe8f4"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-aff0dae7.webp",
@@ -4805,8 +4805,8 @@
  },
  "opalpearl": {
   "banner": {
-   "file": "banner-0d3240ed.webp",
-   "src": "0d3240ed"
+   "file": "banner-143107d5.webp",
+   "src": "143107d5"
   },
   "icon": {
    "file": "icon.webp",
@@ -4861,8 +4861,8 @@
    "src": "6a1128ec"
   },
   "shot-wall": {
-   "file": "shots/wall-0d3240ed.webp",
-   "src": "0d3240ed"
+   "file": "shots/wall-143107d5.webp",
+   "src": "143107d5"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-79b74bfd.webp",
@@ -4871,8 +4871,8 @@
  },
  "origami": {
   "banner": {
-   "file": "banner-d1330bef.webp",
-   "src": "d1330bef"
+   "file": "banner-5a8b10fe.webp",
+   "src": "5a8b10fe"
   },
   "icon": {
    "file": "icon-4ba46ae3.webp",
@@ -4927,8 +4927,8 @@
    "src": "1c0955b6"
   },
   "shot-wall": {
-   "file": "shots/wall-d1330bef.webp",
-   "src": "d1330bef"
+   "file": "shots/wall-5a8b10fe.webp",
+   "src": "5a8b10fe"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-f903e1fc.webp",
@@ -4937,8 +4937,8 @@
  },
  "overspray": {
   "banner": {
-   "file": "banner-96225919.webp",
-   "src": "96225919"
+   "file": "banner-cecba35f.webp",
+   "src": "cecba35f"
   },
   "icon": {
    "file": "icon.webp",
@@ -4993,8 +4993,8 @@
    "src": "fe614168"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "96225919"
+   "file": "shots/wall-cecba35f.webp",
+   "src": "cecba35f"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -5003,8 +5003,8 @@
  },
  "papercut": {
   "banner": {
-   "file": "banner-7af77749.webp",
-   "src": "7af77749"
+   "file": "banner-abf9d524.webp",
+   "src": "abf9d524"
   },
   "icon": {
    "file": "icon-aa3de63d.webp",
@@ -5059,8 +5059,8 @@
    "src": "81308295"
   },
   "shot-wall": {
-   "file": "shots/wall-7af77749.webp",
-   "src": "7af77749"
+   "file": "shots/wall-abf9d524.webp",
+   "src": "abf9d524"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-40059586.webp",
@@ -5069,8 +5069,8 @@
  },
  "pixel": {
   "banner": {
-   "file": "banner-09ca0c29.webp",
-   "src": "09ca0c29"
+   "file": "banner-af58510d.webp",
+   "src": "af58510d"
   },
   "icon": {
    "file": "icon-36e5ea7b.webp",
@@ -5125,8 +5125,8 @@
    "src": "793a03cf"
   },
   "shot-wall": {
-   "file": "shots/wall-09ca0c29.webp",
-   "src": "09ca0c29"
+   "file": "shots/wall-af58510d.webp",
+   "src": "af58510d"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-7ae2379c.webp",
@@ -5135,8 +5135,8 @@
  },
  "planetatlas": {
   "banner": {
-   "file": "banner-9a1a50c2.webp",
-   "src": "9a1a50c2"
+   "file": "banner-d08898f3.webp",
+   "src": "d08898f3"
   },
   "icon": {
    "file": "icon.webp",
@@ -5191,8 +5191,8 @@
    "src": "f81b2411"
   },
   "shot-wall": {
-   "file": "shots/wall-9a1a50c2.webp",
-   "src": "9a1a50c2"
+   "file": "shots/wall-d08898f3.webp",
+   "src": "d08898f3"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-dc30e1c5.webp",
@@ -5263,8 +5263,8 @@
  },
  "platinum": {
   "banner": {
-   "file": "banner-d6949c15.webp",
-   "src": "d6949c15"
+   "file": "banner-cb05545a.webp",
+   "src": "cb05545a"
   },
   "icon": {
    "file": "icon.webp",
@@ -5319,8 +5319,8 @@
    "src": "0b525e6c"
   },
   "shot-wall": {
-   "file": "shots/wall-d6949c15.webp",
-   "src": "d6949c15"
+   "file": "shots/wall-cb05545a.webp",
+   "src": "cb05545a"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-dece95a0.webp",
@@ -5391,8 +5391,8 @@
  },
  "pups": {
   "banner": {
-   "file": "banner-01eda082.webp",
-   "src": "01eda082"
+   "file": "banner-4d52e0ec.webp",
+   "src": "4d52e0ec"
   },
   "icon": {
    "file": "icon-bebb159c.webp",
@@ -5447,8 +5447,8 @@
    "src": "6641f939"
   },
   "shot-wall": {
-   "file": "shots/wall-01eda082.webp",
-   "src": "01eda082"
+   "file": "shots/wall-4d52e0ec.webp",
+   "src": "4d52e0ec"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-6793d0e6.webp",
@@ -5519,8 +5519,8 @@
  },
  "radiograph": {
   "banner": {
-   "file": "banner-eab0339f.webp",
-   "src": "eab0339f"
+   "file": "banner-7d51a7cd.webp",
+   "src": "7d51a7cd"
   },
   "icon": {
    "file": "icon.webp",
@@ -5575,8 +5575,8 @@
    "src": "a862cec6"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "eab0339f"
+   "file": "shots/wall-7d51a7cd.webp",
+   "src": "7d51a7cd"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -5585,8 +5585,8 @@
  },
  "rakedsand": {
   "banner": {
-   "file": "banner-47a52c51.webp",
-   "src": "47a52c51"
+   "file": "banner-08d1b974.webp",
+   "src": "08d1b974"
   },
   "icon": {
    "file": "icon.webp",
@@ -5641,8 +5641,8 @@
    "src": "fcc08a8e"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "47a52c51"
+   "file": "shots/wall-08d1b974.webp",
+   "src": "08d1b974"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -5775,8 +5775,8 @@
  },
  "riverstone": {
   "banner": {
-   "file": "banner-6fb1acca.webp",
-   "src": "6fb1acca"
+   "file": "banner-d5d0e4d3.webp",
+   "src": "d5d0e4d3"
   },
   "icon": {
    "file": "icon.webp",
@@ -5831,8 +5831,8 @@
    "src": "80d6bbb7"
   },
   "shot-wall": {
-   "file": "shots/wall-6fb1acca.webp",
-   "src": "6fb1acca"
+   "file": "shots/wall-d5d0e4d3.webp",
+   "src": "d5d0e4d3"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -5841,8 +5841,8 @@
  },
  "robots": {
   "banner": {
-   "file": "banner-d9af2b3f.webp",
-   "src": "d9af2b3f"
+   "file": "banner-d2af64e3.webp",
+   "src": "d2af64e3"
   },
   "icon": {
    "file": "icon-6cc4555f.webp",
@@ -5897,8 +5897,8 @@
    "src": "3e143568"
   },
   "shot-wall": {
-   "file": "shots/wall-d9af2b3f.webp",
-   "src": "d9af2b3f"
+   "file": "shots/wall-d2af64e3.webp",
+   "src": "d2af64e3"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-061613c6.webp",
@@ -5907,8 +5907,8 @@
  },
  "sakura": {
   "banner": {
-   "file": "banner-6816e2a0.webp",
-   "src": "6816e2a0"
+   "file": "banner-b41ab751.webp",
+   "src": "b41ab751"
   },
   "icon": {
    "file": "icon.webp",
@@ -5963,8 +5963,8 @@
    "src": "55c34d4d"
   },
   "shot-wall": {
-   "file": "shots/wall-6816e2a0.webp",
-   "src": "6816e2a0"
+   "file": "shots/wall-b41ab751.webp",
+   "src": "b41ab751"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-3dc75a2e.webp",
@@ -5973,8 +5973,8 @@
  },
  "sealwax": {
   "banner": {
-   "file": "banner-9cb581db.webp",
-   "src": "9cb581db"
+   "file": "banner-e9605581.webp",
+   "src": "e9605581"
   },
   "icon": {
    "file": "icon.webp",
@@ -6029,8 +6029,8 @@
    "src": "40da17c7"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "9cb581db"
+   "file": "shots/wall-e9605581.webp",
+   "src": "e9605581"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -6163,8 +6163,8 @@
  },
  "singlestroke": {
   "banner": {
-   "file": "banner-c032e534.webp",
-   "src": "c032e534"
+   "file": "banner-70b3f2de.webp",
+   "src": "70b3f2de"
   },
   "icon": {
    "file": "icon.webp",
@@ -6219,8 +6219,8 @@
    "src": "f719aeb3"
   },
   "shot-wall": {
-   "file": "shots/wall-c032e534.webp",
-   "src": "c032e534"
+   "file": "shots/wall-70b3f2de.webp",
+   "src": "70b3f2de"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -6229,8 +6229,8 @@
  },
  "skyisland": {
   "banner": {
-   "file": "banner-996f414c.webp",
-   "src": "996f414c"
+   "file": "banner-055284a4.webp",
+   "src": "055284a4"
   },
   "icon": {
    "file": "icon.webp",
@@ -6285,8 +6285,8 @@
    "src": "957def13"
   },
   "shot-wall": {
-   "file": "shots/wall-996f414c.webp",
-   "src": "996f414c"
+   "file": "shots/wall-055284a4.webp",
+   "src": "055284a4"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-da8aa7ba.webp",
@@ -6295,8 +6295,8 @@
  },
  "slowmelt": {
   "banner": {
-   "file": "banner-75336c4d.webp",
-   "src": "75336c4d"
+   "file": "banner-d822dbac.webp",
+   "src": "d822dbac"
   },
   "icon": {
    "file": "icon.webp",
@@ -6351,8 +6351,8 @@
    "src": "abd1d0ae"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "75336c4d"
+   "file": "shots/wall-d822dbac.webp",
+   "src": "d822dbac"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -6423,8 +6423,8 @@
  },
  "spellbook": {
   "banner": {
-   "file": "banner-a4b2efe5.webp",
-   "src": "a4b2efe5"
+   "file": "banner-5d2d6ba0.webp",
+   "src": "5d2d6ba0"
   },
   "icon": {
    "file": "icon-27d8b6a8.webp",
@@ -6479,8 +6479,8 @@
    "src": "e91ffdd2"
   },
   "shot-wall": {
-   "file": "shots/wall-a4b2efe5.webp",
-   "src": "a4b2efe5"
+   "file": "shots/wall-5d2d6ba0.webp",
+   "src": "5d2d6ba0"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-5304aecb.webp",
@@ -6489,8 +6489,8 @@
  },
  "stained": {
   "banner": {
-   "file": "banner-e8427075.webp",
-   "src": "e8427075"
+   "file": "banner-643516d5.webp",
+   "src": "643516d5"
   },
   "icon": {
    "file": "icon-7acc65af.webp",
@@ -6545,8 +6545,8 @@
    "src": "3c3c4263"
   },
   "shot-wall": {
-   "file": "shots/wall-e8427075.webp",
-   "src": "e8427075"
+   "file": "shots/wall-643516d5.webp",
+   "src": "643516d5"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-f8ebbe17.webp",
@@ -6555,8 +6555,8 @@
  },
  "sterling": {
   "banner": {
-   "file": "banner-42082fb3.webp",
-   "src": "42082fb3"
+   "file": "banner-62290bd0.webp",
+   "src": "62290bd0"
   },
   "icon": {
    "file": "icon.webp",
@@ -6611,8 +6611,8 @@
    "src": "e14d6a7a"
   },
   "shot-wall": {
-   "file": "shots/wall-42082fb3.webp",
-   "src": "42082fb3"
+   "file": "shots/wall-62290bd0.webp",
+   "src": "62290bd0"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-8e02fc26.webp",
@@ -6621,8 +6621,8 @@
  },
  "stickers": {
   "banner": {
-   "file": "banner-902f1145.webp",
-   "src": "902f1145"
+   "file": "banner-8a363276.webp",
+   "src": "8a363276"
   },
   "icon": {
    "file": "icon-bca4cb16.webp",
@@ -6677,8 +6677,8 @@
    "src": "3e64455c"
   },
   "shot-wall": {
-   "file": "shots/wall-902f1145.webp",
-   "src": "902f1145"
+   "file": "shots/wall-8a363276.webp",
+   "src": "8a363276"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-806d9dff.webp",
@@ -6687,8 +6687,8 @@
  },
  "sushi": {
   "banner": {
-   "file": "banner-ac030cc5.webp",
-   "src": "ac030cc5"
+   "file": "banner-f12b939c.webp",
+   "src": "f12b939c"
   },
   "icon": {
    "file": "icon-970442a6.webp",
@@ -6743,8 +6743,8 @@
    "src": "09bce365"
   },
   "shot-wall": {
-   "file": "shots/wall-ac030cc5.webp",
-   "src": "ac030cc5"
+   "file": "shots/wall-f12b939c.webp",
+   "src": "f12b939c"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-8be589f3.webp",
@@ -6753,8 +6753,8 @@
  },
  "tangram": {
   "banner": {
-   "file": "banner-1a1c5a18.webp",
-   "src": "1a1c5a18"
+   "file": "banner-54e71ca4.webp",
+   "src": "54e71ca4"
   },
   "icon": {
    "file": "icon.webp",
@@ -6809,8 +6809,8 @@
    "src": "6e7eddca"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "1a1c5a18"
+   "file": "shots/wall-54e71ca4.webp",
+   "src": "54e71ca4"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -6881,8 +6881,8 @@
  },
  "terrarium": {
   "banner": {
-   "file": "banner-8529ef98.webp",
-   "src": "8529ef98"
+   "file": "banner-0b658082.webp",
+   "src": "0b658082"
   },
   "icon": {
    "file": "icon.webp",
@@ -6937,8 +6937,8 @@
    "src": "5e1e7f2f"
   },
   "shot-wall": {
-   "file": "shots/wall-8529ef98.webp",
-   "src": "8529ef98"
+   "file": "shots/wall-0b658082.webp",
+   "src": "0b658082"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-a72baa94.webp",
@@ -6947,8 +6947,8 @@
  },
  "terrazzo": {
   "banner": {
-   "file": "banner-39d64b79.webp",
-   "src": "39d64b79"
+   "file": "banner-39723b10.webp",
+   "src": "39723b10"
   },
   "icon": {
    "file": "icon-d3ba939e.webp",
@@ -7003,8 +7003,8 @@
    "src": "c65f360a"
   },
   "shot-wall": {
-   "file": "shots/wall-39d64b79.webp",
-   "src": "39d64b79"
+   "file": "shots/wall-39723b10.webp",
+   "src": "39723b10"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-49f568dd.webp",
@@ -7013,8 +7013,8 @@
  },
  "vaporwave": {
   "banner": {
-   "file": "banner-d6b6b55c.webp",
-   "src": "d6b6b55c"
+   "file": "banner-6b4eea21.webp",
+   "src": "6b4eea21"
   },
   "icon": {
    "file": "icon-cf7e5b09.webp",
@@ -7069,8 +7069,8 @@
    "src": "63803829"
   },
   "shot-wall": {
-   "file": "shots/wall-d6b6b55c.webp",
-   "src": "d6b6b55c"
+   "file": "shots/wall-6b4eea21.webp",
+   "src": "6b4eea21"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-df8bc1da.webp",
@@ -7079,8 +7079,8 @@
  },
  "voxel": {
   "banner": {
-   "file": "banner-35ebc24c.webp",
-   "src": "35ebc24c"
+   "file": "banner-850683e7.webp",
+   "src": "850683e7"
   },
   "icon": {
    "file": "icon-ee8be13d.webp",
@@ -7135,8 +7135,8 @@
    "src": "a359ae84"
   },
   "shot-wall": {
-   "file": "shots/wall-35ebc24c.webp",
-   "src": "35ebc24c"
+   "file": "shots/wall-850683e7.webp",
+   "src": "850683e7"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-0021f5d1.webp",
@@ -7145,8 +7145,8 @@
  },
  "watercolour": {
   "banner": {
-   "file": "banner-97aafb6a.webp",
-   "src": "97aafb6a"
+   "file": "banner-bec1bf4d.webp",
+   "src": "bec1bf4d"
   },
   "icon": {
    "file": "icon-144909a1.webp",
@@ -7201,8 +7201,8 @@
    "src": "0f0ced65"
   },
   "shot-wall": {
-   "file": "shots/wall-97aafb6a.webp",
-   "src": "97aafb6a"
+   "file": "shots/wall-bec1bf4d.webp",
+   "src": "bec1bf4d"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-6f2b2147.webp",
@@ -7211,8 +7211,8 @@
  },
  "wayfinder": {
   "banner": {
-   "file": "banner-22730303.webp",
-   "src": "22730303"
+   "file": "banner-2e94d661.webp",
+   "src": "2e94d661"
   },
   "icon": {
    "file": "icon.webp",
@@ -7267,8 +7267,8 @@
    "src": "7aff79f1"
   },
   "shot-wall": {
-   "file": "shots/preview-540.webp",
-   "src": "22730303"
+   "file": "shots/wall-2e94d661.webp",
+   "src": "2e94d661"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-540.webp",
@@ -7277,8 +7277,8 @@
  },
  "wintervillage": {
   "banner": {
-   "file": "banner-fa7bd3ec.webp",
-   "src": "fa7bd3ec"
+   "file": "banner-711a1136.webp",
+   "src": "711a1136"
   },
   "icon": {
    "file": "icon.webp",
@@ -7333,8 +7333,8 @@
    "src": "3114df84"
   },
   "shot-wall": {
-   "file": "shots/wall-fa7bd3ec.webp",
-   "src": "fa7bd3ec"
+   "file": "shots/wall-711a1136.webp",
+   "src": "711a1136"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-dc30f400.webp",
@@ -7343,8 +7343,8 @@
  },
  "woodblock": {
   "banner": {
-   "file": "banner-d81f59f9.webp",
-   "src": "d81f59f9"
+   "file": "banner-a63534b4.webp",
+   "src": "a63534b4"
   },
   "icon": {
    "file": "icon-05ef4c95.webp",
@@ -7399,8 +7399,8 @@
    "src": "8eade3ea"
   },
   "shot-wall": {
-   "file": "shots/wall-d81f59f9.webp",
-   "src": "d81f59f9"
+   "file": "shots/wall-a63534b4.webp",
+   "src": "a63534b4"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-b87cef1c.webp",
@@ -7409,8 +7409,8 @@
  },
  "woolly": {
   "banner": {
-   "file": "banner-ee2ee97a.webp",
-   "src": "ee2ee97a"
+   "file": "banner-9faf911e.webp",
+   "src": "9faf911e"
   },
   "icon": {
    "file": "icon-d5a1b705.webp",
@@ -7465,8 +7465,8 @@
    "src": "5fc178bc"
   },
   "shot-wall": {
-   "file": "shots/wall-ee2ee97a.webp",
-   "src": "ee2ee97a"
+   "file": "shots/wall-9faf911e.webp",
+   "src": "9faf911e"
   },
   "shot-wallpapers": {
    "file": "shots/wallpapers-3defe634.webp",

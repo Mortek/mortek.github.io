@@ -76,7 +76,8 @@ def item(pack, key, src, stem, ext, make, old=None):
     h, base = sha(src), f"apps/icon-packs/{pack}/"
     if key in have and have[key]["src"] == h and os.path.exists(base + have[key]["file"]):
         return
-    if old and os.path.exists(base + old) and same_picture(src, base + old):
+    # adopt only for a source seen for the first time: changed art must get a new URL, even when it looks much the same
+    if old and key not in have and os.path.exists(base + old) and same_picture(src, base + old):
         have[key] = {"file": old, "src": h}
         return
     name = f"{stem}-{h}.{ext}"
