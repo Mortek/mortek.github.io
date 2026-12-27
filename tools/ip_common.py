@@ -61,7 +61,8 @@ SHOTS_V2_PACKS = GENERIC_WAVES | {"heatsignature", "wayfinder"}
 WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", "rakedsand", "riverstone"]  # Play live 2026-12-21
 WAVE6_LIVE2 = ["sealwax", "singlestroke", "tangram", "slowmelt", "intaglio"]  # Play live 2026-12-22 (ivoryinstrument still not live)
 WAVE6_LIVE3 = ["radiograph"]  # Play live 2026-12-26
-LIVE_PACKS = set(WAVE4) | set(WAVE5) | set(WAVE6_LIVE) | set(WAVE6_LIVE2) | set(WAVE6_LIVE3)  # wave 4 and all wave 5 packs live (vaporwave: Play web 200, 2026-12-22)
+WAVE6_LIVE4 = ["ivoryinstrument"]  # Play live 2026-12-27
+LIVE_PACKS = set(WAVE4) | set(WAVE5) | set(WAVE6_LIVE) | set(WAVE6_LIVE2) | set(WAVE6_LIVE3) | set(WAVE6_LIVE4)  # wave 4 and all wave 5 packs live (vaporwave: Play web 200, 2026-12-22)
 
 # Style families (SEO pass): hub sections and "similar packs" links. Order inside a family = nearest neighbours.
 FAMILIES = {

@@ -80,7 +80,6 @@
    "classic_wallpapers"
   ],
   "ivoryinstrument": [
-   "classic_wallpapers",
    "texts.title",
    "texts.short",
    "texts.full",
@@ -4502,7 +4501,7 @@
    "page_name": "Ivory Instrument: Gear Icons",
    "wave": null,
    "live_play": false,
-   "site_live": false,
+   "site_live": true,
    "story_slug": "ivory-instrument-gear-icon-pack-story",
    "story_file": "blog/ivory-instrument-gear-icon-pack-story.html",
    "legacy_date": "2026-12-13",
@@ -4511,7 +4510,7 @@
    "play_title": "Ivory Instrument: Gear Icons",
    "tagline": "Ivory hardware, one orange key",
    "version_name": "1.1.2",
-   "version_code": 3,
+   "version_code": 4,
    "icon_noun": "ivory hardware icons",
    "tile_name": "ivory instrument tile",
    "price_eur": "1.99",
@@ -4540,7 +4539,7 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": null,
     "short": null,
@@ -4551,8 +4550,8 @@
     "page_name": "<h1> of ivoryinstrument-icon-pack.html",
     "live_play": "ip_common.live_pack_ids (every pack page except WAVE5)",
     "site_live": "ip_common.is_live (LIVE_PACKS); false means the site shows Coming soon on Google Play",
-    "story_slug": "posts-src/icon-packs/posts.json",
-    "legacy_date": "posts.json date",
+    "story_slug": "posts-src/icon-pack-stories json (already rewritten)",
+    "legacy_date": "kept from the previous pack_facts.json (the original publish date)",
     "app_name": "<repo>/packs/ivoryinstrument/config.json app_name",
     "pack_title": "<repo>/packs/ivoryinstrument/config.json pack_title",
     "play_title": "<repo>/packs/ivoryinstrument/config.json play_title",
@@ -4570,10 +4569,10 @@
     "tile_styles": "<repo>/packs/ivoryinstrument/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/ivoryinstrument/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/ivoryinstrument/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/ivoryinstrument/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/ivoryinstrument/store/listing_seo3/en/*.txt"
    },
    "unknown": [
-    "classic_wallpapers",
     "texts.title",
     "texts.short",
     "texts.full",
