@@ -62,7 +62,9 @@ WAVE6_LIVE = ["atomiclounge", "datum", "decofan", "obsidianember", "overspray", 
 WAVE6_LIVE2 = ["sealwax", "singlestroke", "tangram", "slowmelt", "intaglio"]  # Play live 2026-12-22 (ivoryinstrument still not live)
 WAVE6_LIVE3 = ["radiograph"]  # Play live 2026-12-26
 WAVE6_LIVE4 = ["ivoryinstrument"]  # Play live 2026-12-27
-LIVE_PACKS = set(WAVE4) | set(WAVE5) | set(WAVE6_LIVE) | set(WAVE6_LIVE2) | set(WAVE6_LIVE3) | set(WAVE6_LIVE4)  # wave 4 and all wave 5 packs live (vaporwave: Play web 200, 2026-12-22)
+WAVE7_LIVE = ["coloraura", "cloudfluff", "hazardgrade", "feltworld", "candypop", "neonaura", "dreamsky", "risoprint",
+              "tattooflash", "hardcandy", "cyberhud", "plasticine", "carrara", "fineline"]  # Play live 2026-12-28 (hazardgrade is a wave 6 pack)
+LIVE_PACKS = set(WAVE4) | set(WAVE5) | set(WAVE6_LIVE) | set(WAVE6_LIVE2) | set(WAVE6_LIVE3) | set(WAVE6_LIVE4) | set(WAVE7_LIVE)  # wave 4 and all wave 5 packs live (vaporwave: Play web 200, 2026-12-22)
 
 # Style families (SEO pass): hub sections and "similar packs" links. Order inside a family = nearest neighbours.
 FAMILIES = {

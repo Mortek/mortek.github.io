@@ -1573,7 +1573,7 @@
     "colours": "eleven channel pairs, running from azure with magenta through yellow, orange and red to green, mint, teal, purple and grey, with a charcoal black pair on top",
     "tile": "chamfered panel tile",
     "wall_h": "A display for the whole screen",
-    "wall_p": "The app includes wallpapers and live wallpapers in the same heads up display style, and more are on the way. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "wall_p": "The app includes wallpapers and live wallpapers in the same heads up display style. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
     "related": [
       "circuit",
       "hologram"
@@ -1665,7 +1665,7 @@
     "colours": "vivid flat comic colours, with the one closest to each app picked automatically",
     "tile": "flat colour tile in a thick black frame",
     "wall_h": "Splash pages",
-    "wall_p": "The app includes wallpapers and live wallpapers in the same comic book style, and more are on the way. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "wall_p": "The app includes wallpapers and live wallpapers in the same comic book style. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
     "related": [
       "stickers",
       "pixel"
@@ -1757,7 +1757,7 @@
     "colours": "eleven aurora colours: azure, orchid, sunbeam, meadow, ember, violet, lagoon, mist, coral and seafoam, plus a dark graphite aurora",
     "tile": "aurora gradient tile",
     "wall_h": "Gradients for the whole screen",
-    "wall_p": "The app includes wallpapers and live wallpapers in the same gradient glow, and more are on the way. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
+    "wall_p": "The app includes wallpapers and live wallpapers in the same gradient glow. Set one from the Wallpapers tab for the home screen, the lock screen or both.",
     "related": [
       "neon",
       "hologram"

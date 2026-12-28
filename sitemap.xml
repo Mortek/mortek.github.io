@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mortek.github.io/about.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://mortek.github.io/books/profielfoto.jpeg</image:loc>
@@ -47,62 +47,67 @@
   </url>
   <url>
     <loc>https://mortek.github.io/blog.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-10.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog-icon-packs-11.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-2.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-3.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-4.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-5.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-6.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-7.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-8.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs-9.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/blog-icon-packs.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/boba-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -144,6 +149,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/candypop-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/capybara-icon-pack.html</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
@@ -154,13 +164,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/carrara-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/catcafe-icon-pack.html</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/ceramic-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -200,17 +215,27 @@
   </url>
   <url>
     <loc>https://mortek.github.io/circuit-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/clay-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/cloudfluff-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/cloudpets-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/coloraura-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -239,6 +264,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/cyberhud-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/darkacademia-icon-pack.html</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
@@ -250,7 +280,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/datum-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -260,12 +290,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/deepsea-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/diamondcut-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -284,13 +314,28 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/dreamsky-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/feltworld-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/fineline-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/frosted-icon-pack.html</loc>
     <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/fruitfaces-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -305,12 +350,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/gems-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/gilded-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -325,12 +370,22 @@
   </url>
   <url>
     <loc>https://mortek.github.io/gummy-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/hardcandy-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/hazardgrade-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/heatsignature-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -340,17 +395,17 @@
   </url>
   <url>
     <loc>https://mortek.github.io/icon-packs.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/inkwash-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -365,7 +420,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/japandi-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -380,7 +435,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/kitchenfriends-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -400,7 +455,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/marquetry-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -425,12 +480,17 @@
   </url>
   <url>
     <loc>https://mortek.github.io/nebula-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/neonaura-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/neon-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -440,12 +500,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/neumorphic-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/obsidianember-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -465,12 +525,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/overspray-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/papercut-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -480,7 +540,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/planetatlas-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/plasticine-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -505,7 +570,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/radiograph-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -516,6 +581,11 @@
   <url>
     <loc>https://mortek.github.io/read-people-like-a-book-book.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/risoprint-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -570,12 +640,12 @@
   </url>
   <url>
     <loc>https://mortek.github.io/slowmelt-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mortek.github.io/spellbook-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -595,7 +665,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/stickers-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -611,6 +681,11 @@
   <url>
     <loc>https://mortek.github.io/tangram-icon-pack.html</loc>
     <lastmod>2026-12-27</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/tattooflash-icon-pack.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -660,7 +735,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/watercolour-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -685,7 +760,7 @@
   </url>
   <url>
     <loc>https://mortek.github.io/woodblock-icon-pack.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -859,8 +934,48 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/candy-pop-home-screen-ideas-by-flavour.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-pop-honest-review-before-buying.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-pop-porcelain-sprinkles-anatomy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-pop-setup-from-install-to-first-tile.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/candy-world-boiled-sweets-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-world-inside-a-boiled-sweet-icon.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-world-pick-and-mix-screen-ideas.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-world-taste-test-review.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/candy-world-unwrapping-setup-guide.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1199,6 +1314,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/cloud-dreams-install-and-apply-walkthrough.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cloud-dreams-is-it-for-you.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cloud-dreams-pastel-sky-arrangements.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cloud-dreams-what-the-cotton-is-made-of.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/cloud-pets-icon-pack-honest-review.html</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.6</priority>
@@ -1219,8 +1354,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/color-aura-first-ten-minutes-guide.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/color-aura-gradient-glow-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/color-aura-honest-review-before-paying.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/color-aura-layout-ideas-for-gradient-tiles.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/color-aura-white-pillow-and-mesh-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1384,13 +1539,53 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/cute-world-craft-corner-layouts.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/cute-world-felt-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/cute-world-felt-pack-buyers-check.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cute-world-sew-it-on-setup.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cute-world-stitches-and-smiles-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cyber-world-home-screen-hud-ideas.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/cyber-world-hud-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cyber-world-setup-launcher-guide.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cyber-world-split-neon-anatomy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/cyber-world-worth-it-honest-review.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1664,8 +1859,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/dream-world-clouds-stars-and-glow-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/dream-world-getting-started-guide.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/dream-world-pastel-pack-review.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/dream-world-pastel-sky-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/dream-world-sky-themed-layout-ideas.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1681,6 +1896,26 @@
   <url>
     <loc>https://mortek.github.io/blog/false-colour-thermal-icons-explained.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/fine-art-honest-review-before-paying.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/fine-art-how-the-drawings-are-built.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/fine-art-setup-from-install-to-wallpaper.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/fine-art-sketchbook-home-screen-ideas.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -1834,8 +2069,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/hazard-grade-control-room-home-screens.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/hazard-grade-fitting-the-plates-guide.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/hazard-grade-steel-paint-and-barcodes-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/hazard-grade-techwear-icon-pack-story.html</loc>
     <lastmod>2026-12-13</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/hazard-grade-verdict-from-the-maker.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2224,8 +2479,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/neon-aura-apply-and-configure-walkthrough.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/neon-aura-glow-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/neon-aura-hairline-gradient-glow-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/neon-aura-night-home-screen-layouts.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/neon-aura-worth-it-limits-and-price.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2669,8 +2944,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/retro-print-first-run-setup-steps.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/retro-print-honest-review-before-buying.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/retro-print-riso-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/retro-print-three-inks-anatomy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/retro-print-zine-wall-home-screen-ideas.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2699,8 +2994,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/royal-stone-inlay-anatomy-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/royal-stone-laying-the-floor-setup.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/royal-stone-marble-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/royal-stone-marble-layout-questions.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/royal-stone-review-marble-and-doubts.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -2909,8 +3224,28 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mortek.github.io/blog/soft-objects-apply-in-any-launcher.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/soft-objects-before-buying-questions.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mortek.github.io/blog/soft-objects-clay-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/soft-objects-clay-up-close-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/soft-objects-pastel-layout-ideas.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -3266,6 +3601,26 @@
   <url>
     <loc>https://mortek.github.io/blog/tattoo-art-flash-icon-pack-story.html</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tattoo-art-flash-wall-arrangements.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tattoo-art-get-inked-setup-walkthrough.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tattoo-art-outline-stipple-shadow-explained.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mortek.github.io/blog/tattoo-art-straight-talk-before-you-pay.html</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
