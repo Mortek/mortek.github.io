@@ -12,25 +12,10 @@
   "cactuspals": [
    "tile_colours"
   ],
-  "candypop": [
-   "classic_wallpapers"
-  ],
-  "carrara": [
-   "classic_wallpapers"
-  ],
-  "cloudfluff": [
-   "classic_wallpapers"
-  ],
-  "coloraura": [
-   "classic_wallpapers"
-  ],
   "cozyworld": [
    "classic_wallpapers"
   ],
   "crystalclear": [
-   "classic_wallpapers"
-  ],
-  "cyberhud": [
    "classic_wallpapers"
   ],
   "darkedition": [
@@ -45,15 +30,6 @@
   "deepblack": [
    "classic_wallpapers"
   ],
-  "dreamsky": [
-   "classic_wallpapers"
-  ],
-  "feltworld": [
-   "classic_wallpapers"
-  ],
-  "fineline": [
-   "classic_wallpapers"
-  ],
   "fluiddreams": [
    "classic_wallpapers"
   ],
@@ -65,16 +41,6 @@
   ],
   "goldentouch": [
    "classic_wallpapers"
-  ],
-  "hardcandy": [
-   "classic_wallpapers"
-  ],
-  "hazardgrade": [
-   "classic_wallpapers",
-   "texts.title",
-   "texts.short",
-   "texts.full",
-   "texts.release_notes"
   ],
   "intaglio": [
    "classic_wallpapers"
@@ -94,19 +60,10 @@
   "mirrorshine": [
    "classic_wallpapers"
   ],
-  "neonaura": [
-   "classic_wallpapers"
-  ],
   "obsidianember": [
    "classic_wallpapers"
   ],
   "overspray": [
-   "classic_wallpapers"
-  ],
-  "plasticine": [
-   "classic_wallpapers"
-  ],
-  "popcomic": [
    "classic_wallpapers"
   ],
   "purestyle": [
@@ -119,9 +76,6 @@
    "texts.release_notes"
   ],
   "rakedsand": [
-   "classic_wallpapers"
-  ],
-  "risoprint": [
    "classic_wallpapers"
   ],
   "riverstone": [
@@ -143,9 +97,6 @@
    "classic_wallpapers"
   ],
   "tangram": [
-   "classic_wallpapers"
-  ],
-  "tattooflash": [
    "classic_wallpapers"
   ],
   "retrogaming": [
@@ -558,8 +509,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "bluebell",
@@ -581,11 +532,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Candy Pop: Glossy Icons",
     "short": "Glossy icon pack: 3,300+ white porcelain icons with sprinkles on candy tiles",
-    "full": "Candy Pop turns your home screen into a sweet counter. Over 3,300 symbols are made of glossy white porcelain, each one sitting on a bright pastel candy tile with a white inner rim and a scatter of colourful sprinkles.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSHINY LIKE FRESH CERAMIC\nEvery glyph is a plump little ceramic piece. It has a sharp highlight, a window reflection, a touch of bounce light and a cooler shade on the far side, plus a tight shadow and a thin tinted outline that keep white shapes readable on a pastel tile, even at dock size. Parts of a symbol that carry a colour turn candy bright, so each shape stays easy to recognise.\n\nTHREE KINDS OF TILE\nPlain tiles carry just a few sprinkles, confetti tiles are packed with them and dot tiles add a polka dot field. The sprinkles are little capsules with a shadow and a highlight stripe, and they always keep clear of the symbol. They are mixed across your grid, so the screen looks like a shelf of sweets rather than a table of squares.\n\nELEVEN CANDY COLOURS\nPick from bluebell, bubblegum, lemon, mint chip, strawberry, grape, lagoon, marshmallow, tangerine, pistachio and a dark liquorice tile for black logos and symbols. Apps are matched with the candy nearest their own hue and wear a glyph that suits their job.\n\nSWEETEN YOUR SCREEN IN TWO TAPS\nUse any home screen app that accepts icon packs, open Candy Pop and tap Apply. Search by app name or by flavour to find a glyph fast. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nCandy Pop copies nothing. These icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase, all the sweets. A Mortek app.",
+    "full": "Candy Pop turns your home screen into a sweet counter. Over 3,300 symbols are made of glossy white porcelain, each one sitting on a bright pastel candy tile with a white inner rim and a scatter of colourful sprinkles.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSHINY LIKE FRESH CERAMIC\nEvery glyph is a plump little ceramic piece. It has a sharp highlight, a window reflection, a touch of bounce light and a cooler shade on the far side, plus a tight shadow and a thin tinted outline that keep white shapes readable on a pastel tile, even at dock size. Parts of a symbol that carry a colour turn candy bright, so each shape stays easy to recognise.\n\nTHREE KINDS OF TILE\nPlain tiles carry just a few sprinkles, confetti tiles are packed with them and dot tiles add a polka dot field. The sprinkles are little capsules with a shadow and a highlight stripe, and they always keep clear of the symbol. They are mixed across your grid, so the screen looks like a shelf of sweets rather than a table of squares.\n\nELEVEN CANDY COLOURS\nPick from bluebell, bubblegum, lemon, mint chip, strawberry, grape, lagoon, marshmallow, tangerine, pistachio and a dark liquorice tile for black logos and symbols. Apps are matched with the candy nearest their own hue and wear a glyph that suits their job.\n\nSWEETEN YOUR SCREEN IN TWO TAPS\nUse any home screen app that accepts icon packs, open Candy Pop and tap Apply. Search by app name or by flavour to find a glyph fast. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nCandy Pop copies nothing. These icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase, all the sweets. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Candy Pop is here with 3,300+ icons, light and dark app screens, and a Send button for icons you still miss. No ads."
    },
    "sources": {
@@ -611,11 +562,10 @@
     "tile_styles": "<repo>/packs/candypop/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/candypop/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/candypop/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/candypop/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/candypop/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "capybara": {
    "pack": "capybara",
@@ -717,8 +667,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "lapis",
@@ -740,11 +690,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Royal Stone: Marble Icons",
     "short": "Marble icon pack: 3,300+ jewel stone inlays framed in gold on white marble",
-    "full": "Royal Stone lays every app into a palace floor. Over 3,300 symbols are cut from dark, polished jewel stone and set into a white marble tile, each one traced by a fine gold line, with a second gold line running around the tile like a border.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSTONE SET IN STONE\nThe marble is veined differently on every tile, and the jewel stone has veins of its own plus a soft polished sweep of light. The gold keyline separates each inlay from the white, so even a pale symbol stands out. A big plate behind a symbol turns into a solid stone pad, and the details on top become white marble inlays.\n\nTHREE WAYS OF VEINING\nThree vein layouts alternate across your grid: classic, crossing and clouded. The veins are kept soft and wide on purpose, so they read as marble rather than cracks and your home screen stays calm instead of busy.\n\nELEVEN JEWEL STONES\nDark, rich stones were picked to contrast with the white: lapis, rhodonite, citrine, malachite, rosso, amethyst, aquamarine, granite, sienna and jade, plus a near black nero for charcoal apps. Each app is inlaid with the stone closest to its own hue, whether it is a bank, a map or a game.\n\nLAID IN TWO TAPS\nSelect an icon pack in a launcher that supports them, open Royal Stone and tap Apply. Type a name or a hue into the finder to bring up matching symbols. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One single payment unlocks the whole palace. A Mortek app.",
+    "full": "Royal Stone lays every app into a palace floor. Over 3,300 symbols are cut from dark, polished jewel stone and set into a white marble tile, each one traced by a fine gold line, with a second gold line running around the tile like a border.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSTONE SET IN STONE\nThe marble is veined differently on every tile, and the jewel stone has veins of its own plus a soft polished sweep of light. The gold keyline separates each inlay from the white, so even a pale symbol stands out. A big plate behind a symbol turns into a solid stone pad, and the details on top become white marble inlays.\n\nTHREE WAYS OF VEINING\nThree vein layouts alternate across your grid: classic, crossing and clouded. The veins are kept soft and wide on purpose, so they read as marble rather than cracks and your home screen stays calm instead of busy.\n\nELEVEN JEWEL STONES\nDark, rich stones were picked to contrast with the white: lapis, rhodonite, citrine, malachite, rosso, amethyst, aquamarine, granite, sienna and jade, plus a near black nero for charcoal apps. Each app is inlaid with the stone closest to its own hue, whether it is a bank, a map or a game.\n\nLAID IN TWO TAPS\nSelect an icon pack in a launcher that supports them, open Royal Stone and tap Apply. Type a name or a hue into the finder to bring up matching symbols. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One single payment unlocks the whole palace. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "First release of Royal Stone: 3,300+ icons in one style, a dashboard to browse, search and apply them, and a simple way to request missing icons. No ads, no analytics."
    },
    "sources": {
@@ -770,11 +720,10 @@
     "tile_styles": "<repo>/packs/carrara/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/carrara/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/carrara/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/carrara/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/carrara/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "catcafe": {
    "pack": "catcafe",
@@ -1662,8 +1611,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "sky",
@@ -1685,11 +1634,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Cloud Dreams: Cotton Icons",
     "short": "Cotton cloud icon pack: 3,300+ fluffy pastel icons on scalloped clouds",
-    "full": "Cloud Dreams turns your home screen into a pastel sky. More than 3,300 symbols are pressed out of soft cotton wool, each one resting on a scalloped cloud tile, with a pillowy relief, a lumpy fuzzy edge and a few loose fibres drifting off the sides.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSOFT AS COTTON WOOL\nEvery glyph is a little cushion. The cotton puffs up in the middle, the outline wobbles like fluff does, and gentle shadows tinted with sky blue lift each piece off the cloud, so even white cotton on a pale tile stays easy to see. At dock size the fuzz melts into a friendly shape, while up close you can spot the loose strands.\n\nCLOUDS OF EVERY SHAPE\nEach tile is a scalloped cloud that fades from a lighter pastel at the top to a deeper one below. Three outlines are mixed across your grid, a ring of small puffs, a few big round puffs and a crowd of tiny bubbles, so the screen looks like a sky full of drifting clouds rather than a spreadsheet of squares.\n\nA SKY OF PASTEL COLOURS\nEleven cloud colours are included, from sky blue and orchid to butter, meadow green, coral, lilac, lagoon, fog, peach, mint and a dusky charcoal. Each app lands on the cloud nearest to its own colour and carries a symbol that fits its job.\n\nFLOAT IN WITH TWO TAPS\nOpen a launcher that lets you pick an icon pack, start Cloud Dreams and press Apply. Typing a word or a colour in the search field brings up matching glyphs. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One payment buys the whole sky. A Mortek app.",
+    "full": "Cloud Dreams turns your home screen into a pastel sky. More than 3,300 symbols are pressed out of soft cotton wool, each one resting on a scalloped cloud tile, with a pillowy relief, a lumpy fuzzy edge and a few loose fibres drifting off the sides.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSOFT AS COTTON WOOL\nEvery glyph is a little cushion. The cotton puffs up in the middle, the outline wobbles like fluff does, and gentle shadows tinted with sky blue lift each piece off the cloud, so even white cotton on a pale tile stays easy to see. At dock size the fuzz melts into a friendly shape, while up close you can spot the loose strands.\n\nCLOUDS OF EVERY SHAPE\nEach tile is a scalloped cloud that fades from a lighter pastel at the top to a deeper one below. Three outlines are mixed across your grid, a ring of small puffs, a few big round puffs and a crowd of tiny bubbles, so the screen looks like a sky full of drifting clouds rather than a spreadsheet of squares.\n\nA SKY OF PASTEL COLOURS\nEleven cloud colours are included, from sky blue and orchid to butter, meadow green, coral, lilac, lagoon, fog, peach, mint and a dusky charcoal. Each app lands on the cloud nearest to its own colour and carries a symbol that fits its job.\n\nFLOAT IN WITH TWO TAPS\nOpen a launcher that lets you pick an icon pack, start Cloud Dreams and press Apply. Typing a word or a colour in the search field brings up matching glyphs. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One payment buys the whole sky. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "First release of Cloud Dreams: 3,300+ icons in one style, a dashboard to browse, search and apply them, and a simple way to request missing icons. No ads, no analytics."
    },
    "sources": {
@@ -1715,11 +1664,10 @@
     "tile_styles": "<repo>/packs/cloudfluff/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/cloudfluff/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/cloudfluff/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/cloudfluff/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/cloudfluff/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "cloudpets": {
    "pack": "cloudpets",
@@ -1817,8 +1765,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "azure",
@@ -1840,11 +1788,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Color Aura: Gradient Glow",
     "short": "Aurora gradient icon pack: 3,300+ soft white icons on flowing colour",
-    "full": "Color Aura gives every app its own aurora. More than 3,300 soft white symbols float on a smooth gradient where four colours melt into each other, with a gentle halo behind each symbol and a tinted shadow resting underneath.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nA PILLOW OF LIGHT\nEvery glyph is a rounded white cushion with a faint shine and a hint of the colours around it. The halo and the coloured shadow keep it crisp, so a symbol stays readable even when it is shrunk to dock size. When an app's shape is a big plate or badge, it turns into a smoked, tinted pad, so the white never disappears into a pale patch.\n\nNO TWO AURORAS ALIKE\nThe colours of every tile are nudged a little differently, so neighbours never match exactly. Three flows are mixed across your grid: colour that drifts sideways, colour that swirls around the symbol and colour that gathers in one corner. The leading hue of each tile is picked to match its app, so a green app glows green and a red one glows ember.\n\nELEVEN AURORA COLOURS\nRich, deep tones were chosen so white reads on every tile: azure, orchid, sunbeam, meadow, ember, violet, lagoon, mist, coral and seafoam, plus a dark graphite aurora for black and charcoal apps. Messengers, cameras, banks and games all land on the aurora closest to their own colour.\n\nSHINE IN TWO TAPS\nChoose an icon pack inside a launcher that offers the option, open Color Aura and hit Apply. Search by name or by hue to find matching symbols. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. Nothing here shows commercials, watches what you do or bills you monthly. The app goes online to send your icon requests and messages to the developer, and to check for their replies. The single purchase covers every aurora. A Mortek app.",
+    "full": "Color Aura gives every app its own aurora. More than 3,300 soft white symbols float on a smooth gradient where four colours melt into each other, with a gentle halo behind each symbol and a tinted shadow resting underneath.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nA PILLOW OF LIGHT\nEvery glyph is a rounded white cushion with a faint shine and a hint of the colours around it. The halo and the coloured shadow keep it crisp, so a symbol stays readable even when it is shrunk to dock size. When an app's shape is a big plate or badge, it turns into a smoked, tinted pad, so the white never disappears into a pale patch.\n\nNO TWO AURORAS ALIKE\nThe colours of every tile are nudged a little differently, so neighbours never match exactly. Three flows are mixed across your grid: colour that drifts sideways, colour that swirls around the symbol and colour that gathers in one corner. The leading hue of each tile is picked to match its app, so a green app glows green and a red one glows ember.\n\nELEVEN AURORA COLOURS\nRich, deep tones were chosen so white reads on every tile: azure, orchid, sunbeam, meadow, ember, violet, lagoon, mist, coral and seafoam, plus a dark graphite aurora for black and charcoal apps. Messengers, cameras, banks and games all land on the aurora closest to their own colour.\n\nSHINE IN TWO TAPS\nChoose an icon pack inside a launcher that offers the option, open Color Aura and hit Apply. Search by name or by hue to find matching symbols. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. Nothing here shows commercials, watches what you do or bills you monthly. The app goes online to send your icon requests and messages to the developer, and to check for their replies. The single purchase covers every aurora. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "First release of Color Aura: 3,300+ icons in one style, a dashboard to browse, search and apply them, and a simple way to request missing icons. No ads, no analytics."
    },
    "sources": {
@@ -1870,11 +1818,10 @@
     "tile_styles": "<repo>/packs/coloraura/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/coloraura/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/coloraura/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/coloraura/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/coloraura/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "cozyisland": {
    "pack": "cozyisland",
@@ -2215,8 +2162,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "azure",
@@ -2238,11 +2185,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Cyber World: HUD Icons",
     "short": "HUD icon pack: 3,300+ split neon icons on chamfered panels with glitch slices",
-    "full": "Cyber World turns your home screen into a heads up display. Over 3,300 symbols arrive as neon lines split into two colour channels, mounted on an angular, chamfered panel, with a glitch slice that nudges part of the symbol sideways.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nTWO CHANNELS, ONE BURN\nEach line is drawn twice, a little to the left in one colour and a little to the right in another, each with its own glow. Where the two channels cross, the line burns white. The split is wide enough to stay visible at launcher size, and a glitch band shifts a slice of the symbol to the side, in a different spot and direction from icon to icon.\n\nCHAMFERED PANELS\nThe tile is an angular panel with big cut corners at the top left and bottom right, smaller cuts at the other two, and a gradient border. Three kinds are mixed in your grid: a panel grid with data bars, scanlines, and a circuit layout with a dot lattice and corner brackets. Because the panel is not a rounded square, launchers that honour the icon mask get a matching shape.\n\nELEVEN CHANNEL PAIRS\nThe pairs run from azure with magenta through yellow, orange and red to green, mint, teal, purple and grey, with a charcoal black pair on top. Each app is given the pair nearest to its own colour. The glitch band can cut through a thin detail, so very small symbols such as a hand or a key may look broken in places, and that is part of the style.\n\nSWITCH IT ON IN TWO TAPS\nUse a launcher with icon pack support, open Cyber World and select Apply. Entering a colour or a name in search pulls up the matching symbols. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase unlocks the whole set. Made by Mortek.",
+    "full": "Cyber World turns your home screen into a heads up display. Over 3,300 symbols arrive as neon lines split into two colour channels, mounted on an angular, chamfered panel, with a glitch slice that nudges part of the symbol sideways.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nTWO CHANNELS, ONE BURN\nEach line is drawn twice, a little to the left in one colour and a little to the right in another, each with its own glow. Where the two channels cross, the line burns white. The split is wide enough to stay visible at launcher size, and a glitch band shifts a slice of the symbol to the side, in a different spot and direction from icon to icon.\n\nCHAMFERED PANELS\nThe tile is an angular panel with big cut corners at the top left and bottom right, smaller cuts at the other two, and a gradient border. Three kinds are mixed in your grid: a panel grid with data bars, scanlines, and a circuit layout with a dot lattice and corner brackets. Because the panel is not a rounded square, launchers that honour the icon mask get a matching shape.\n\nELEVEN CHANNEL PAIRS\nThe pairs run from azure with magenta through yellow, orange and red to green, mint, teal, purple and grey, with a charcoal black pair on top. Each app is given the pair nearest to its own colour. The glitch band can cut through a thin detail, so very small symbols such as a hand or a key may look broken in places, and that is part of the style.\n\nSWITCH IT ON IN TWO TAPS\nUse a launcher with icon pack support, open Cyber World and select Apply. Entering a colour or a name in search pulls up the matching symbols. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase unlocks the whole set. Made by Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Version 1 of Cyber World brings 3,300+ icons, a tidy dashboard and requests for missing icons. No ads, no analytics."
    },
    "sources": {
@@ -2268,11 +2215,10 @@
     "tile_styles": "<repo>/packs/cyberhud/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/cyberhud/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/cyberhud/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/cyberhud/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/cyberhud/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "darkacademia": {
    "pack": "darkacademia",
@@ -3012,8 +2958,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "skyblue",
@@ -3035,11 +2981,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Dream World: Pastel Sky",
     "short": "Pastel sky icon pack: 3,300+ glowing white icons, drifting clouds, tiny stars",
-    "full": "Dream World sends your home screen drifting off to a pastel sky. Over 3,300 white symbols glow softly, each one floating over a smooth gradient that is deep at the top and melts into a pale shimmer at the bottom, with cloud banks along the lower edge and a few sparkle stars scattered around.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nGLOW, NOT GLOSS\nNothing here is shiny. The surfaces stay flat and smooth, and the light comes from a gentle glow instead: a soft tinted shadow and a pale halo around every symbol keep white shapes readable on a light sky, even at dock size. The little stars keep their distance, so they never nibble at a silhouette.\n\nTHREE SCENES, ONE SKY\nDawn has a low bank of clouds and a sun glow in the top corner, dusk lets the clouds climb up from the left under a moon glow, and drift stretches two cloud bands across the tile and adds extra stars. They take turns across your grid, so the screen feels like one sky seen at different hours.\n\nELEVEN SKY SHADES\nChoose from sky blue, bubblegum, butter, meadow, rosewater, lilac, lagoon, mist, peach, seafoam and a midnight sky with white stars. Every app is assigned the sky nearest its own hue and gets a glyph that suits its job.\n\nOUR OWN ARTWORK\nPick a launcher that understands icon packs, open Dream World and tap Apply. Type an app name or a shade into the search box to jump to a glyph. These icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners.\n\nOUR OWN ARTWORK\nDream World borrows nothing. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. Pay once, and the whole sky stays yours. A Mortek app.",
+    "full": "Dream World sends your home screen drifting off to a pastel sky. Over 3,300 white symbols glow softly, each one floating over a smooth gradient that is deep at the top and melts into a pale shimmer at the bottom, with cloud banks along the lower edge and a few sparkle stars scattered around.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nGLOW, NOT GLOSS\nNothing here is shiny. The surfaces stay flat and smooth, and the light comes from a gentle glow instead: a soft tinted shadow and a pale halo around every symbol keep white shapes readable on a light sky, even at dock size. The little stars keep their distance, so they never nibble at a silhouette.\n\nTHREE SCENES, ONE SKY\nDawn has a low bank of clouds and a sun glow in the top corner, dusk lets the clouds climb up from the left under a moon glow, and drift stretches two cloud bands across the tile and adds extra stars. They take turns across your grid, so the screen feels like one sky seen at different hours.\n\nELEVEN SKY SHADES\nChoose from sky blue, bubblegum, butter, meadow, rosewater, lilac, lagoon, mist, peach, seafoam and a midnight sky with white stars. Every app is assigned the sky nearest its own hue and gets a glyph that suits its job.\n\nTWO TAPS TO APPLY\nPick a launcher that understands icon packs, open Dream World and tap Apply. Type an app name or a shade into the search box to jump to a glyph.\n\nOUR OWN ARTWORK\nDream World borrows nothing. These icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. Pay once, and the whole sky stays yours. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Version 1 of Dream World brings 3,300+ icons, a tidy dashboard and requests for missing icons. No ads, no analytics."
    },
    "sources": {
@@ -3047,7 +2993,7 @@
     "live_play": "ip_common.live_pack_ids (every pack page except WAVE5)",
     "site_live": "ip_common.is_live (LIVE_PACKS); false means the site shows Coming soon on Google Play",
     "story_slug": "posts-src/icon-packs/posts.json",
-    "legacy_date": "posts.json date",
+    "legacy_date": "kept from the previous pack_facts.json (the original publish date)",
     "app_name": "<repo>/packs/dreamsky/config.json app_name",
     "pack_title": "<repo>/packs/dreamsky/config.json pack_title",
     "play_title": "<repo>/packs/dreamsky/config.json play_title",
@@ -3065,11 +3011,10 @@
     "tile_styles": "<repo>/packs/dreamsky/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/dreamsky/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/dreamsky/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/dreamsky/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/dreamsky/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "feltworld": {
    "pack": "feltworld",
@@ -3092,8 +3037,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "cornflower",
@@ -3115,11 +3060,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Cute World: Felt Icons",
     "short": "Felt icon pack: 3,300+ stitched icons with a smiling face on every tile",
-    "full": "Cute World dresses your home screen in felt. More than 3,300 symbols are appliqued from soft felt pieces onto a plush tile, outlined with white dashed stitches, and every single tile wears a tiny smiling face with blushing cheeks.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nCUT, PUFFED AND STITCHED\nThe felt has a woven grain and a puffy cushion shape with a bit of fuzz at the surface. Bigger pieces get their own row of stitches sewn inside, while small ones stay clean so they never turn to noise. Because each piece throws a soft shadow, the layers stay apart even where the colours are close.\n\nA SMILE ON EVERY TILE\nBelow the symbol sits a little face with two shiny eyes, rosy cheeks and a smile. It is the same cheerful face on every tile, which is the whole idea: your screen greets you back. At the smallest sizes the stitches fade into a gentle texture, and the pieces and the face keep every icon recognisable.\n\nELEVEN PASTEL FELTS\nCornflower, bubblegum, custard, pistachio, strawberry, lavender, seafoam, pebble grey, apricot, mint cream and a midnight felt with cream eyes. Each app wears the felt that sits nearest to its own colour. Three tile patterns are mixed in the grid, plain, dotted and softly striped, with the dots and stripes kept quiet on purpose.\n\nSEW IT ON IN TWO STEPS\nPick any home screen app that takes icon packs, open Cute World and press Apply. The search field turns up symbols when you type a name or a shade. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. Expect no commercials and no tracking, and there is no subscription to cancel later. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase covers it all. By Mortek.",
+    "full": "Cute World dresses your home screen in felt. More than 3,300 symbols are appliqued from soft felt pieces onto a plush tile, outlined with white dashed stitches, and every single tile wears a tiny smiling face with blushing cheeks.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nCUT, PUFFED AND STITCHED\nThe felt has a woven grain and a puffy cushion shape with a bit of fuzz at the surface. Bigger pieces get their own row of stitches sewn inside, while small ones stay clean so they never turn to noise. Because each piece throws a soft shadow, the layers stay apart even where the colours are close.\n\nA SMILE ON EVERY TILE\nBelow the symbol sits a little face with two shiny eyes, rosy cheeks and a smile. It is the same cheerful face on every tile, which is the whole idea: your screen greets you back. At the smallest sizes the stitches fade into a gentle texture, and the pieces and the face keep every icon recognisable.\n\nELEVEN PASTEL FELTS\nCornflower, bubblegum, custard, pistachio, strawberry, lavender, seafoam, pebble grey, apricot, mint cream and a midnight felt with cream eyes. Each app wears the felt that sits nearest to its own colour. Three tile patterns are mixed in the grid, plain, dotted and softly striped, with the dots and stripes kept quiet on purpose.\n\nSEW IT ON IN TWO STEPS\nPick any home screen app that takes icon packs, open Cute World and press Apply. The search field turns up symbols when you type a name or a shade. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. Expect no commercials and no tracking, and there is no subscription to cancel later. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase covers it all. By Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Cute World is here with 3,300+ icons, light and dark app screens, and a Send button for icons you still miss. No ads."
    },
    "sources": {
@@ -3145,11 +3090,10 @@
     "tile_styles": "<repo>/packs/feltworld/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/feltworld/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/feltworld/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/feltworld/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/feltworld/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "fineline": {
    "pack": "fineline",
@@ -3166,14 +3110,14 @@
    "play_title": "Fine Art: Sketch Icons",
    "tagline": "Hairline drawings on paper",
    "version_name": "1.1.1",
-   "version_code": 1,
+   "version_code": 2,
    "icon_noun": "hairline drawings",
    "tile_name": "paper tile",
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "ultramarine",
@@ -3195,11 +3139,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Fine Art: Sketch Icons",
     "short": "Hairline drawing icon pack: 3,300+ sketch icons, one pigment each",
-    "full": "Fine Art turns your home screen into a sketchbook. Over 3,300 symbols are drawn as hairline pictures in charcoal ink on warm paper, each inside a fine frame, and the line never gets thicker or thinner anywhere in the set.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nONE WEIGHT OF LINE\nEvery symbol is drawn with a single stroke width, so the whole screen speaks in the same quiet voice. The strokes wobble a little, the way a pen does when a hand guides it, and a faint grain of paper shows through. At dock size the line stays clear, and up close you can see where the pen paused.\n\nA TOUCH OF PIGMENT\nOne part of each drawing is picked out in a pigment, such as ultramarine, madder red, ochre, viridian or terracotta, chosen to match the colour of each app. A night colour turns the page around, with pale ink on dark paper. The rest stays charcoal, so the colour reads like a single wash dropped into a drawing.\n\nPAPER TO MATCH\nEach icon sits on a paper tile with a fine frame. Pick it plain, as graph paper or as vellum with a double frame, and each app is matched to the pigment closest to its own colour, with a drawing suited to what it does.\n\nSET UP IN TWO TAPS\nOpen Fine Art, press Apply, and point your launcher at the pack in its icon settings. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About. You can also write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. By Mortek.",
+    "full": "Fine Art turns your home screen into a sketchbook. Over 3,300 symbols are drawn as hairline pictures in charcoal ink on warm paper, each inside a fine frame, and the line never gets thicker or thinner anywhere in the set.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nONE WEIGHT OF LINE\nEvery symbol is drawn with a single stroke width, so the whole screen speaks in the same quiet voice. The strokes wobble a little, the way a pen does when a hand guides it, and a faint grain of paper shows through. At dock size the line stays clear, and up close you can see where the pen paused.\n\nA TOUCH OF PIGMENT\nOne part of each drawing is picked out in a pigment, such as ultramarine, madder red, ochre, viridian or terracotta, chosen to match the colour of each app. The rest stays charcoal, so the colour reads like a single wash dropped into a drawing.\n\nPAPER TO MATCH\nEach icon sits on a paper tile with a fine frame. Pick it plain, as graph paper or as vellum with a double frame, and each app is matched to the pigment closest to its own colour, with a drawing suited to what it does.\n\nSET UP IN TWO TAPS\nOpen Fine Art, press Apply, and point your launcher at the pack in its icon settings. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. By Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "New: Fine Art. Browse 3,300+ icons, apply the pack in one tap and ask for the apps that lack an icon. No tracking."
    },
    "sources": {
@@ -3225,11 +3169,10 @@
     "tile_styles": "<repo>/packs/fineline/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/fineline/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/fineline/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/fineline/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/fineline/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "fluiddreams": {
    "pack": "fluiddreams",
@@ -4035,8 +3978,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "blueberry",
@@ -4058,11 +4001,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Candy World: Boiled Sweets",
     "short": "Boiled sweet icon pack: 3,300+ glassy striped sweets with sugar crystals",
-    "full": "Candy World fills your home screen like a jar of boiled sweets. Over 3,300 symbols become glassy, striped hard candy: the colour deepens towards the thin edges, glows in the see-through middle, and swirls round in stripes, with sharp window highlights and a dusting of sugar crystals on top.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSEE-THROUGH SWEETS\nEach glyph is blown up like one single sweet. Thin parts glow darker, the fat middle lets light through, and a faint caustic gathers on the side away from the lamp. Light parts of a symbol turn milky white with coloured stripes, like a peppermint, and a symbol sitting on a big plate keeps plain white so it still reads against the swirl. Every sweet also throws a glow in its own flavour onto the tile.\n\nTHREE WAYS TO WRAP IT\nThe tile behind the sweet is pale. One version has sugar dots in the corners with a very fine stripe, another has wide candy cane stripes and a third is covered in a dense sugar speckle. Each one pops up here and there on your grid, which makes the screen look like a counter of treats instead of a block of squares.\n\nELEVEN FLAVOURS\nBlueberry, raspberry, lemon, lime, cherry, grape, spearmint, coconut, orange, melon and cola. Coconut and cola are deliberately muted, a grey and a deep brown. Each app is dropped into the flavour whose colour sits closest to it, carrying a sweet shaped like its purpose.\n\nUNWRAP IT IN TWO TAPS\nSet up a launcher that takes icon packs, start Candy World, hit Apply, and you are done. Looking for one app or one colour? Type it in the search box. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About. Questions or ideas? About is a direct line to us.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. Pay once and keep the whole jar. A Mortek app.",
+    "full": "Candy World fills your home screen like a jar of boiled sweets. Over 3,300 symbols become glassy, striped hard candy: the colour deepens towards the thin edges, glows in the see-through middle, and swirls round in stripes, with sharp window highlights and a dusting of sugar crystals on top.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nSEE-THROUGH SWEETS\nEach glyph is blown up like one single sweet. Thin parts glow darker, the fat middle lets light through, and a faint caustic gathers on the side away from the lamp. Light parts of a symbol turn milky white with coloured stripes, like a peppermint, and a symbol sitting on a big plate keeps plain white so it still reads against the swirl. Every sweet also throws a glow in its own flavour onto the tile.\n\nTHREE WAYS TO WRAP IT\nThe tile behind the sweet is pale. One version has sugar dots in the corners with a very fine stripe, another has wide candy cane stripes and a third is covered in a dense sugar speckle. Each one pops up here and there on your grid, which makes the screen look like a counter of treats instead of a block of squares.\n\nELEVEN FLAVOURS\nBlueberry, raspberry, lemon, lime, cherry, grape, spearmint, coconut, orange, melon and cola. Coconut and cola are deliberately muted, a grey and a deep brown. Each app is dropped into the flavour whose colour sits closest to it, carrying a sweet shaped like its purpose.\n\nUNWRAP IT IN TWO TAPS\nSet up a launcher that takes icon packs, start Candy World, hit Apply, and you are done. Looking for one app or one colour? Type it in the search box. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About. Questions or ideas? About is a direct line to us.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. Pay once and keep the whole jar. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "New: Candy World. Browse 3,300+ icons, apply the pack in one tap and ask for the apps that lack an icon. No tracking."
    },
    "sources": {
@@ -4088,11 +4031,10 @@
     "tile_styles": "<repo>/packs/hardcandy/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/hardcandy/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/hardcandy/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/hardcandy/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/hardcandy/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "hazardgrade": {
    "pack": "hazardgrade",
@@ -4115,8 +4057,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3283,
-   "components": 7175,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "signal",
@@ -4138,19 +4080,19 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
-    "title": null,
-    "short": null,
-    "full": null,
-    "release_notes": null
+    "title": "Hazard Grade: Techwear Icons",
+    "short": "Techwear icon pack: 3,300+ icons in signal paint on chamfered gunmetal plates",
+    "full": "Hazard Grade dresses your apps in industrial hardware. Over 3,300 symbols are laid down in glossy signal paint on a chamfered gunmetal plate, with an engraved panel line, a tiny barcode and warning stripes running along one corner.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nPLATES AND PAINT\nEvery glyph is traced into sharp facets and sprayed in one signal colour with a small bevel and a dark cast shadow. Where two parts overlap, one turns into a black cut out so the details stay apart. Big backing shapes become a raised steel plate with a signal line along its edge, and the symbol sits on top of it.\n\nSIGNAL YELLOW AND TEN MORE\nYellow is the identity, and each coat takes the hue of the app being restyled, from cobalt blue and hot magenta to lime, flare red, violet, cyan, orange and mint, with a cool silver steel besides. Carbon is there for dark apps, bone white on near black. The steel under the paint never changes, so the whole grid still reads as one set.\n\nTHREE PLATE LAYOUTS\nStripes sit in the top right corner, or rivets and stripes in the bottom left, or a row of vent slots beside the stripes. The stripes and the barcode are kept dim in the margin on purpose, so the symbol stays the loudest thing at dock size.\n\nSTART IN A MINUTE\nLaunch Hazard Grade, press Apply, then select it inside your launcher settings. Type into the search box to locate a symbol through its name or its colour. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nAll glyphs are sketched manually out of simple geometry. These icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. There are no ads, no analytics and no subscription. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One purchase, yours for good. Made by Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
+    "release_notes": "New: Hazard Grade. Browse 3,300+ icons, apply the pack in one tap and ask for the apps that lack an icon. No tracking."
    },
    "sources": {
     "page_name": "<h1> of hazardgrade-icon-pack.html",
     "live_play": "ip_common.live_pack_ids (every pack page except WAVE5)",
     "site_live": "ip_common.is_live (LIVE_PACKS); false means the site shows Coming soon on Google Play",
     "story_slug": "posts-src/icon-packs/posts.json",
-    "legacy_date": "posts.json date",
+    "legacy_date": "kept from the previous pack_facts.json (the original publish date)",
     "app_name": "<repo>/packs/hazardgrade/config.json app_name",
     "pack_title": "<repo>/packs/hazardgrade/config.json pack_title",
     "play_title": "<repo>/packs/hazardgrade/config.json play_title",
@@ -4168,15 +4110,10 @@
     "tile_styles": "<repo>/packs/hazardgrade/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/hazardgrade/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/hazardgrade/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/hazardgrade/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/hazardgrade/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers",
-    "texts.title",
-    "texts.short",
-    "texts.full",
-    "texts.release_notes"
-   ]
+   "unknown": []
   },
   "heatsignature": {
    "pack": "heatsignature",
@@ -5614,8 +5551,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "azure",
@@ -5637,11 +5574,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Neon Aura: Glow Icons",
     "short": "Glow icon pack: 3,300+ hairline icons with a soft aura on midnight tiles",
-    "full": "Neon Aura draws your apps as hairlines that glow. More than 3,300 symbols are one clean, thin line on a deep midnight tile, with a colour that sweeps along the stroke and a soft aura of light wrapped around it.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nONE LINE, THREE LAYERS OF LIGHT\nThin parts of a symbol are drawn as a single line, and bigger shapes get just their outline, so the picture stays light instead of turning solid. The line runs through a four colour gradient, a bright core sits in the middle, and three layers of glow spread outward from it. At dock size the glow carries the delicacy, while the line stays crisp when you look closely.\n\nMIDNIGHT TILES\nEvery icon lies on a deep night tile with a hairline rim. Three versions are mixed through your grid: plain midnight, a faint lattice of dots, and a horizon with a glowing floor and three lines that recede into the distance. The tiles stay dark so the light does all the talking, and an AMOLED black colourway keeps the background truly off.\n\nELEVEN SWEEPS OF LIGHT\nAzure, magenta, gold, lime, coral, violet, aqua, ice, tangerine, mint and charcoal black. Each app takes the sweep that follows its own colour, and the shade shifts a little along the line, so no two icons glow exactly alike. Very dense symbols can melt into a glowing blob at the smallest size, but they stay recognisable by their outline.\n\nLIGHT IT UP IN TWO TAPS\nSwitch on a home screen that supports icon packs, launch Neon Aura and hit Apply. Searching by name or by shade finds any symbol quickly. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. A single payment covers the entire set. A Mortek app.",
+    "full": "Neon Aura draws your apps as hairlines that glow. More than 3,300 symbols are one clean, thin line on a deep midnight tile, with a colour that sweeps along the stroke and a soft aura of light wrapped around it.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nONE LINE, THREE LAYERS OF LIGHT\nThin parts of a symbol are drawn as a single line, and bigger shapes get just their outline, so the picture stays light instead of turning solid. The line runs through a four colour gradient, a bright core sits in the middle, and three layers of glow spread outward from it. At dock size the glow carries the delicacy, while the line stays crisp when you look closely.\n\nMIDNIGHT TILES\nEvery icon lies on a deep night tile with a hairline rim. Three versions are mixed through your grid: plain midnight, a faint lattice of dots, and a horizon with a glowing floor and three lines that recede into the distance. The tiles stay dark so the light does all the talking, and an AMOLED black colourway keeps the background truly off.\n\nELEVEN SWEEPS OF LIGHT\nAzure, magenta, gold, lime, coral, violet, aqua, ice, tangerine, mint and charcoal black. Each app takes the sweep that follows its own colour, and the shade shifts a little along the line, so no two icons glow exactly alike. Very dense symbols can melt into a glowing blob at the smallest size, but they stay recognisable by their outline.\n\nLIGHT IT UP IN TWO TAPS\nSwitch on a home screen that supports icon packs, launch Neon Aura and hit Apply. Searching by name or by shade finds any symbol quickly. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. A single payment covers the entire set. A Mortek app.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Welcome, Neon Aura: 3,300+ icons made in one material, plus search, apply and icon requests. Ad-free."
    },
    "sources": {
@@ -5667,11 +5604,10 @@
     "tile_styles": "<repo>/packs/neonaura/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/neonaura/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/neonaura/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/neonaura/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/neonaura/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "neumorphic": {
    "pack": "neumorphic",
@@ -6402,8 +6338,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "blueberry",
@@ -6425,11 +6361,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Soft Objects: Clay Icons",
     "short": "Modelling clay icon pack: 3,300+ wobbly hand pressed icons, thumbprints included",
-    "full": "Soft Objects looks like somebody pressed it together by hand. More than 3,300 symbols are shaped from matte modelling clay, and their edges wobble a little and are never quite the same twice, as if each piece had come from a real pair of thumbs.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nWOBBLY ON PURPOSE\nNothing here is ruler straight. Every outline drifts and bulges a touch, and no two icons drift the same way, which makes a row of apps resemble a batch of figures pressed out one after another. The wobble is kept small enough that every symbol still reads at a glance.\n\nPRESSED, POKED AND ROLLED\nUp close the clay is mottled and finely bumpy, with the odd thumbprint of concentric ridges pressed into it, and each piece sits on its tile with a soft contact shadow and a thin shaded ring where it meets the tile. Symbols made of several parts use a second clay colour and cream for the light bits, so the small details survive at launcher size.\n\nCLAY ON A CONTRASTING TILE\nThe clay takes the colour of the app: blueberry, bubblegum, lemon, lime, tomato, grape, lagoon, slate, tangerine, spearmint or liquorice. It sits on a pastel tile in a different shade, so the piece pops. Three tile surfaces are mixed through the grid, smooth with thumb dents, pitted with pencil marks and rolled into ridges.\n\nPRESS IT ON IN TWO TAPS\nOpen a launcher that lists icon packs in its settings, start Soft Objects and tap Apply. Search by a name or a colour to preview a symbol. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. You pay once for the lot. By Mortek.",
+    "full": "Soft Objects looks like somebody pressed it together by hand. More than 3,300 symbols are shaped from matte modelling clay, and their edges wobble a little and are never quite the same twice, as if each piece had come from a real pair of thumbs.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nWOBBLY ON PURPOSE\nNothing here is ruler straight. Every outline drifts and bulges a touch, and no two icons drift the same way, which makes a row of apps resemble a batch of figures pressed out one after another. The wobble is kept small enough that every symbol still reads at a glance.\n\nPRESSED, POKED AND ROLLED\nUp close the clay is mottled and finely bumpy, with the odd thumbprint of concentric ridges pressed into it, and each piece sits on its tile with a soft contact shadow and a thin shaded ring where it meets the tile. Symbols made of several parts use a second clay colour and cream for the light bits, so the small details survive at launcher size.\n\nCLAY ON A CONTRASTING TILE\nThe clay takes the colour of the app: blueberry, bubblegum, lemon, lime, tomato, grape, lagoon, slate, tangerine, spearmint or liquorice. It sits on a pastel tile in a different shade, so the piece pops. Three tile surfaces are mixed through the grid, smooth with thumb dents, pitted with pencil marks and rolled into ridges.\n\nPRESS IT ON IN TWO TAPS\nOpen a launcher that lists icon packs in its settings, start Soft Objects and tap Apply. Search by a name or a colour to preview a symbol. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. You pay once for the lot. By Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "New: Soft Objects. Browse 3,300+ icons, apply the pack in one tap and ask for the apps that lack an icon. No tracking."
    },
    "sources": {
@@ -6455,11 +6391,10 @@
     "tile_styles": "<repo>/packs/plasticine/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/plasticine/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/plasticine/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/plasticine/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/plasticine/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "platinum": {
    "pack": "platinum",
@@ -6561,8 +6496,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "cyan",
@@ -6584,11 +6519,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Pop Art: Comic Icons",
     "short": "Pop art icon pack: 3,300+ comic icons with ink outlines, hard shadows",
-    "full": "Pop Art prints your home screen as a page of a comic book. More than 3,300 symbols are drawn with a fat black ink outline, flat vivid colours and a hard black shadow knocked slightly off to one side, with no gradient anywhere in the set.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nEach symbol carries ben-day dots in a darker tone along its lower right edge for the shading, and a white gloss stroke flashes at the upper left. A line of ink runs between the parts of the symbol, so even at dock size every icon stays sharp like a panel.\n\nThe tile is a flat field of colour in a thick black frame, and the colour follows the colour of each app. Choose a starburst, big ben-day dots or diagonal speed stripes. Every app takes the colour closest to its own, with a symbol suited to its job, so the grid reads like a page full of panels.\n\nPress Apply inside Pop Art after you set your launcher to use icon packs. Search by name or colour to find a symbol, and put apps without artwork on the Request list, or drop us a line under About.\n\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One payment, the whole set. By Mortek.",
+    "full": "Pop Art prints your home screen as a page of a comic book. More than 3,300 symbols are drawn with a fat black ink outline, flat vivid colours and a hard black shadow knocked slightly off to one side, with no gradient anywhere in the set.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nDOTS AND GLOSS\nEach symbol carries ben-day dots in a darker tone along its lower right edge for the shading, and a white gloss stroke flashes at the upper left. A line of ink runs between the parts of the symbol, so even at dock size every icon stays sharp like a panel.\n\nFRAMED LIKE A PANEL\nThe tile is a flat field of colour in a thick black frame, and the colour follows the colour of each app. Choose a starburst, big ben-day dots or diagonal speed stripes. Every app takes the colour closest to its own, with a symbol suited to its job, so the grid reads like a page full of panels.\n\nTWO TAPS TO APPLY\nPress Apply inside Pop Art after you set your launcher to use icon packs. Search by name or colour to find a symbol, and put apps without artwork on the Request list, or drop us a line under About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. One payment, the whole set. By Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Version 1 of Pop Art brings 3,300+ icons, a tidy dashboard and requests for missing icons. No ads, no analytics."
    },
    "sources": {
@@ -6596,7 +6531,7 @@
     "live_play": "ip_common.live_pack_ids (every pack page except WAVE5)",
     "site_live": "ip_common.is_live (LIVE_PACKS); false means the site shows Coming soon on Google Play",
     "story_slug": "posts-src/icon-packs/posts.json",
-    "legacy_date": "posts.json date",
+    "legacy_date": "kept from the previous pack_facts.json (the original publish date)",
     "app_name": "<repo>/packs/popcomic/config.json app_name",
     "pack_title": "<repo>/packs/popcomic/config.json pack_title",
     "play_title": "<repo>/packs/popcomic/config.json play_title",
@@ -6614,11 +6549,10 @@
     "tile_styles": "<repo>/packs/popcomic/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/popcomic/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/popcomic/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/popcomic/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/popcomic/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "pups": {
    "pack": "pups",
@@ -6960,8 +6894,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "cobalt",
@@ -6983,11 +6917,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Retro Print: Riso Icons",
     "short": "Riso print icon pack: 3,300+ overprinted icons with halftone shading",
-    "full": "Retro Print prints your home screen like a risograph poster. More than 3,300 symbols are laid down in two or three soft fluorescent inks on cream paper, and where the inks overlap they multiply into a third colour, never quite lining up with each other.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nHOW THE INKS BEHAVE\nOne ink carries the colour of the app, a second draws the line around each part and the halftone shade along the lower right, and a third marks the accents and the pattern on the tile. Each layer sits a hair off the others and prints a little uneven, with a few tiny dropouts, so no two icons look stamped from the same plate.\n\nPAPER, DOTS AND GRAIN\nHalftone dots are sized so that they melt into a tone at dock size, while the grain of the cream paper shows through underneath. Up close you can see the dots, the misregistered edges and the soft glow where two inks meet.\n\nTHREE PRINTED TILES\nChoose a halftone sun, a halftone field creeping in from the corner or a ring with registration crosses. Every app takes the ink set closest to its colour and a print suited to its job.\n\nGET IT ON THE SCREEN IN TWO TAPS\nApply the pack from inside Retro Print once your launcher takes icon packs. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. The pack shows no adverts, keeps no watch on you and has no monthly fee; the only thing it ever sends out is a request you wrote yourself. Pay once and keep it all. By Mortek.",
+    "full": "Retro Print prints your home screen like a risograph poster. More than 3,300 symbols are laid down in two or three soft fluorescent inks on cream paper, and where the inks overlap they multiply into a third colour, never quite lining up with each other.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nHOW THE INKS BEHAVE\nOne ink carries the colour of the app, a second draws the line around each part and the halftone shade along the lower right, and a third marks the accents and the pattern on the tile. Each layer sits a hair off the others and prints a little uneven, with a few tiny dropouts, so no two icons look stamped from the same plate.\n\nPAPER, DOTS AND GRAIN\nHalftone dots are sized so that they melt into a tone at dock size, while the grain of the cream paper shows through underneath. Up close you can see the dots, the misregistered edges and the soft glow where two inks meet.\n\nTHREE PRINTED TILES\nChoose a halftone sun, a halftone field creeping in from the corner or a ring with registration crosses. Every app takes the ink set closest to its colour and a print suited to its job.\n\nGET IT ON THE SCREEN IN TWO TAPS\nApply the pack from inside Retro Print once your launcher takes icon packs. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. The pack shows no adverts, keeps no watch on you and has no monthly fee; the only thing it ever sends out is a request you wrote yourself. Pay once and keep it all. By Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Retro Print is here with 3,300+ icons, light and dark app screens, and a Send button for icons you still miss. No ads."
    },
    "sources": {
@@ -7013,11 +6947,10 @@
     "tile_styles": "<repo>/packs/risoprint/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/risoprint/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/risoprint/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/risoprint/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/risoprint/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "riverstone": {
    "pack": "riverstone",
@@ -8232,8 +8165,8 @@
    "price_eur": "1.99",
    "icon_v3": true,
    "languages": 16,
-   "icons": 3345,
-   "components": 7237,
+   "icons": 3387,
+   "components": 7390,
    "tile_colours": 11,
    "tile_colour_names": [
     "harbour",
@@ -8255,11 +8188,11 @@
    ],
    "premium_wallpapers": 3,
    "live_wallpapers": 3,
-   "classic_wallpapers": null,
+   "classic_wallpapers": 3,
    "texts": {
     "title": "Tattoo Art: Flash Icons",
     "short": "Tattoo flash icon pack: 3,300+ bold icons with stipple shading",
-    "full": "Tattoo Art redraws your home screen as a wall of old-school flash sheets. More than 3,300 symbols come with a fat black outline, flat red, teal, mustard and jade inks and a colour shadow sitting just off register behind each one.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nFAT BLACK OUTLINES\nEach symbol is wrapped in one heavy black line, and a thin black line separates every coloured part from the next. The outline is thick on purpose, so at dock size the icon still reads like a stamp, and the flat colours inside stay clean.\n\nSTIPPLE AND SHINE\nAlong the lower edge of every coloured part runs a fine stipple of dots that gives the shading, and a thin cream line catches the light on the upper left. A shadow in a second colour sits a little to one side, the way a misprinted sheet would look.\n\nPARCHMENT IN A BLACK FRAME\nEvery symbol stands on a tile of aged parchment with a black double frame. Choose between corner sparkles, a stipple vignette or fans of ink rays. Each app gets the ink nearest its colour and a design suited to what it does.\n\nREADY IN TWO TAPS\nOpen Tattoo Art on a launcher with icon pack support and press Apply, then look up any design by word or colour in the search field. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. A one time price covers every design. By Mortek.",
+    "full": "Tattoo Art redraws your home screen as a wall of old-school flash sheets. More than 3,300 symbols come with a fat black outline, flat red, teal, mustard and jade inks and a colour shadow sitting just off register behind each one.\n\nTheme and customise your Android home screen: change your app icons, then set a matching wallpaper or live wallpaper from inside the app.\n\nFAT BLACK OUTLINES\nEach symbol is wrapped in one heavy black line, and a thin black line separates every coloured part from the next. The outline is thick on purpose, so at dock size the icon still reads like a stamp, and the flat colours inside stay clean.\n\nSTIPPLE AND SHINE\nAlong the lower edge of every coloured part runs a fine stipple of dots that gives the shading, and a thin cream line catches the light on the upper left. A shadow in a second colour sits a little to one side, the way a misprinted sheet would look.\n\nPARCHMENT IN A BLACK FRAME\nEvery symbol stands on a tile of aged parchment with a black double frame. Choose between corner sparkles, a stipple vignette or fans of ink rays. Each app gets the ink nearest its colour and a design suited to what it does.\n\nREADY IN TWO TAPS\nOpen Tattoo Art on a launcher with icon pack support and press Apply, then look up any design by word or colour in the search field. An app without its own drawing keeps its own icon, shrunk onto one of the pack's tiles, in launchers that support this. Apps without a drawing start ticked under Request: untick any to leave out and tap Send, or write to us from About.\n\nOUR OWN ARTWORK\nThese icons are our own original drawings, inspired by popular apps and games. They are not official logos, we are not affiliated with or endorsed by any app maker, and all names and brands belong to their owners. No ads and no analytics. The app goes online to send your icon requests and messages to the developer, and to check for their replies. A one time price covers every design. By Mortek.\n\nGood to know: this is an icon pack, not a launcher. You need a launcher that supports icon packs, such as Nova, Lawnchair or Niagara. The standard Pixel home screen does not, and Samsung phones need an extra step.",
     "release_notes": "Welcome, Tattoo Art: 3,300+ icons made in one material, plus search, apply and icon requests. Ad-free."
    },
    "sources": {
@@ -8285,11 +8218,10 @@
     "tile_styles": "<repo>/packs/tattooflash/colourways.py TILES",
     "premium_wallpapers": "<repo>/packs/tattooflash/wallpapers/manifest.json still entries",
     "live_wallpapers": "<repo>/packs/tattooflash/wallpapers/manifest.json live entries",
+    "classic_wallpapers": "<site>/apps/icon-packs/tattooflash/wp/*.webp (the 12 classic stills shown on the pack page)",
     "texts": "<repo>/packs/tattooflash/store/listing_seo3/en/*.txt"
    },
-   "unknown": [
-    "classic_wallpapers"
-   ]
+   "unknown": []
   },
   "terrarium": {
    "pack": "terrarium",
