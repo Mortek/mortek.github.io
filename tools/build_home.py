@@ -80,6 +80,10 @@ def build():
     <p class="home-more">Rather play in the browser? <a href="shadowrealm.html">Shadowrealm: Age of Darkness</a> is our online dark fantasy RPG.</p>
   </section>
 
+  <section class="home-sec" aria-labelledby="home-roblox">
+    <div class="home-head"><h2 id="home-roblox">New on Roblox</h2><a href="games-and-apps.html#roblox-games">Roblox games</a></div>
+{"".join(build_games_page.roblox_card(s) for s in build_games_page.ROBLOX)}  </section>
+
   <section class="home-sec" aria-labelledby="home-realmkeep">
     <div class="home-head"><h2 id="home-realmkeep">Realmkeep</h2><a href="https://realmkeep.gg/" target="_blank" rel="noopener">realmkeep.gg</a></div>
     <div class="home-realm">

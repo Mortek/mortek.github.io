@@ -34,7 +34,7 @@ def main():
         ("May 2026", "Shadowrealm", "Shadowrealm: Age of Darkness gets its page: a dark fantasy RPG that runs in the browser, with guilds, PvP and a player-driven economy.", GOLD),
         ("October 2026", "Void Swarm", "A lone drone against endless alien swarms.", APPS),
         ("November 2026", "Four games and the first icon packs", "Tower Defense Kingdom, Capy Kingdom, Crystal Garden and Stardust Quarry come out on Google Play, and so do the first Android icon packs.", APPS),
-        ("December 2026", f"{number(games).capitalize()} games, {packs} icon packs", "Prism Bastion and Tiny Legion come out, and the icon pack collection keeps growing. Arsenal Rush is in the works.", APPS),
+        ("December 2026", f"{number(games).capitalize()} games, {packs} icon packs", "Prism Bastion and Tiny Legion come out, and the icon pack collection keeps growing. Slice the Rift, our first Roblox game, is released. Arsenal Rush is in the works.", APPS),
     ]
     stats = [(games, "Android games"), (packs, "Icon packs"), (books, "Books"), (SONGS, "Songs"), (posts, "Blog articles")]
     block = ('  <h2 class="section-heading">Mortek in Numbers</h2>\n  <div class="author-stats">\n'
