@@ -31,10 +31,10 @@ GAMES = {
     "stardust-quarry": ("Stardust Quarry: Idle Miner", "Idle space miner: 100 cartoon planets, a crew, comets and forge alloys. Earns offline too."),
     "prism-bastion": ("Prism Bastion: Idle Defense", "Slide your crystal core, pick glass weapons and hold the line. 27 weapons and 300 stages."),
     "arsenal-rush": ("Arsenal Rush: Idle Merge RPG", "Merge swords into glowing rarities and crush endless monster swarms."),
+    "hearthfield": ("Hearthfield: Village Builder", "Grow a cozy village at your own pace: build, train troops and explore."),
 }
 # Coming soon games that have no page yet: a card without a link. Icon: apps/<slug with spaces>/app_icon.png.
 SOON = {
-    "hearthfield": ("Hearthfield: Village Builder", "A cosy offline village builder: grow fields, train troops and explore a hex world."),
     "runeblade-run": ("Runeblade Run: Idle Anime RPG", "A turn-based anime RPG with idle rewards: shape your rider, forge your gear and raise a capybara."),
 }
 # Roblox games have no Google Play link, so they are not in GAMES: a wide card on the games and home pages.
