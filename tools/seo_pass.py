@@ -434,7 +434,7 @@ def posts_pass():
         save(path, o, t)
 
 
-GAMES = ["capy-kingdom", "crypto-mining-tycoon", "crystal-garden", "prism-bastion", "stardust-quarry", "tiny-legion", "tower-defense-kingdom", "void-swarm"]
+GAMES = ["arsenal-rush", "capy-kingdom", "crypto-mining-tycoon", "crystal-garden", "prism-bastion", "stardust-quarry", "tiny-legion", "tower-defense-kingdom", "void-swarm"]
 
 
 def game_pass():
