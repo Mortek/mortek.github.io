@@ -81,7 +81,7 @@ def page_type(path):
 
 def play(path, t):
     kind = page_type(path)
-    ref = f"&amp;referrer=utm_source%3Dmortek.github.io%26utm_medium%3D{kind}%26utm_campaign%3Dsite_{kind}"
+    ref = f"&amp;referrer=utm_source%3Dmortek.dev%26utm_medium%3D{kind}%26utm_campaign%3Dsite_{kind}"
     return re.sub(r'(href="https://play\.google\.com/store/apps/details\?id=[A-Za-z0-9_.]+)(?:&(?:amp;)?referrer=[^"&]*)?(?=["&])', lambda m: m.group(1) + ref, t)
 
 

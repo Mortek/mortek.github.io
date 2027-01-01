@@ -15,7 +15,7 @@ os.chdir(ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blog_archives import meta, rd, save  # noqa: E402
 
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 BOOKS = ["stop-overthinking", "the-stoic-mind", "dopamine-detox", "the-discipline-blueprint",
          "wealth-without-permission", "read-people-like-a-book", "whole"]
 FACTS = [("&#128214;", "40 to 50 pages", "Designed to be read in one or two focused sittings"),

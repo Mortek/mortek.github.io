@@ -28,7 +28,7 @@ import ip_common  # noqa: E402
 import build_icon_pack_pages as bp  # noqa: E402
 import build_style_pages  # noqa: E402
 
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 LANGS = ["de", "en", "es", "fr", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "vi", "zh", "zh-TW"]
 FACTS = json.load(open("tools/pack_facts.json", encoding="utf-8"))["packs"]
 TRAILERS = json.load(open("tools/pack_trailers.json"))

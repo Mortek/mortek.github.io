@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import blog_archives  # noqa: E402  (also changes to the site root)
 import ip_common  # noqa: E402
 
-D = "https://mortek.github.io"
+D = "https://mortek.dev"
 # slug: (name, text). The order is the order on the games page and on the home page.
 GAMES = {
     "tower-defense-kingdom": ("Tower Defense Kingdom: Idle TD", "Defend your kingdom across 150 maps with elemental towers, fusion and relics."),

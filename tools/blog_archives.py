@@ -12,7 +12,7 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 PER = 50
 TYPES = {
     "icon-packs": ("Icon Pack Guides, Reviews and Setup Tips", "Icon pack guides",
@@ -104,7 +104,7 @@ def main():
                 h = meta(h, k, title)
             for k in ("description", "og:description", "twitter:description"):
                 h = meta(h, k, d)
-            h = h.replace("https://mortek.github.io/blog.html", f"{DOMAIN}/{fname}")
+            h = h.replace("https://mortek.dev/blog.html", f"{DOMAIN}/{fname}")
             nav = []
             if n > 1:
                 nav.append(f'<a href="{"blog-%s.html" % typ if n == 2 else "blog-%s-%d.html" % (typ, n - 1)}" rel="prev">&larr; Newer</a>')

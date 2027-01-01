@@ -19,7 +19,7 @@ GAMES = {
  "tower-defense-kingdom": dict(name="Tower Defense Kingdom: Idle TD", short="Tower Defense Kingdom", url="https://play.google.com/store/apps/details?id=com.mortek.towerdefensekingdom", btn="Get it on Google Play", icon="apps/tower defense kingdom/app_icon.png", page="tower-defense-kingdom.html", blurb="Defend your kingdom across 150 maps with elemental towers, fusion and relics."),
  "shadowrealm": dict(name="Shadowrealm: Age of Darkness", short="Shadowrealm", url="https://www.playshadowrealm.com", btn="Play free at playshadowrealm.com", icon=None, page="shadowrealm.html", blurb="A dark fantasy RPG played entirely in your browser. Build your character, forge gear, battle rivals and conquer four cities."),
 }
-D = "https://mortek.github.io"
+D = "https://mortek.dev"
 GAMES["crystal-garden"] = dict(name="Crystal Garden: Idle Merge", short="Crystal Garden", url=CG_PLAY if CG_LIVE else D + "/crystal-garden.html", btn="Get it on Google Play" if CG_LIVE else "See the game page", icon="apps/crystal garden/app_icon.png", page="crystal-garden.html", blurb="Merge gems into crystals on 18 floating islands. A calm idle garden that pays offline." + ("" if CG_LIVE else " Coming soon to Google Play."))
 GAMES["prism-bastion"] = dict(name="Prism Bastion: Idle Defense", short="Prism Bastion", url="https://play.google.com/store/apps/details?id=com.mortek.prismbastion", btn="Get it on Google Play", icon="apps/prism bastion/app_icon.png", page="prism-bastion.html", blurb="Slide your crystal core, pick glass weapons and hold the line. Earn while idle.")
 # Tiny Legion is live on Google Play (checked 2026-12-16).
@@ -90,7 +90,7 @@ for p in posts:
     head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + ' | Mortek Blog"', head)
     assert f"<title>{esc(title)} | Mortek Blog</title>" in head, "template title not replaced"
     head = re.sub(r'(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
-    head = head.replace("https://mortek.github.io/blog/whole.html", url).replace("https://mortek.github.io/og-books.png", og)
+    head = head.replace("https://mortek.dev/blog/whole.html", url).replace("https://mortek.dev/og-books.png", og)
     head = head.replace('content="2026-04-09"', f'content="{p["date"]}"')
     head = head.replace("style.min.css?v=84", "style.min.css?v=84")
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,

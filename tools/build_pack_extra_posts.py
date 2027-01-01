@@ -16,7 +16,7 @@ import ip_common  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-D = "https://mortek.github.io"
+D = "https://mortek.dev"
 esc = html.escape
 REQUIRED = ("slug", "title", "crumb", "subtitle", "description", "badge", "card", "date", "pack", "faq")
 
@@ -119,7 +119,7 @@ for p in posts:
     head = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)} | Mortek Blog</title>", head, count=1)
     head = re.sub(r'(<meta (?:property="og:title"|name="twitter:title") content=")[^"]*"', lambda m: m.group(1) + esc(title) + ' | Mortek Blog"', head)
     head = re.sub(r'(<meta (?:property="og:description"|name="twitter:description") content=")[^"]*"', lambda m: m.group(1) + esc(desc) + '"', head)
-    head = head.replace("https://mortek.github.io/blog/whole.html", url).replace("https://mortek.github.io/og-books.png", og)
+    head = head.replace("https://mortek.dev/blog/whole.html", url).replace("https://mortek.dev/og-books.png", og)
     head = head.replace('content="2026-04-09"', f'content="{p["date"]}"')
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
           "author": {"@type": "Person", "name": "Maurice Moret"},

@@ -206,7 +206,7 @@ def make(slug, typ, badge):
         d.text((40, y), line, font=f, fill=(255, 255, 255))
         y += int(f.size * 1.28)
     d.rectangle((40, H - 58, 40 + 64, H - 54), fill=ac)
-    d.text((40, H - 46), "mortek.github.io", font=font(17), fill=(200, 200, 208))
+    d.text((40, H - 46), "mortek.dev", font=font(17), fill=(200, 200, 208))
     out = canvas.convert("RGB")
     out.save(f"{OUT}/{slug}.webp", quality=76, method=5)
     return f"{OUT}/{slug}.webp"

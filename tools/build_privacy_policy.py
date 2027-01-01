@@ -8,7 +8,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(ROOT), "privacy")
-BASE = "https://mortek.github.io/privacy/"
+BASE = "https://mortek.dev/privacy/"
 
 
 def rd(p):
@@ -18,7 +18,7 @@ def rd(p):
 
 policy = rd(f"{SRC}/crypto-mining-tycoon/index.html")
 body = re.search(r"<body>\n?(.*?)</body>", policy, re.S).group(1).strip()
-body, n = re.subn(r"This policy is also published at .*?</a>\.", f'The main copy of this policy is at <a href="{BASE}crypto-mining-tycoon/">mortek.github.io/privacy/crypto-mining-tycoon</a>.', body)
+body, n = re.subn(r"This policy is also published at .*?</a>\.", f'The main copy of this policy is at <a href="{BASE}crypto-mining-tycoon/">mortek.dev/privacy/crypto-mining-tycoon</a>.', body)
 assert n == 1, "the last line of the policy changed, check the replacement above"
 index = rd(f"{SRC}/index.html")
 games = [(h, t) for h, t in re.findall(r'<li><a href="([^"]+)">(.*?)</a></li>', index) if not h.endswith("-icon-pack/") and h not in ("mortek-video-uploader/", "crypto-mining-tycoon/")]
@@ -31,7 +31,7 @@ page = f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy | Crypto Mining: Idle Clicker | Mortek</title>
 <meta name="description" content="Privacy policy for the Crypto Mining: Idle Clicker Android app by Mortek, with links to the privacy policy of every other Mortek game and icon pack.">
-<link rel="canonical" href="https://mortek.github.io/privacy_policy.html">
+<link rel="canonical" href="https://mortek.dev/privacy_policy.html">
 <style>
 body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.6; color: #222; background: #fafafa; overflow-wrap: break-word; }}
 h1 {{ font-size: 1.6em; }}

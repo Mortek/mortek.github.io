@@ -12,7 +12,7 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-D = "https://mortek.github.io"
+D = "https://mortek.dev"
 ANY_MAX, SAME_MAX, H2_MAX, N = 0.25, 0.15, 3, 6
 EXEMPT_H2 = {"frequently asked questions"}
 errors = []

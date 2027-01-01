@@ -32,7 +32,7 @@ from ip_common import NEW_WAVES, WAVE4_DATE, WAVE5_DATE, is_live  # noqa: E402
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-icon-packs"))
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 PRICE = "1.99"
 
 # slot file prefix, shown order, alt text part
@@ -395,10 +395,10 @@ def create_page(pack):
     # the template's hashed art names are Sushi's: back to the plain names, build_pack_media.py renames them where it has art
     page = re.sub(rf"(apps/icon-packs/{pack}/(?:icon|banner))-[0-9a-f]{{8}}\.webp", r"\1.webp", page)
     page = re.sub(r"<h1>.*?</h1>", lambda _m: h1, page, count=1)
-    page = re.sub(r'(<p class="tagline">\s*)[^<]*?(\s*<a href="https://mortek.github.io/privacy)',
+    page = re.sub(r'(<p class="tagline">\s*)[^<]*?(\s*<a href="https://mortek.dev/privacy)',
                   lambda m: m.group(1) + html.escape(tagline[0].upper() + tagline[1:]) + "." + m.group(2), page, count=1)
     if not os.path.isdir(os.path.join(SITE, "terms", f"{pack}-icon-pack")):  # e.g. capybara has no terms page yet
-        page = re.sub(r'\n\s*<a href="https://mortek.github.io/terms/[^"]*"[^>]*>Terms</a>', "", page)
+        page = re.sub(r'\n\s*<a href="https://mortek.dev/terms/[^"]*"[^>]*>Terms</a>', "", page)
     wr(os.path.join(SITE, f"{pack}-icon-pack.html"), current_claims(page))
     return name
 

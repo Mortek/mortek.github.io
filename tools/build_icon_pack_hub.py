@@ -128,13 +128,13 @@ def hub_icon_packs():
     t = t.replace(guides, section + stories_section() + guides, 1)
     # item list in the JSON-LD: live packs only
     wanted = NEW_LIVE + WAVE_LIVE
-    missing = [p for p in wanted if f'"url": "https://mortek.github.io/{p}-icon-pack.html"' not in t]
+    missing = [p for p in wanted if f'"url": "https://mortek.dev/{p}-icon-pack.html"' not in t]
     if missing:
         pos = t.count('"@type": "ListItem"')  # in this page the ItemList holds the only ListItems
         items = ",\n".join(
-            '      {\n        "@type": "ListItem",\n        "position": %d,\n        "url": "https://mortek.github.io/%s-icon-pack.html",\n        "name": "%s"\n      }' % (pos + 1 + i, p, store_title(p))
+            '      {\n        "@type": "ListItem",\n        "position": %d,\n        "url": "https://mortek.dev/%s-icon-pack.html",\n        "name": "%s"\n      }' % (pos + 1 + i, p, store_title(p))
             for i, p in enumerate(missing))
-        k = t.index('"url": "https://mortek.github.io/spellbook-icon-pack.html"')
+        k = t.index('"url": "https://mortek.dev/spellbook-icon-pack.html"')
         k = t.index("      }\n", k) + len("      }")
         t = t[:k] + ",\n" + items + t[k:]
     t = re.sub(r"\d+ hand-made icon styles, all live on Google Play,", f"{N_LIVE} hand-made icon styles, all live on Google Play,", t)

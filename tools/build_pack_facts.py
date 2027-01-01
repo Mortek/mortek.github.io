@@ -25,7 +25,7 @@ REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-ic
 sys.path.insert(1, REPO)  # packs/<p>/colourways.py of some packs import shared.*
 OUT = os.path.join(HERE, "pack_facts.json")
 NOT_ICONS = ("iconback", "iconmask", "iconupon")
-D = "https://mortek.github.io"
+D = "https://mortek.dev"
 POSTS_DATE = "2026-11-25"  # DATE in build_icon_pack_posts.py, used for generated posts without a date key
 
 

@@ -1,4 +1,4 @@
-const CACHE = 'mortek-9ae23bb4-ff3771b0';
+const CACHE = 'mortek-9ae23bb4-99dca110';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -15,7 +15,7 @@ const PRECACHE = [
   '/blog.html',
   '/404.html',
   '/style.min.css?v=9ae23bb4',
-  '/site.min.js?v=ff3771b0',
+  '/site.min.js?v=99dca110',
   '/favicon.svg',
   '/manifest.json',
   '/apple-touch-icon.png',

@@ -33,7 +33,7 @@ import ip_common  # noqa: E402
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("ICONPACKS_REPO", os.path.expanduser("~/Projects/mortek-icon-packs"))
 MANIFEST = "tools/pack_media.json"
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 SHOT_W, SHOT_H = 480, 853
 WALL_W, WALL_H = 288, 622
 

@@ -29,7 +29,7 @@ from ip_common import is_live  # noqa: E402
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(SITE)
-D = "https://mortek.github.io"
+D = "https://mortek.dev"
 PRICE = "1.99"
 DATE = "2026-11-25"
 # True since the December 2026 big update is in production (3,300+ icons, live wallpapers, 16 languages).

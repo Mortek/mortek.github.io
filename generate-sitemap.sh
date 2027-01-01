@@ -7,7 +7,7 @@
 
 cd "$(dirname "$0")" || exit 1
 
-DOMAIN="https://mortek.github.io"
+DOMAIN="https://mortek.dev"
 TODAY=$(date +%Y-%m-%d)
 OUT="sitemap.xml"
 

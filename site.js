@@ -253,7 +253,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const a = e.target.closest('a[href]');
     if (!a || a.target === '_blank' || a.getAttribute('href').startsWith('mailto:') || a.getAttribute('href').startsWith('#')) return;
     const href = a.getAttribute('href');
-    if (href.startsWith('http') && !href.includes('mortek.github.io')) return;
+    if (href.startsWith('http') && !href.includes('mortek.dev')) return;
     const prev = document.querySelector('.nav-progress');
     if (prev) prev.remove();
     const p = document.createElement('div');

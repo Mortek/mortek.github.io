@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ip_common  # noqa: E402
 
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 esc = html.escape
 
 # Pack choice per page was checked against the pack art (home screen shots), not only the family lists.

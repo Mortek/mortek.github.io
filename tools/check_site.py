@@ -13,7 +13,7 @@ from urllib.parse import unquote, urlparse
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(SITE)
-DOMAIN = "https://mortek.github.io"
+DOMAIN = "https://mortek.dev"
 VOID = {"meta", "link", "img", "br", "hr", "input", "source", "area", "base", "col", "embed", "wbr", "path", "circle", "rect", "stop", "line", "polyline"}
 errors = []
 
