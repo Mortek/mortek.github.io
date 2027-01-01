@@ -98,6 +98,8 @@ def build_images(pack, force):
     for prefix, slot, _ in (SHOTS_V2 if pack in ip_common.SHOTS_V2_PACKS else SHOTS):
         src = os.path.join(sd, prefix + ".png")
         if not os.path.exists(src):
+            src = os.path.join(sd, prefix + ".jpg")  # screenshots v2 are composed as JPEG since late December
+        if not os.path.exists(src):
             continue
         shots.append(slot)
         for w in WIDTHS:
@@ -368,7 +370,7 @@ def set_robots(page, live):
 def add_to_sitemap(pack):
     p = os.path.join(SITE, "sitemap.xml")
     s, loc = rd(p), f"{DOMAIN}/{pack}-icon-pack.html"
-    date = ip_common.WAVE8_DATE if pack in ip_common.WAVE8 else ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else (WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE)
+    date = ip_common.WAVE9_DATE if pack in ip_common.WAVE9 + ip_common.WAVE10 else ip_common.WAVE8_DATE if pack in ip_common.WAVE8 else ip_common.WAVE7_DATE if pack in ip_common.WAVE7 else ip_common.WAVE6_DATE if pack in ip_common.WAVE6 else (WAVE5_DATE if pack in ip_common.WAVE5 else WAVE4_DATE)
     if loc not in s:
         wr(p, s.replace("</urlset>", f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{date}</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>"))
 
@@ -390,6 +392,8 @@ def create_page(pack):
     tagline = cfg["tagline"]
     page = rd(os.path.join(SITE, "sushi-icon-pack.html"))
     page = page.replace("sushi", pack).replace("Sushi Icon Pack", html.escape(name))
+    # the template's hashed art names are Sushi's: back to the plain names, build_pack_media.py renames them where it has art
+    page = re.sub(rf"(apps/icon-packs/{pack}/(?:icon|banner))-[0-9a-f]{{8}}\.webp", r"\1.webp", page)
     page = re.sub(r"<h1>.*?</h1>", lambda _m: h1, page, count=1)
     page = re.sub(r'(<p class="tagline">\s*)[^<]*?(\s*<a href="https://mortek.github.io/privacy)',
                   lambda m: m.group(1) + html.escape(tagline[0].upper() + tagline[1:]) + "." + m.group(2), page, count=1)

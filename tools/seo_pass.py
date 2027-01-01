@@ -145,6 +145,12 @@ PHRASES = {
     "fluiddreams": "liquid drop icons on flowing colour",
     "shinebright": "white gloss icons on candy lacquer",
     "cozyworld": "puffy matte icons on cushion tiles",
+    # waves 9 and 10
+    "carvedjade": "carved jade medallion icons",
+    "guilloche": "white gold icons on engraved enamel",
+    "postmark": "perforated stamp icons in engraving inks",
+    "kamon": "round dyed crest icons in six ring styles",
+    "vista": "icons with a tiny poster view inside",
     # listings rewritten 2026-12-26 open with a keyword line, not a noun phrase
     "radiograph": "see-through X ray film icons",
     "ivoryinstrument": "ivory plastic icons with knurled dials and one orange key",

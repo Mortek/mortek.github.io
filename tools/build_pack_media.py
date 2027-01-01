@@ -115,7 +115,8 @@ def build(pack):
     if pack not in ip_common.BIG_PACKS:  # waves 7 and 8 have a current feature graphic, the others get the icon wall
         item(pack, "banner", f"{shots}/02_icon_wall.png", "banner", "webp", wall_banner)
     for slot, src, _, old in SHOTS:
-        item(pack, f"shot-{slot}", f"{shots}/{src}.png", f"shots/{slot}", "webp", webp(SHOT_W, SHOT_H, 67), old=f"shots/{old}-540.webp" if v2 else None)
+        ext = "png" if os.path.exists(f"{shots}/{src}.png") else "jpg"
+        item(pack, f"shot-{slot}", f"{shots}/{src}.{ext}", f"shots/{slot}", "webp", webp(SHOT_W, SHOT_H, 67), old=f"shots/{old}-540.webp" if v2 else None)
     for n in (1, 2, 3):
         item(pack, f"live-{n}", f"{k}/wallpapers/live/live_0{n}_h264.mp4", f"wp/live-{n}", "mp4", video)
         item(pack, f"poster-{n}", f"{k}/wallpapers/live/live_0{n}_poster.webp", f"wp/live-{n}", "webp", webp(WALL_W, WALL_H, 70))

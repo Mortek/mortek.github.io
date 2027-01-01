@@ -81,7 +81,7 @@ def main():
         e["page_file"] = f"{pack}-icon-pack.html"
         e["page_name"] = ip_common.page_name(page)
         src["page_name"] = f"<h1> of {pack}-icon-pack.html"
-        wave = next((n for n, w in ((4, ip_common.WAVE4), (5, ip_common.WAVE5), (7, ip_common.WAVE7), (8, ip_common.WAVE8)) if pack in w), None)
+        wave = next((n for n, w in ((4, ip_common.WAVE4), (5, ip_common.WAVE5), (7, ip_common.WAVE7), (8, ip_common.WAVE8), (9, ip_common.WAVE9), (10, ip_common.WAVE10)) if pack in w), None)
         e["wave"] = wave
         e["live_play"] = pack in live_ids
         src["live_play"] = "ip_common.live_pack_ids (every pack page except WAVE5)"
