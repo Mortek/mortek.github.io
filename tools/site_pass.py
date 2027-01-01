@@ -103,6 +103,12 @@ def video(path, t):
 def speed(t):
     t = re.sub(r'<script src="((?:\.\./|/)*site\.min\.js)', r'<script defer src="\1', t)
     t = t.replace(".fade-in{opacity:0}", "")
+    # a late web font reflowed the page (layout shift): use it only when it is there in time
+    t = t.replace("font-display:swap", "font-display:optional")
+    # related cards follow an h2, so their titles are h3 (heading order)
+    t = re.sub(r'(class="related-card">(?:(?!</a>).)*?)<h4>((?:(?!</h4>).)*)</h4>', r"\1<h3>\2</h3>", t, flags=re.S)
+    # the pack banner is the largest picture above the fold: load it first
+    t = re.sub(r'(<img [^>]*feature banner"[^>]*?) loading="lazy"', r'\1 fetchpriority="high"', t, count=1)
     return re.sub(r'(<div class="article-banner">(?:(?!</div>).)*?<img (?:(?!</div>)[^>])*?) loading="lazy"', r'\1 fetchpriority="high"', t, count=1, flags=re.S)
 
 

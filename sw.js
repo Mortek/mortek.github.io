@@ -1,4 +1,4 @@
-const CACHE = 'mortek-d5b39f2f-ff3771b0';
+const CACHE = 'mortek-9ae23bb4-ff3771b0';
 const PRECACHE = [
   '/',
   '/index.html',
@@ -14,7 +14,7 @@ const PRECACHE = [
   '/about.html',
   '/blog.html',
   '/404.html',
-  '/style.min.css?v=d5b39f2f',
+  '/style.min.css?v=9ae23bb4',
   '/site.min.js?v=ff3771b0',
   '/favicon.svg',
   '/manifest.json',

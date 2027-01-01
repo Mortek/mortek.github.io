@@ -459,6 +459,11 @@ def game_pass():
         blocks_raw = re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
         app = json.loads(blocks_raw[0])
         nested = app.pop("video", None)
+        # keep the date already on the page: a re-shot trailer's date is set there, not in GAME_TRAILERS
+        for b in blocks_raw[1:]:
+            d = json.loads(b)
+            if d.get("@type") == "VideoObject" and vid and vid in d.get("thumbnailUrl", ""):
+                nested = dict(nested or {}, uploadDate=d["uploadDate"])
         app["@type"] = ["SoftwareApplication", "VideoGame"]
         page = f"{DOMAIN}/{g}.html"
         play = app.get("url") if "play.google.com" in app.get("url", "") else None
