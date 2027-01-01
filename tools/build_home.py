@@ -126,4 +126,7 @@ if __name__ == "__main__":
     page = rd("index.html")
     a, b = "  <!-- HOME:begin -->\n", "  <!-- HOME:end -->\n"
     new = page[: page.index(a) + len(a)] + build() + page[page.index(b):]
+    # the head's meta descriptions are hand written: keep their pack count current
+    count = len(ip_common.parse_cards(rd("icon-packs.html")))
+    new = re.sub(r"\b\d+(?= Android icon packs)", str(count), new)
     print(f"home page: {blog_archives.save('index.html', new)} files written")
